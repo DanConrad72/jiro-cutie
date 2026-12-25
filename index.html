@@ -10,7 +10,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <style>
-@font-face{font-family:"DM Sans";src:url(g-8e1e56ed/sans.woff) format("woff");font-weight:500 700;font-display:swap}@font-face{font-family:"DM Sans";src:url(g-8e1e56ed/sans-i.woff) format("woff");font-style:italic;font-weight:600;font-display:swap}@font-face{font-family:Px;src:url(g-8e1e56ed/pixel.woff) format("woff");font-display:block}
+@font-face{font-family:"DM Sans";src:url(g-0e1d1a24/sans.woff) format("woff");font-weight:500 700;font-display:swap}@font-face{font-family:"DM Sans";src:url(g-0e1d1a24/sans-i.woff) format("woff");font-style:italic;font-weight:600;font-display:swap}@font-face{font-family:Px;src:url(g-0e1d1a24/pixel.woff) format("woff");font-display:block}
 :root{color-scheme:dark;--ink:#10131d;--pan:#171b29;--pan2:#232940;--line:#3d4668;--cream:#ffe9c4;--dim:#a8a9bd;--amber:#ffb84d;--amber2:#c9782a;--teal:#6fd3c4;--red:#ff6b57;--sep:#d3ad78;--px:Px,"DM Sans",monospace;--ui:"DM Sans",system-ui,sans-serif;--fs:1.06rem;
 --n:.19rem;--cut:polygon(0 var(--n),var(--n) var(--n),var(--n) 0,calc(100% - var(--n)) 0,calc(100% - var(--n)) var(--n),100% var(--n),100% calc(100% - var(--n)),calc(100% - var(--n)) calc(100% - var(--n)),calc(100% - var(--n)) 100%,var(--n) 100%,var(--n) calc(100% - var(--n)),0 calc(100% - var(--n)));
 --sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
@@ -62,7 +62,7 @@ html.fl.fr #box{left:calc(194px*var(--ps,1) + var(--sl));right:calc(194px*var(--
 #art{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0;transition:opacity .35s;background:#05060a99}#art.on{opacity:1}#art img{position:absolute;left:0;right:0;top:calc(1.1rem + var(--st));margin:auto;height:calc(100% - 7.9rem - var(--st) - var(--sb));max-width:70%;object-fit:contain;transform:rotate(-2deg);filter:drop-shadow(.4rem .5rem 0 #0008)}.a-letter img,.a-log img{transform:rotate(1.5deg)!important}
 #toasts{position:absolute;top:calc(4rem + var(--st));left:calc(.8rem + var(--sl));display:grid;justify-items:start;gap:.35rem;pointer-events:none;z-index:30;max-width:60%}html:not(.roam) #toasts{top:calc(1.1rem + var(--st))}.t{font:400 .92rem/1.2 var(--px);background:#10131dee;clip-path:var(--cut);padding:.45rem .8rem .4rem;animation:pop .25s steps(4)}.t.go{opacity:0;transition:opacity .4s}.t.up{color:#9fe3a8}.t.dn{color:#ff9e8c}.t.cash{color:var(--amber)}.t.clue{background:var(--cream);color:#1d1a22}
 #card{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:.5rem;z-index:20;opacity:0;pointer-events:none;transition:opacity .5s}#card.on{opacity:1}#card b{font:400 3rem/1 var(--px)}#card span{font:400 1.15rem/1.2 var(--px);color:var(--amber)}#card.sm{transition-duration:.25s}#card.sm b{font-size:2rem}
-#eyes{position:absolute;inset:0;background:#05060a;z-index:12;display:none}#eyes.on{display:block}#eyes i{position:absolute;left:50%;width:calc(198px*var(--es,3));margin-left:calc(-99px*var(--es,3));height:calc(46px*var(--es,3));background:url(g-8e1e56ed/p_hero.webp) no-repeat #2a3350;background-size:calc(834px*var(--es,3)) auto;background-position:0 calc(-84px*var(--es,3));image-rendering:pixelated;opacity:0}#eyes i.p{top:7%;background-color:#d9c79c;animation:e1 2.5s steps(12);filter:sepia(1) saturate(1.3) contrast(1.35) brightness(.86)}#eyes i.h{bottom:7%;animation:e2 2.5s steps(12)}@keyframes e1{0%{opacity:0;transform:translateX(4%)}14%,88%{opacity:1}100%{opacity:0;transform:translateX(-3%)}}@keyframes e2{0%,32%{opacity:0;transform:translateX(-4%)}44%,88%{opacity:1}100%{opacity:0;transform:translateX(3%)}}
+#eyes{position:absolute;inset:0;background:#05060a;z-index:12;display:none}#eyes.on{display:block}#eyes i{position:absolute;left:50%;width:calc(198px*var(--es,3));margin-left:calc(-99px*var(--es,3));height:calc(46px*var(--es,3));background:url(g-0e1d1a24/p_hero.webp) no-repeat #2a3350;background-size:calc(834px*var(--es,3)) auto;background-position:0 calc(-84px*var(--es,3));image-rendering:pixelated;opacity:0}#eyes i.p{top:7%;background-color:#d9c79c;animation:e1 2.5s steps(12);filter:sepia(1) saturate(1.3) contrast(1.35) brightness(.86)}#eyes i.h{bottom:7%;animation:e2 2.5s steps(12)}@keyframes e1{0%{opacity:0;transform:translateX(4%)}14%,88%{opacity:1}100%{opacity:0;transform:translateX(-3%)}}@keyframes e2{0%,32%{opacity:0;transform:translateX(-4%)}44%,88%{opacity:1}100%{opacity:0;transform:translateX(3%)}}
 /* the island */
 #map{position:absolute;inset:0;z-index:8;display:none}#map.on{display:block}#map.go{display:block;pointer-events:none}.pin{position:absolute;left:0;top:0;width:0;height:0}.pin i{position:absolute;left:-.55rem;top:-.55rem;width:1.1rem;height:1.1rem;background:var(--cream);clip-path:var(--cut);box-shadow:inset 0 0 0 .2rem #10131d}.pin.hot i{width:1.5rem;height:1.75rem;left:-.75rem;top:-.9rem;background:var(--amber);box-shadow:none;animation:bob 1.2s infinite steps(4)}.pin.hot i::after{content:"!";font:400 1.25rem/1.85rem var(--px);color:#23130a;display:block;text-align:center;padding-left:.1rem}.pin.here i{background:var(--teal)}.pin span{position:absolute;top:var(--dy,0);width:max-content;transform:translateY(-50%);white-space:nowrap;text-align:left;background:#10131de0;clip-path:var(--cut);padding:.5rem .8rem .42rem;min-height:2.6rem;display:grid;align-content:center}.pin.r span{left:.95rem}.pin.l span{right:.95rem}.pin.up span{left:0;top:auto;bottom:.95rem;transform:translateX(-50%);text-align:center}.pin.hot.up span,.pin.here.hot.up span{bottom:1.15rem}.pin.dn span{left:0;top:.95rem;transform:translateX(-50%);text-align:center}.pin b{font:400 1.05rem/1.1 var(--px)}.pin small{font:500 .8rem/1.2 var(--ui);color:var(--dim)}.pin small:empty{display:none}.pin.hot small{color:var(--amber)}.pin.here small{color:var(--teal)}#map{cursor:grab;touch-action:none}#map .pan{position:absolute;bottom:calc(5.2% + .7rem + var(--sb));height:3.2rem;width:4rem;transition:opacity .25s}#map .pan.left{left:calc(.5rem + var(--sl))}#map .pan.right{right:calc(.5rem + var(--sr))}#map.atl .pan.left,#map.atr .pan.right{opacity:0;pointer-events:none}#map .cx{position:absolute;right:calc(.8rem + var(--sr));top:calc(.6rem + var(--st))}
 /* panels */
@@ -99,6 +99,53 @@ html:not(.touch) #pad{display:none}
 .sb{position:absolute;left:0;top:0;width:1.15rem;height:6.4rem;margin:-3.2rem 0 0 -2.2rem;background:#10131dea;box-shadow:0 0 0 .16rem var(--cream);display:none;z-index:3;pointer-events:none}.sb.on{display:block}.sb u{position:absolute;left:.12rem;right:.12rem;background:#7fdc8a}.sb i{position:absolute;left:-.4rem;right:-.4rem;height:.32rem;margin-bottom:-.16rem;background:#fff;box-shadow:0 0 0 .1rem #10131d}
 .duel .assist,.hoops .assist{left:50%!important;transform:translateX(-50%)}.duel .tip{max-width:none;white-space:nowrap}.cafe .lab{position:absolute;z-index:3;transform:translateX(-50%);color:#2b2433;font:400 .92rem/1 var(--px);text-align:center;width:7.4rem;pointer-events:none}
 .keys{position:absolute;bottom:0;display:flex;gap:.18rem;z-index:3;padding-bottom:var(--sb)}.key{flex:1;height:100%;background:linear-gradient(#fff9ea,#e9d9b6);color:#6b5a48;box-shadow:inset 0 -.5rem 0 0 #b59a6c,inset .14rem 0 0 #fff;display:grid;align-content:end;justify-items:center;padding-bottom:.85rem;font:400 1.15rem/1 var(--px);touch-action:none}.key.nx{background:linear-gradient(#ffe7a8,#ffcf6b);color:#4a2f0c}.key.dn{background:var(--amber);transform:translateY(.2rem);box-shadow:inset 0 -.25rem 0 0 var(--amber2)}.hymn .assist,.gears .assist,.burger .assist,.cafe .assist{bottom:auto!important;top:calc(4.6rem + var(--st))}.hymn .assist{top:auto!important;bottom:calc(9.4rem + var(--sb))!important}
+/* the cousin: a face on a video call, his card, his button */
+#cf{position:absolute;display:none;z-index:7;pointer-events:none;right:calc(.8rem + var(--sr));bottom:calc(1rem + var(--sb) + 208px*var(--ps,1));width:calc(174px*var(--ps,1));height:1.9rem;background:#0b0d15;font:400 .92rem/1.9rem var(--px);padding:0 .7rem;color:var(--cream);opacity:0;transition:opacity .16s;box-shadow:inset 0 0 0 .12rem #3a425c}
+#cf b{font-weight:400}
+#cf i{position:absolute;right:.7rem;top:.62rem;width:.62rem;height:.62rem;background:#7fe39a;animation:bob 1.4s infinite steps(2)}
+.call #cf{display:block}
+.call.fr #cf{opacity:1}
+.call #fr{right:calc(.8rem + var(--sr));bottom:calc(1rem + var(--sb));width:calc(174px*var(--ps,1));height:calc(208px*var(--ps,1));object-fit:cover;object-position:50% 0;background:linear-gradient(#3b4670,#232a48 55%,#171b30);box-shadow:0 0 0 .34rem #0b0d15,0 0 0 .46rem #3a425c;transform:none!important;animation:none!important}
+.call.dimf #fr{filter:brightness(.72)}
+.call.fr #box{right:calc(196px*var(--ps,1) + var(--sr))}
+.call.fr #choices{right:calc(204px*var(--ps,1) + var(--sr))}
+.ken{display:grid;grid-template-columns:8.6rem 1fr;gap:1.1rem;align-items:center}
+.ken canvas{width:8.6rem;background:#d9c598;clip-path:var(--cut)}
+.ken p+p{margin-top:.5rem}
+.ken .bang{background:none;color:var(--amber);padding:0;display:inline;font-weight:400}
+.kenq{margin:.9rem 0 0}
+.note .kenq .b{font-size:.95rem;min-height:2.5rem;padding:.4rem .9rem}
+.kenb{position:absolute;right:calc(1rem + var(--sr));top:calc(.55rem + var(--st));z-index:4;padding:.2rem .9rem .2rem .3rem;min-height:3.4rem;gap:.6rem;font-size:.95rem}
+.kenb canvas{width:4.9rem;background:#0b0d15;clip-path:var(--cut)}
+.sus.out{opacity:.42;filter:grayscale(1)}
+.sus.out canvas{filter:brightness(.6)}
+.hask .top{left:calc(2% + var(--sl))!important;right:calc(12.6rem + var(--sr))!important;justify-items:start!important;top:calc(.55rem + var(--st))!important}
+.hask .tip{max-width:100%;text-align:left;font-size:.98rem;min-height:3.4rem;display:grid;align-content:center}
+/* his small games */
+.sharpen .tip,.hum .tip,.mesh .tip{font-size:1rem;padding:.5rem 1rem .42rem;max-width:64%}
+.sharpen .top,.hum .top,.mesh .top{top:calc(.4rem + var(--st))!important}
+.sharpen .fn{position:absolute;z-index:2;font:400 .84rem/1 var(--px);color:#c6cbe0}
+.sharpen .rgb{position:absolute;z-index:2;display:flex;gap:.35rem}
+.sharpen .rgb i{width:.72rem;height:.72rem;background:#4b5269}
+.sharpen .rgb i.on:nth-child(1){background:#5fe08a}.sharpen .rgb i.on:nth-child(2){background:#ff6f5a}.sharpen .rgb i.on:nth-child(3){background:#6fa8ff}
+.hum .tip{max-width:90%}
+.hum .lab{position:absolute;z-index:2;font:400 .9rem/1 var(--px);color:var(--dim)}
+.sharpen .assist,.hum .assist{bottom:calc(.7rem + var(--sb))!important}
+.mesh .assist{bottom:calc(.7rem + var(--sb))!important}
+.mesh .score.time b{font-size:2rem}
+.node{position:absolute;left:0;top:0;width:0;height:0}
+.node i{position:absolute;left:-.62rem;top:-.62rem;width:1.24rem;height:1.24rem;background:#10131d;box-shadow:inset 0 0 0 .22rem var(--dim);clip-path:var(--cut)}
+.node i::before{content:"";position:absolute;inset:-1.1rem}
+.node::before{content:"";position:absolute;left:-2.1rem;top:-1.7rem;width:4.2rem;height:3.4rem}
+.node span{position:absolute;left:0;transform:translateX(-50%);white-space:nowrap;font:400 .84rem/1 var(--px);background:#10131dd0;clip-path:var(--cut);padding:.32rem .5rem .26rem;color:#cfd3e2}
+.node.up span{bottom:.95rem}.node.dn span{top:.95rem}
+.node.half span{color:var(--amber)}.node.ok span{color:#a5f0b8}
+.node.half i{box-shadow:inset 0 0 0 .22rem var(--amber)}.node.ok i{box-shadow:inset 0 0 0 .22rem #6fdc8c}
+.node.box i{width:1.5rem;height:1.5rem;left:-.75rem;top:-.75rem;background:var(--amber);box-shadow:inset 0 0 0 .2rem #23130a}
+.node.box.ok i{background:#7fe39a}
+.node.lit i{background:#fff!important;box-shadow:0 0 0 .2rem #7fe39a!important}
+.mesh .nodes{position:relative;z-index:1}
+.mesh .tip{max-width:56%}
 </style>
 </head>
 <body>
@@ -122,7 +169,7 @@ html:not(.touch) #pad{display:none}
   <div id="eyes"><i class="p"></i><i class="h"></i></div>
   <div id="card"></div>
   <div id="busy"><i></i><i></i><i></i></div>
-  <section id="title"><canvas class="face" id="ft" width="198" height="248" aria-hidden="true"></canvas><div class="in"><h1><img src="g-8e1e56ed/logo.webp" alt="Jiro Cutie"></h1><p>Everyone in this town knows your face. You’ve never been here before.</p><div id="tb"></div></div></section>
+  <section id="title"><canvas class="face" id="ft" width="198" height="248" aria-hidden="true"></canvas><div class="in"><h1><img src="g-0e1d1a24/logo.webp" alt="Jiro Cutie"></h1><p>Everyone in this town knows your face. You’ve never been here before.</p><div id="tb"></div></div></section>
   <div id="layer"></div><div id="toasts"></div>
   <div id="turn"><div><i></i><b>Turn your phone<br>sideways</b></div></div>
   <div id="load"><b>JIRO CUTIE</b><span><i></i></span></div>
@@ -168,7 +215,7 @@ An envelope slides under the door. A ferry ticket. Five hundred pesos. And a bra
 | The shape shifts its weight from one foot to the other.
 | dad: Not the kind you can help with.
 | dad: No. That's not true. Go and see the house.
-* "Fine. Five days."
+* "Fine. Five days." ; fine5
 | me: Fine. Five days.
 | dad: You didn't even ask how much.
 | me: Would you have told me?
@@ -377,6 +424,51 @@ lola: The room is at the end of the hall. It's clean. Don't move the calendar.
 It isn't a guest room. It's a room that somebody left in the middle of a sentence.
 @explore room
 @set seen_room
+
+# kencall
+@go 16.3
+@turn hero 1
+@pose phone
+@sfx unlock
+My phone starts buzzing its way across the desk. It's a video call.
+@name kenji Kenji
+@set ken0
+@call kenji
+kenji/shock: You're alive!
+me/side: Was that in question?
+kenji/worry: Your location says you're in the sea. I've been watching a blue dot drown since four o'clock.
+Kenji. My cousin, on my mother's side. Fourth year, Information Technology. He owns nine chargers, and he can never find one.
+kenji/smile: So? Is it haunted?
+me/worry: There's a missing person poster here, from 1999. It's got my face on it.
+kenji/laugh: Send it!
+I send it.
+@wait 500
+He stops laughing so quickly that I think the call has frozen.
+kenji/think: ...Nobody edited this. People always get the ears wrong.
+me: It's paper, Kenji. It's older than we are.
+me/side: And there's a photo of him in this room. I held it up to my phone, and my phone unlocked.
+kenji/tired: Okay. That's just math. That happens with twins. And sometimes it happens with...
+me: With what?
+kenji/side: Bad lighting.
+He looks to the left when he says it. He's a terrible liar. It's the best thing about him.
+* [me] "Can you find out who he was?" ; self+1
+| me: Can you find out who he was?
+| kenji/idea: I can find out what he had for breakfast. Give me a day.
+* "Don't tell Pa about the poster."
+| me/worry: Don't tell Pa about the poster.
+| kenji/smile: I fix your dad's wifi. We talk about clocks. It isn't going to come up.
+* "It's probably nothing."
+| me: It's probably nothing.
+| kenji/tired: That's what people say right before they show me a laptop with soup in it.
+kenji: Where are you sleeping? Is there internet?
+me: There are candles.
+kenji/shock: I'm coming over there.
+me/worry: You can't. What about your thing? The defense?
+kenji/side: It's all online now. I can do it from anywhere.
+He's looking to the left again.
+kenji/grin: Afternoon ferry, tomorrow. Don't plug anything in without me.
+@call off
+@pose idle
 @go 15.0
 @turn hero -1
 @pose gsit
@@ -509,7 +601,15 @@ mon: Enjoy the fiesta.
 @amb birds
 @music warm
 @show lola
+?if met_kenji
+@npc kenji 11.0 -1 nap -1.3
+?end
 lola/smile: Thursday. You can hear it. The fish trucks are in a better mood.
+?if met_kenji
+Kenji's at the kitchen table, asleep, sitting up. The end of his tie is in somebody's coffee.
+lola: That one talks all night. "Semicolon," he says. "Semicolon."
+lola/smile: I asked him for his face, and he gave it to me so politely. Do you know how long it's been since I've met somebody _new_?
+?end
 ?if knows_dad
 She sets a cup in front of me and her fingers stay on the rim.
 lola: You climbed the tower. You smell of brass.
@@ -526,6 +626,9 @@ lola: And? Has my island said anything useful to your useful face?
 me: They mostly stare.
 lola: Then go where it's too dark to stare. At night, people tell the truth. It's cheaper.
 ?end
+?if met_kenji
+@text kenji found some things. come by. bring coffee. bring YOU
+?end
 @hide
 @hub
 
@@ -539,7 +642,13 @@ lola: Then go where it's too dark to stare. At night, people tell the truth. It'
 @music warm
 @show lola
 The shell window rattles in its frame. The wind has changed.
+?if met_kenji
+@npc kenji 11.2 -1 laps -.7
+?end
 lola: Storm on Saturday. My knees say so, and the radio agrees with my knees.
+?if met_kenji
+kenji/worry: So does my app. When her knees and my app agree, I charge everything.
+?end
 lola/smile: He always comes back on the twenty-third, that storm. Like he forgot his hat.
 ?if clues>8
 I have a head full of other people's nights. None of them fit together yet.
@@ -1026,6 +1135,11 @@ On the radio, a pause as long as the one before that would get you fired.
 @amb radio
 @music warm
 vee: Back again. You know people pay for therapy.
+?if vee_knows & !vee_said
+vee/smile: And good evening to my one listener on the internet. My technical department tells me you've been there for fifteen years.
+vee/sad: You could have called, you know. I'd have played you something.
+@set vee_said
+?end
 ?if has_coffee
 vee: Is that coffee? Put it through the slot and nobody gets hurt.
 @set vee+1 -has_coffee
@@ -1230,6 +1344,10 @@ I read her the one about the clocks again.
 lola: There's another thing. Don't ask me tonight.
 me: What thing?
 lola: You'll know when you're holding it.
+?if met_kenji
+@set ringing
+-> ken_button2
+?end
 @hide
 @slot
 
@@ -1318,6 +1436,10 @@ mon: Smart. Tomorrow night, at the stone, in front of everyone. We'll make it ni
 @at 18.7 1
 @pose back
 I can't sleep, so I put the whole night on the wall, under the calendar.
+?if met_kenji
+@npc kenji 15.2 1 type -.9
+Kenji sits on the bed with his laptop and doesn't say anything. If I get stuck, all I have to do is ask him.
+?end
 @game board
 ?if culprit=lola
 @heart
@@ -1354,6 +1476,9 @@ But if it was him, why did he write "light is burning"?
 @show lola
 Saturday. The twenty-third.
 She's already dressed. A good blouse, the shawl, a comb with pearls on it. She's dressed like someone who's going out.
+?if button
+The doorbell's in her lap. It's warm. She's been holding it since last night.
+?end
 ?if truth
 -> confess
 ?end
@@ -1433,11 +1558,26 @@ She folds her hands back up and puts them away.
 ?if knows_dad
 @at 17.2 1
 @pose phone
+?if ken_true
+Through the wall I can hear Kenji, in his tie, talking to three professors and a very bad connection.
+kenji/worry: No, sir. It isn't a simulation, sir. That's my window.
+?end
 My phone is on his desk, on top of his seaman's book, under his calendar. I call my father.
 It rings for a long time. Then forty clocks.
 dad: Is the light on?
 me/sad: No, Pa. It's been off since you left.
 He doesn't say anything. All forty of them say it for him.
+?if listener
+me: I know about the radio, Pa. The one listener.
+A chair creaks, a long way away.
+dad: ...She reads the tides very well.
+?end
+?if button
+dad: Somebody rang me last night. They didn't say anything.
+me: For how long?
+dad: Eleven minutes.
+dad: I could hear the shell window.
+?end
 * "Why didn't you just tell me?"
 | me/angry: Why didn't you just tell me?
 | dad: Because you'd have looked at me the way they did.
@@ -1457,6 +1597,20 @@ dad: ...She said that?
 me: She's got the comb on.
 @set dad_coming
 dad: What time is the last ferry?
+?if met_kenji
+@sfx door
+@npc kenji 14.7 1 idle -.5
+The door flies open. It's Kenji. He's got his tie on, and no shoes.
+@show kenji
+kenji/shock: Tell him to go _downstairs_!
+me/shock: What?
+kenji/shock: Mama's outside! She's been outside your house since ten! She brought a _cooler_!
+me/angry: You told Tita?
+kenji/worry: I told her you were "fine"!
+A long way away, through my phone and a closed window, somebody leans on a car horn.
+dad: ...There's a car.
+@hide
+?end
 ?else
 me: Come home, Pa.
 dad: Is that what she wants, or what you want?
@@ -1470,6 +1624,12 @@ He calls back a minute later, and all he says is:
 dad: Is the light on?
 me: Which light, Pa?
 dad: ...Never mind. Eat something.
+?end
+?if net
+One by one, the bars on my phone go out. Three. Two. One. Then there's a small green light up in the corner, and a word.
+_PAROLA._
+?elif met_kenji
+One by one, the bars on my phone go out. Three. Two. One.
 ?end
 ?if generator
 -> tala3
@@ -1523,6 +1683,10 @@ tala: I'll stay up here with the engine. You go and be looked at.
 @cam 9.6 11.5 2.1
 The whole island comes up the hill with candles, holding their hands around the flames.
 They leave a space around me. It's exactly the size of one person.
+?if met_kenji
+@npc kenji 12.15 -1 pup -.45
+Kenji walks straight into it. I don't think he even noticed. He's looking for a signal.
+?end
 @cam
 @npc mon 8.5 1 proud -.5
 @show mon
@@ -1543,6 +1707,14 @@ lola: {name}, give me your arm. These people are standing in my way.
 @set him=2
 @colorback
 And there I am.
+?elif met_kenji & homes>0
+@show kenji
+kenji/worry: Hey. Hey! {name}! Say something stupid!
+It takes me a while to find it. It's right at the bottom.
+me/sad: ...Your tie's a clip-on.
+kenji/bare: There you are.
+@set him=5
+@colorback
 ?end
 @show mon
 ?end
@@ -1578,6 +1750,18 @@ lola: My son was in the water that night, holding on to Isko. I was in the tower
 lola: Mon asked me for twenty minutes of dark, so he could bring in a boat. I gave it to him.
 lola/sad: Then I couldn't light it again. I put it out. It was me. My son carried it for me, because I let him.
 Somewhere a candle goes out, and somebody lights it again off a neighbor's.
+?if met_kenji & dad_coming
+@npc kenji 12.9 -1 plight -.9
+@show kenji
+Kenji's holding his phone up over the crowd, the way people do at concerts. His arm is shaking.
+?if net
+There isn't any signal on this hill. There are only lunchboxes.
+?else
+He's got one bar. He's standing on the tips of his slippers to keep it.
+?end
+On the screen there's the inside of a car, and rain, and a man with one hand over his mouth.
+He heard. He heard all of it.
+?end
 @show mon
 @pose mon scared
 mon: She's an old woman. She's confused. She's...
@@ -1594,6 +1778,10 @@ isko: He came down for me. The light was still on when he got me by the collar. 
 The loudspeakers on the church crackle. Every radio on the hill wakes up at once.
 vee: This is ninety-eight point seven. I have a recording. It's twenty-seven years late. I'm sorry.
 tape: _...all boats. Bring everything that floats. Please..._
+?if engine
+@sfx truck
+And under his voice, quite clearly now, there's an engine with a loose belt. Everybody on that hill knows that belt.
+?end
 ?end
 A man near the front says, not very loud: "White sleeve."
 Then a woman, further back: "He had me by the hair. He kept saying sorry."
@@ -1705,6 +1893,29 @@ A big light tells you there's land. The small ones tell you where to put your fe
 @sfx bell
 Then the bell. He's ringing it until somebody tells him to stop. Nobody does.
 ?end
+?if met_kenji
+@sfx unlock
+@call kenji
+kenji/shock: {name}! Are you looking? Look down! Look at the _hill_!
+?if net
+All over the hill, in every hand, the phones are blinking. Two short, one long. I can't tell who started it.
+kenji/laugh: I only sent it _once_! They're passing it on!
+?else
+kenji/laugh: You can see it from _everywhere_! You can see it from the burger place!
+?end
+?if listener
+kenji/bare: Listen. I've put you on Vee's stream. There's one listener.
+me/worry: What do I say?
+kenji/bare: He asks you every night, doesn't he?
+@call off
+Every night, late. Two short, one long, on a door that's already open.
+@wait 700
+me/smile: Pa.
+me/smile: The light is on.
+@wait 1200
+?end
+@call off
+?end
 I stay up until it's morning. I don't want to be the one who lets it go out.
 @beam off
 @fade black
@@ -1712,7 +1923,19 @@ I stay up until it's morning. I don't want to be the one who lets it go out.
 @amb sea
 @music theme
 @crowd pier
+?if met_kenji
+@npc kenji 8.2 1 nap -1.42
+?end
 @wait 1200
+?if met_kenji
+?if ken_true
+Kenji's asleep on the mango crates, sitting up, with his laptop open next to him. The chicken is reading his e-mail.
+It's from Room 304.
+_Passed. All of us stayed up to watch. Is the light still on?_
+?else
+Kenji's asleep on the mango crates, sitting up. The chicken's keeping an eye on his bag.
+?end
+?end
 The first ferry comes in with the sun behind it.
 @npc pa 3.6 1 idle 0
 @cam 4.6 8.2 1.6
@@ -1722,6 +1945,10 @@ One man gets off, with one bag. He walks like the planks might remember him.
 @cam
 People on the pier stop talking. A woman stops counting change.
 Nobody walks backwards.
+?if met_kenji & dad_coming
+@npc tita 5.3 -1 talk -.5 f3
+Behind him a small woman with a cooler is telling the captain how to park.
+?end
 ?if court3
 @npc dado 13.4 -1 idle -.7
 Coach Dado is standing by the crates, holding something red, folded into a square.
@@ -1747,10 +1974,23 @@ We've decided to share.
 @music tense
 ?if truck
 me/angry: Ask him where his truck was.
+?if plate & met_kenji
+@npc kenji 12.4 -1 laps -.7
+@show kenji
+kenji/proud: Everybody? If you could all please look at the lighthouse.
+@sfx lock
+@flash
+@art ph_plate
+The whole side of the tower goes white. Then it turns into a photograph, six floors high. Rain. Two headlights. A number plate.
+Somebody near the front reads it out loud, slowly, the way you'd read a name on a stone.
+@art off
+me/angry: That's eleven-thirty. The light was on. He was underneath it.
+?else
 I hold up the photograph. It goes from hand to hand, from candle to candle. A small tower, a light, two headlights.
 @pose lift
 me/angry: That's eleven-thirty. The light was on. He was underneath it.
 @pose idle
+?end
 ?elif boat_asked
 me/angry: Ask him about the boat with no lights. And ask him who was hungry enough for sixteen burgers.
 Sister Ruth's story. Kuya Bok's mother's handwriting. On their own they were a choir and a joke. I say them one after the other, and they stop being funny.
@@ -1759,6 +1999,10 @@ me: Ask him what he meant by "twenty minutes." He said it to me on the pier last
 ?end
 @pose mon scared
 mon: That's... the resolution on that is very...
+?if plate & met_kenji & truck
+@show kenji
+kenji/smile: It's excellent, sir. I can go bigger.
+?end
 @show isko
 @npc isko 13.0 -1 talk -.3
 isko: You were never in the water, Mon. You came out of the church with dry shoes.
@@ -1773,7 +2017,19 @@ They cheer. They carry me a little. It's nice, for about a hundred steps.
 @bg tower1
 @amb night
 @music off
+?if met_kenji
+@npc kenji 28.8 1 laps -.4
+?end
 It's only later that I notice what no one is asking.
+?if met_kenji
+@show kenji
+Kenji's typing up the report, because the policeman types with one finger.
+kenji/think: {name}? There's a box here. "Other persons present." What do I put?
+?if notasked
+kenji/sad: They left it empty last time.
+?end
+@hide
+?end
 Mon was at the bottom. Elias was in the sea. So whose hands were on the lamp?
 @bg sala1
 @show lola
@@ -1800,6 +2056,13 @@ It's so easy. Everyone has been holding the door open for me since Tuesday.
 me: It was me. I left the light.
 Somebody starts to cry, with something that sounds a lot like relief.
 Nobody touches me. They just move back, a little at a time, until there's a path, and the path goes to the sea.
+?if met_kenji
+@show kenji
+@pose kenji scared
+kenji/shock: No. NO. That isn't... he's my _cousin_! His name's {name}! He can't even swim!
+Everybody's very kind to him about it. That's the worst part.
+@hide
+?end
 @show lola
 lola/shock: No. No, that isn't... {name}. That isn't his to...
 @hide
@@ -1814,6 +2077,10 @@ isko: He sat right there.
 me: Where the ice box goes.
 isko: He didn't say anything either.
 @hide
+?if met_kenji
+Kenji's in the back, with his bag on his knees. He takes off his glasses, and he looks at me for a long time without them.
+Then he puts them back on. He doesn't tell me what he saw.
+?end
 Behind us the island gets small, and dark, and finished with me.
 I did what he did. I took the bag from somebody at the bus stop. It's only now that I feel how heavy it is.
 @bg door0
@@ -1833,12 +2100,18 @@ I take the pen.
 It turns out I know how to write his name. My hand has been practicing without telling me.
 mon/smile: There. That's all it was. Twenty-seven years, and it was only ink.
 People clap. Then they look at their hands, as if they aren't sure whose idea that was.
+?if met_kenji
+Kenji doesn't clap. He closes his laptop. It's the loudest thing on the hill.
+?end
 @hide
 @fade black
 @bg pier0
 @amb sea
 @music off
 On Sunday morning I'm on the first ferry, with a heavy bag. That's when they bring down the tower.
+?if met_kenji
+Kenji's at the other end of the boat, with a light one. He hasn't said anything since last night. He says there's no signal.
+?end
 It doesn't fall the way they do in movies. It sits down slowly, like an old man.
 Then the point is just a hill, and the hill is just for sale.
 @bg door0
@@ -1863,6 +2136,14 @@ I put the pen down on top of the stone, next to the tenth name.
 @pose idle
 me: I'm nobody. I'm just the guy with the face.
 Mon's smile goes looking for the exits. Someone laughs. Someone else starts up the old song. The space around me closes, and I'm not in it anymore.
+?if met_kenji
+@show kenji
+kenji/sad: That's it? We're just... going?
+me: It isn't my town.
+kenji/side: No. Sure. It's fine.
+He looks to the left all the way down the hill.
+@hide
+?end
 -> go_home
 
 # leave
@@ -1878,6 +2159,14 @@ crew: Going so soon?
 me: It isn't my town.
 He holds the rope for a second longer than he needs to.
 crew: No. I suppose it wasn't his, either.
+?if met_kenji
+@npc kenji 6.9 -1 idle -.4 kenjib
+@show kenji
+Kenji's behind me, with his whole bag packed. There's a cable still hanging out of it.
+kenji/side: It's fine. We can always come back.
+He's looking to the left.
+@hide
+?end
 -> go_home
 
 # go_home
@@ -2893,6 +3182,559 @@ She's quiet for a while, chewing.
 lola: Every night, for a year. I never told her I knew it was her. I could hear her slippers.
 @hide
 @hub
+
+# ken1
+@bg pier0
+@at 17.0 -1
+@amb sea
+@music theme
+@npc kenji 5.2 1 pup -.3 kenjib
+The ferry's in. One person gets off, with his phone up over his head, like somebody trying to catch rain.
+@go 11.9
+@name kenji Kenji
+?if !ken0
+It's Kenji. My cousin, on my mother's side. Fourth year, Information Technology. He owns nine chargers, and he can never find one. I sent him a photo of the poster, and he stopped answering, and now I know why.
+?end
+@show kenji
+kenji/worry: One bar. _One._ How do people live here?
+kenji/grin: {name}!
+@pose kenji wave
+@wait 500
+@walk kenji 10.0
+From the waist up, he's got a job interview. From the waist down, he's on vacation.
+me/smile: Is that a tie?
+kenji/proud: It's for the panel. They only see this much.
+He makes a frame with his fingers, from his collar to the pocket with the two pens in it.
+Then he takes off his glasses and has a good look at me. He's done that since we were small. He says it's easier to recognize people when the edges are gone.
+kenji/bare: You look terrible.
+me/sad: I've been somebody else since Tuesday.
+kenji/bare: Okay. Well. I came to see _you_.
+He puts his glasses back on, puts an arm around my neck, and holds out the phone.
+kenji/grin: For Mama. Look alive.
+@photo selfie
+@art ph_selfie
+It's the first picture of me all week where I look like me.
+@art off
+Behind us, the fish lady crosses herself.
+kenji/think: Why's everybody looking at you like that?
+me: Like what?
+kenji: Like you're a loading screen.
+@hide
+@bg wall0
+@at 9.6 1
+@amb market
+@npc kenji 14.6 -1 phone -.4 kenjib
+@go 12.2
+@show kenji
+He holds his phone up to the poster. It draws a small green square around Elias Corvera's face. Then it swings around, and draws one around mine.
+@sfx tick
+@art ph_scan
+kenji/think: Ninety-four percent.
+me: Ninety-four percent what?
+kenji: That it's the same person. I get sixty for my own driver's license.
+@art off
+kenji/worry: _Insan_, nobody gets ninety-four. Twins get ninety-four. Twins, and...
+_Insan._ Cousin. He only calls me that when he's worried.
+?if ken0
+me/angry: You did that last night, too. Twins, and _what_?
+?else
+me/worry: Twins, and _what_?
+?end
+kenji/side: ...Some kinds of chickens.
+* [me] "You're looking left, Kenji." ; self+1
+| me/smile: You're looking left, Kenji.
+| kenji/tired: I know. I'll tell you when I'm sure. I don't do maybes. Maybes are how people lose their files.
+* [him] "Take that thing out of my face." ; him+1
+| me/angry: Take that thing out of my face.
+| It comes out low, and flat. It isn't how I talk.
+| The green square wobbles from me to the wall and back, looking for somewhere to sit.
+| kenji/shock: Whoa. Okay. Say something stupid. Quick.
+| me: ...Your tie's a clip-on.
+| kenji/smile: There you are.
+* "Did you eat, at least?"
+| me: Did you eat, at least?
+| kenji/laugh: That's what your dad always says! "Did you _eat_."
+| He does the voice. He's very good at the voice. Over at the fruit stand, a woman drops a mango.
+kenji/idea: So here's how we do this. You do the faces. I do the wires.
+kenji/proud: Anything with a battery, a password, or a bad picture, you bring it to me. And when you don't know what to do next, ask. I've got your whole notebook in a spreadsheet.
+me/shock: Since when?
+kenji: Since the ferry.
+me: And where will you be?
+@pose kenji pup
+@wait 350
+@turn kenji 1
+@wait 350
+@turn kenji -1
+@wait 350
+@turn kenji 1
+He turns around on the spot with the phone in the air, like somebody dancing with a very tall person.
+@turn kenji -1
+kenji/idea: There's wifi here. It's called "tantantaaan." Three a's at the end.
+@set met_kenji
+@hide
+@tut kenji
+@text kenji got the table by the window. bring me problems
+@hub
+
+# ken_number
+@bg ken0
+@show kenji
+me: There are two numbers I can't explain. The one that booked my ride, and the one that texted me "welcome home."
+kenji/idea: Give.
+He types with nine fingers. The tenth is holding his coffee.
+@sfx key
+kenji/grin: Number two's easy. It belongs to a store. Ice, rope, votive candles, phone credit.
+me/angry: Abad General. That's Mon.
+kenji: He _signed_ it. R.A. People who own a whole island never think that anybody's going to check.
+kenji/think: When did he send it?
+me: About ten minutes after he met me.
+kenji/think: So you scared him. Before lunch. What's he got to be scared of? You're a guy in a T-shirt.
+He scrolls up.
+kenji/worry: Number one's the strange one. I asked your friend with the helmet for the message. She sent me a screenshot, and the word "why."
+_One passenger, Tuesday's ferry. Please take it slowly on the hill. The brakes never like the second curve._
+It's a prepaid number. From the city. From _our_ city. Sent at four in the morning.
+me: Who'd know about the second curve?
+kenji/think: Somebody who's driven it. Or run up it. A lot.
+kenji/worry: And who do we know that's awake at four in the morning?
+@clue booking
+?if knows_dad
+me/sad: Pa.
+kenji/shut: Yeah.
+He couldn't tell me any of it. So he told the driver to go slowly.
+?else
+I know one person who's always awake at four in the morning. He says it's the clocks.
+* "It's a coincidence."
+| me/side: It's a coincidence.
+| kenji/side: Sure.
+| We're both looking to the left.
+* "I don't want to know yet."
+| me/sad: I don't think I want to know yet.
+| kenji/smile: Okay. Then I don't, either.
+| He closes the window on his screen, gently, the way you'd close a door on somebody who's sleeping.
+?end
+@set ken_number
+@hide
+@hub
+
+# ken_stream
+@bg ken0
+@show kenji
+kenji/laugh: Did you know that your radio lady is on the internet?
+me/side: Vee? Vee hates the internet.
+kenji: Somebody set up a stream in 2011, and nobody ever switched it off. It's running on a computer under the bakery stairs. There's flour in the fan.
+kenji/proud: It didn't have a password. I gave it one. That's not hacking. That's closing somebody's gate.
+He scrolls. Then he stops scrolling.
+kenji/think: It keeps a list of who's listening. There's only ever one.
+me: One what?
+kenji: One listener. They come on at nine, they stay until she says good night, and then they go. Every night. For fifteen years.
+He takes off his glasses and wipes them. They weren't dirty.
+kenji/bare: I know this address, {name}. I set up the router.
+kenji/bare: It's your house.
+@heart
+My father says he can't stand the radio. He says that it makes the clocks nervous.
+But every night, late, he comes and stands outside my door, and he asks me if the light is on.
+I always thought he meant the lamp.
+@clue listener
+* "Does Vee know she's got somebody?" ; vee+1 vee_knows
+| me: Does Vee know that she's got somebody?
+| kenji: She thinks it's nobody.
+| me/think: Tell her it's one. Don't tell her who.
+| He writes it carefully. He reads it out to me twice. Then he presses send, and we both look at the ceiling for a while.
+* "Don't let anybody turn that off."
+| me/sad: Don't let anybody turn that off.
+| kenji/smile: It's on a battery now. And the battery's on a battery.
+@set ken_stream
+@hide
+@hub
+
+# ken_file
+@bg ken0
+@show kenji
+kenji/tired: I found the inquiry. The official one, from 1999. Two hundred and fourteen pages, and somebody scanned it upside down.
+me: You read it?
+kenji: Twice. Once for what's in there, and once for what isn't.
+kenji/angry: Page one. "The Commission thanks Mr. Ramon Abad for the loan of his truck."
+?if truck
+me/angry: _His truck._
+kenji/angry: They drove around in it. They had lunch in it.
+?end
+?if darkboat
+kenji: Page ninety. "Choir. Emotional."
+me/sad: That's eleven people, standing in the sea, with lamps.
+kenji/angry: It's two words, _insan_.
+?else
+kenji: Page ninety just says, "Choir. Emotional." I don't know what that means. Somebody should ask a choir.
+?end
+kenji/think: They talked to forty-one people. The ticket man. A deckhand who'd slept through it. A boy who saw a dog.
+kenji: So. Who lived in that lighthouse?
+me: Elias. And his mother.
+He turns the laptop around. It's page thirty-one, and there's only one line on it.
+_CORVERA, Caridad. Mother. Blind. Not a witness._
+@heart
+me/shock: ...Nobody asked her.
+kenji/sad: Two hundred and fourteen pages. Twenty-seven years. And nobody asked her.
+kenji/think: It isn't even a lie. It's an empty box. My professor wouldn't let you hand that in.
+@clue notasked
+* [me] "I asked her. She said she was asleep." {asleep} ; self+1
+| me: I asked her. I said, what happened that night? She said she was asleep.
+| kenji/think: That isn't what happened. That's where she was.
+| I hadn't thought of it like that.
+* "Can you print that page?"
+| me: Can you print that page for me?
+| kenji/tired: I've got nine chargers and no printer.
+| So he copies it out by hand, on the back of his ferry ticket, in very neat capitals. It only takes him a few seconds. That's what's wrong with it.
+* [him] "She wouldn't have told them." ; him+1
+| me: She'd never have told them. She'd have sat on her hands.
+| kenji/worry: You've known her since _Tuesday_.
+| I have. It isn't me who's surprised.
+@set ken_file
+@hide
+@hub
+
+# ken_photo
+@bg ken0
+@show kenji
+I hand him Vee's second print. The tower, and the rain, and the two headlights.
+kenji/think: Who took this?
+me: A nine-year-old.
+kenji/smile: She's got steadier hands than my whole section.
+kenji/idea: Okay. Rain's never in the same place twice. A truck is. So we keep what stays still, and we throw away what moves.
+@game sharpen
+@photo plate
+@show kenji
+kenji/shock: There. There!
+_ABD 014._
+me: Fourteen.
+kenji/think: You have to pay extra for a zero in front. That's a vanity plate.
+kenji/grin: He already _had_ the number. He just needed fourteen people to go with it.
+@clue plate
+me: Can you make it any bigger?
+kenji/proud: {name}. I can make it as big as a _building_.
+@set ken_photo
+@hide
+@hub
+
+# ken_tape
+@bg ken0
+@show kenji
+I give him the cassette. He holds it up to the light, like an X-ray.
+kenji/smile: My dad uses one of these to level the electric fan.
+me: There's something under the voices. I can't tell what it is.
+kenji/think: What's under the voices is twenty-seven years of hum. But hum's easy. You find out exactly what it's saying, and then you say the opposite.
+@game hum
+@show kenji
+The hum lies down. The rain is still there. So is my father, asking for ropes.
+And underneath my father, there's something that isn't the sea.
+@sfx truck
+kenji/shock: That's an engine.
+kenji/think: Diesel. And it's got a loose belt, hear it? Eee, eee, eee. It starts. It turns around. It goes.
+me/shock: At twelve-fourteen?
+kenji/angry: At twelve-fourteen. Somebody's on the radio, begging for ropes. And somebody's downstairs, starting his truck.
+@heart
+@clue engine
+He takes off his headphones, and then his glasses, and puts them down next to each other.
+?if knows_dad
+kenji/bare: That's him, isn't it? On the radio.
+me/sad: Yes.
+kenji/bare: He sounds like you.
+?else
+kenji/bare: {name}. That voice.
+me/sad: I know.
+kenji/shut: Okay. I'm not saying anything.
+?end
+@set ken_tape
+@hide
+@hub
+
+# ken_batt
+@bg ken0
+@show kenji
+me: Have you got any batteries? Big ones. Size C.
+kenji/laugh: What have you got back there, a submarine?
+He goes through his bag. Three chargers. A soldering iron. A lunch that his mother packed on Monday.
+kenji/idea: Hold this. Don't lick it.
+He takes a power bank, two paper clips, and the foil from a stick of gum, and he does something that would make an electrician cry.
+@sfx good
+@set batteries
+kenji/proud: Six volts. You can play it until June.
+@hide
+@hub
+
+# ken_button
+@bg ken0
+@show kenji
+I tell him about the biscuit tin. Twenty-seven letters, and nobody she could ask.
+He doesn't make a joke. He listens with his mouth a little bit open, the way he listens to a machine that's about to tell him what's wrong with it.
+kenji/think: She can't use a screen. So there's no screen. One button. A big one.
+kenji/idea: You read. I'll record.
+@fade black
+It takes a long time. By number nine I've stopped hearing whose voice it is.
+?if slot>1
+@bg sala1
+?else
+@bg sala0
+?end
+@amb room
+@music warm
+@npc kenji 10.4 -1 idle -.5
+-> ken_bell
+
+# ken_button2
+There's a noise out on the porch, like somebody trying very hard not to blow his nose.
+@npc kenji 3.6 1 idle -.5
+@walk kenji 5.7
+@show kenji
+kenji/side: I wasn't listening.
+me: Kenji.
+kenji/sad: I was listening a _little_.
+He looks at the letters, and at her hands, and at the letters again. His mouth's a little bit open. That's how he looks at a machine that's about to tell him what's wrong with it.
+kenji/think: She can't use a screen. So there's no screen. One button. A big one.
+kenji/idea: Read them to me. All of them. I'll record.
+@fade black
+It takes half the night. By number nine I've stopped hearing whose voice it is.
+@bg sala1
+@npc kenji 5.7 1 idle -.5
+-> ken_bell
+
+# ken_bell
+@show lola
+He puts it in her lap. It used to be a doorbell. Tantan says the coffee shop never needed one.
+@show kenji
+kenji/worry: It's, um. It's a doorbell, ma'am. You press it, and it reads you a letter. You press it again, and it reads you the next one.
+@show lola
+She turns it over twice. She finds the four screws, and the edges.
+lola/smile: You sanded it.
+kenji/shut: It had corners.
+She presses it.
+@sfx chime
+_"Nay. I have a room. It has one window and it faces a wall."_
+It's my voice, and they're his words. Between the two of us, that's nearly him.
+lola/sad: Again.
+She presses it again. She does that for a while. Nobody's in a hurry.
+Kenji takes off his glasses. She can't see that. He does it anyway.
+@show kenji
+kenji/bare: There's one other thing it does, ma'am. If you give it two short ones, and then a long one.
+@show lola
+lola: What does it do then?
+kenji/bare: It calls him.
+@music off
+@heart
+She takes her hand away from it, slowly, as if it were asleep.
+lola/sad: No. Not yet.
+lola: But put it where I can reach it.
+@set button lola+2
+@clue doorbell
+@hide
+?if ringing
+@set -ringing
+@slot
+?end
+@hub
+
+# ken_dad
+@bg ken0
+@show kenji
+me/sad: Kenji. It's Pa.
+He doesn't ask me what's Pa. He closes the laptop.
+@pose kenji sit
+kenji/shut: Yeah.
+me/shock: You _knew_?
+kenji/sad: Twins, and fathers and sons. Ninety-four percent. I looked it up on the ferry.
+me/angry: You told me _chickens_!
+kenji/worry: You were halfway up the stairs, _insan_. You don't shout at somebody who's on the stairs.
+He holds out his coffee to me. It's mostly sugar.
+me/sad: He's been telling people the wrong name. My whole life.
+He takes off his glasses, and thinks about that.
+kenji/bare: When I finished grade six, Mama had to work. So your dad came. He wore a tie. He clapped in all the wrong places.
+kenji/bare: I don't know what his name is. But _that_ guy came.
+?if slot>1
+I look at the orchids for a while. They're good orchids.
+?else
+I look at the table for a while. It's a good table.
+?end
+* "He could have just told me." ; self+1
+| me/angry: He could have just told me.
+| kenji/think: He gave you a key. That's a support ticket. It's a really _bad_ support ticket. It only says, "It's broken, please come."
+* "Don't say anything to Tita."
+| me/worry: Don't say anything to Tita. Not yet.
+| kenji/side: I haven't told Mama anything.
+| me: Kenji.
+| kenji/worry: She asked me how you were! I said "fine"! She said, "What _kind_ of fine?"
+@set ken_dad
+@hide
+@hub
+
+# ken_net
+@bg ken0
+@show kenji
+There are eight lunchboxes in front of him, in a row. Each of them has a light on it, about the size of a grain of rice.
+kenji/proud: That's it. That's my capstone.
+me/side: It's lunch.
+kenji/angry: It's a _network_.
+kenji/think: There's one cell tower on this island. It's on the roof of the barangay hall. When there's a storm it's the first thing that goes, and then nobody can call anybody.
+kenji/idea: But a phone can always shout as far as the next house. So it tells the box, and the box tells the next box. There's no tower. It's just neighbors.
+?if lower
+me/think: A big light tells you there's land. The small ones tell you where to put your feet.
+kenji/shock: Who said that?
+me: Sister Ruth. And a hymn.
+He writes it on the back of his hand.
+kenji/smile: That's my introduction.
+?end
+kenji/proud: It's called PAROLA. "Phones Able to Relay Or Link Anywhere."
+me/smile: You called it "lighthouse."
+kenji/smile: In _February_. I'd never even seen one.
+kenji/worry: I've only tried it in a corridor. The guard made me take it down. What I need is roofs.
+For once this week, I'm the right person to ask. Everybody on this island has a roof, and every one of them looks at my face.
+@game mesh
+@bg ken0
+@show kenji
+?if boxes<8
+On his screen, a row of green dots holds hands across the island. He's got a lunchbox left over. He puts it back in his bag, very quietly, as if somebody might ask for it.
+?else
+On his screen, eight green dots hold hands across the island.
+?end
+kenji/shock: It's holding.
+@sfx unlock
+Somewhere down the road, a phone pings. Then another one. Then about sixty of them, not quite together, like our house at noon.
+kenji/laugh: It's _HOLDING_!
+@clue net
+@set net
+@hide
+@hub
+
+# ken_true
+@bg ken0
+?if slot>1
+@npc kenji 5.6 1 back -.9
+?else
+@npc kenji 6.7 1 back -1.0
+?end
+Kenji's gone to get us something to drink. His laptop lights up. I don't mean to read it. It's a very large font.
+_FINAL REMINDER. Capstone defense, Saturday, May 23, 1:00 PM, Room 304. Students must attend IN PERSON._
+?if slot>1
+@npc kenji 3.0 -1 idle -.6
+?else
+@npc kenji 2.9 1 idle -.9
+?end
+@show kenji
+?if slot>1
+kenji/smile: Your lola let me use the good mugs. What?
+?else
+kenji/smile: They've got ube latte. What?
+?end
+me: "In person."
+kenji/side: That's just a template. They send that to every...
+me: You're looking left.
+@pose kenji sad
+He puts the cups down. One, and then the other.
+kenji/sad: If I'm not there, I fail. Then it's one more year. It's fine. I like the canteen.
+?if ken0
+me/angry: You told me it was online. You looked right into the camera.
+kenji/sad: I looked a little bit to the left of it.
+?else
+me/angry: You told me they'd only see you from the waist up.
+kenji/sad: Well, now they won't see me from the waist up either.
+?end
+A gecko on the wall decides that it's got somewhere else to be.
+me/angry: Why would you _do_ that?
+kenji/angry: Because you said there was a poster with your _face_ on it! What was I supposed to do? Send you a _thumbs up_?
+kenji/tired: Everybody calls me when something's broken. "Kenji, the printer." "Kenji, the wifi." It's okay. I like it.
+?if fine5
+kenji/sad: You never call. You just say, "Fine. Five days."
+?else
+kenji/sad: You never call. You just say that you're fine.
+?end
+@heart
+* [me] "There's a boat at six. You could still make it." ; self+1
+| me/sad: There's a boat at six in the morning. You could still make it.
+| kenji/sad: And tomorrow night you'd be up there by yourself, with the whole town looking at you.
+| me: I'd be fine.
+| kenji/angry: What _kind_ of fine?
+* "What does the panel want to see?"
+| me/think: What does the panel want to see?
+| kenji/tired: That it works.
+| me: So there's a storm tomorrow, and one cell tower, and two thousand people on a hill.
+| kenji/think: ...Say that again. Slower.
+* [him] "I ran down those stairs for one person, once." ; him+1
+| me: I ran down all those stairs for one person, once. I'd do it again.
+| kenji/worry: Don't say it in his voice. Say it in yours.
+| me/sad: ...I'm glad you came, Kenji.
+| kenji/smile: There you are.
+@pose kenji think
+The light from the screen catches his glasses, and they go completely white.
+kenji/idea: Field test.
+me: What?
+kenji/grin: I can't go to Room 304. So Room 304 can come to me. Live. In an actual storm.
+He's already typing. _Dear Sirs and Ma'ams._ He straightens his tie to do it.
+@set ken_true
+@hide
+@hub
+
+# ken_home
+@bg ken0
+@show kenji
+@today home_day
+?if homes<1
+-> ken_home1
+?elif homes<2
+-> ken_home2
+?end
+-> ken_home3
+
+# ken_home1
+@set homes=1
+kenji/smile: Do you remember when I fixed your clocks?
+me/smile: You were nine.
+kenji/laugh: It was a birthday present! All forty of them, to the _second_. I had a checklist.
+me: And at midnight they all went off at the same time.
+kenji/laugh: The dog next door had to be _talked_ to.
+me/think: I heard Pa on the stairs. I thought he was going to shout.
+kenji/think: He didn't, though. He sat down on the floor, in the middle of it, in his pajamas. He was laughing. I thought I'd broken him.
+me: And the next day he set them all wrong again. One by one. It took him a week.
+kenji/worry: Who _does_ that?
+?if log
+I think I know why, now. This way, it's never eleven thirty-four all over the house at the same time.
+?else
+I never asked him. In our house you don't ask the clocks.
+?end
+-> ken_home_end
+
+# ken_home2
+@set homes=2
+kenji/smile: You know what I brought for lunch the first time I stayed over at your house? Sardines.
+me/shock: You didn't.
+kenji/worry: Nobody _told_ me! Your dad got up, and went outside, and stood in the yard. It was raining. I thought it was the smell.
+me/sad: How long was he out there?
+kenji/think: Until I'd finished crying, I think. Then he came in, all wet, and he opened the window, and he sat down next to me. And he ate one.
+kenji/smile: _One._ He chewed it for about a year. He said, "It's very good, Kenji."
+My father can't look at a puddle. My father ate a sardine, because a boy had brought it.
+-> ken_home_end
+
+# ken_home3
+@set homes=3
+kenji/smile: You used to hate it that you didn't look like anybody.
+me: I did not.
+kenji/laugh: You cried! At my birthday! You said, "Kenji looks like Tita, and I don't look like _anyone_."
+me/shock: I was _six_.
+kenji/smile: So I gave you my glasses. For the whole day. So you'd look like me.
+me/grin: I walked into a door.
+kenji/laugh: You walked into _two_ doors!
+Now there's a whole island that says I look like somebody. You should be careful what you cry about at birthdays.
+He takes his glasses off, and holds them out to me.
+kenji/bare: Offer's still open.
+-> ken_home_end
+
+# ken_home_end
+@set him-2 self+1
+?if him<3
+@colorback
+?else
+@flash
+?end
+@pose kenji type
+For a few minutes I haven't been anybody's ghost. I'm just somebody's cousin.
+@hide
+@hub
 </script>
 <script>
 /* The website version: it can be installed like an app, and an installed game also plays without a connection. */
@@ -3041,14 +3883,14 @@ c+=texture(tD,p).rgb*uBloom;c=pow(max(c*uGainC+uLift*(1.-c),0.),uGamma);float l=
   async function place(n) {
     if (PL[n]) { lru = lru.filter(a => a !== n).concat(n); return PL[n]; }
     const pr = (async () => {
-      const [J, a, m, l] = await Promise.all([again(() => fetch(`g-8e1e56ed/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); })), img(`g-8e1e56ed/${n}_a.webp`), img(`g-8e1e56ed/${n}_m.webp`), img(`g-8e1e56ed/${n}_l.webp`)]); const q = await gunzip(unb(J.q)); const D = { n, J, A: tex(a), M: tex(m), L: tex(l), pb: unb(J.p), vb: gl.createBuffer(), va: gl.createVertexArray(), ch: [] };
+      const [J, a, m, l] = await Promise.all([again(() => fetch(`g-0e1d1a24/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); })), img(`g-0e1d1a24/${n}_a.webp`), img(`g-0e1d1a24/${n}_m.webp`), img(`g-0e1d1a24/${n}_l.webp`)]); const q = await gunzip(unb(J.q)); const D = { n, J, A: tex(a), M: tex(m), L: tex(l), pb: unb(J.p), vb: gl.createBuffer(), va: gl.createVertexArray(), ch: [] };
       gl.bindVertexArray(D.va); gl.bindBuffer(gl.ARRAY_BUFFER, D.vb); gl.bufferData(gl.ARRAY_BUFFER, q, gl.STATIC_DRAW); D.dv = new DataView(q.buffer, q.byteOffset, q.byteLength); // records are sorted by x: cut into chunks for culling
       let i0 = 0, lo = 1e9, hi = -1e9; for (let i = 0; i < J.n; i++) { const o = i * 38, x = D.dv.getInt16(o, true) / 250, u = D.dv.getInt16(o + 6, true) / 250, v = D.dv.getInt16(o + 12, true) / 250, z = D.dv.getInt16(o + 4, true) / 250; const a0 = Math.min(x, x + u, x + v, x + u + v), a1 = Math.max(x, x + u, x + v, x + u + v); lo = Math.min(lo, a0); hi = Math.max(hi, a1); if (i - i0 > 420 || i === J.n - 1) { D.ch.push([i0, i - i0 + 1, lo, hi]); i0 = i + 1; lo = 1e9; hi = -1e9; } }
       D.water = false; for (let i = 0; i < J.n; i++) if (D.dv.getUint16(i * 38 + 34, true) & 512) { D.water = true; break; } gl.bindVertexArray(null); return D;
     })(); PL[n] = pr; pr.catch(() => delete PL[n]); const D = PL[n] = await pr; lru.push(n); while (lru.length > 4) { const k = lru.shift(), d = PL[k]; if (k === cur.n || !d.A) { lru.push(k); break; } gl.deleteTexture(d.A); gl.deleteTexture(d.M); gl.deleteTexture(d.L); gl.deleteBuffer(d.vb); gl.deleteVertexArray(d.va); delete PL[k]; } return D;
   }
-  const SKY = {}; const sky = n => SKY[n] || (SKY[n] = img(`g-8e1e56ed/sky_${n}.webp`).then(i => ({ t: tex(i), w: i.naturalWidth, h: i.naturalHeight })));
-  const SHE = {}; const sheet = n => { const s = SHE[n]; if (s) { s.at = time; return s; } return SHE[n] = Promise.all([img(`g-8e1e56ed/${n}.webp`), img(`g-8e1e56ed/${n}_n.webp`)]).then(([a, b]) => { SHE[n] = { a: tex(a, 'a'), n: tex(b), w: a.naturalWidth, h: a.naturalHeight, at: time }; tidy(); return SHE[n]; }, () => { delete SHE[n]; return {}; }); };
+  const SKY = {}; const sky = n => SKY[n] || (SKY[n] = img(`g-0e1d1a24/sky_${n}.webp`).then(i => ({ t: tex(i), w: i.naturalWidth, h: i.naturalHeight })));
+  const SHE = {}; const sheet = n => { const s = SHE[n]; if (s) { s.at = time; return s; } return SHE[n] = Promise.all([img(`g-0e1d1a24/${n}.webp`), img(`g-0e1d1a24/${n}_n.webp`)]).then(([a, b]) => { SHE[n] = { a: tex(a, 'a'), n: tex(b), w: a.naturalWidth, h: a.naturalHeight, at: time }; tidy(); return SHE[n]; }, () => { delete SHE[n]; return {}; }); };
   function tidy() { const L = Object.keys(SHE).filter(k => SHE[k].a && SHE[k].w * SHE[k].h > 4e5 && k !== 'c_hero').sort((a, b) => SHE[a].at - SHE[b].at); while (L.length > 22) { const k = L.shift(), s = SHE[k]; if (time - s.at < 6) break; gl.deleteTexture(s.a); gl.deleteTexture(s.n); delete SHE[k]; } } // people nobody has seen for a while give their memory back
   /* ----- frame targets ----- */
   let W = 2, H = 2, q = 1, T = {}; const mk = (w, h, z, ms) => { const f = gl.createFramebuffer(), t = { f, w, h }; gl.bindFramebuffer(gl.FRAMEBUFFER, f); if (ms) { t.c = gl.createRenderbuffer(); gl.bindRenderbuffer(gl.RENDERBUFFER, t.c); gl.renderbufferStorageMultisample(gl.RENDERBUFFER, ms, gl.RGBA8, w, h); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.RENDERBUFFER, t.c); } else { t.t = tex(null, 0, w, h); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t.t, 0); } if (z) { t.z = gl.createRenderbuffer(); gl.bindRenderbuffer(gl.RENDERBUFFER, t.z); ms ? gl.renderbufferStorageMultisample(gl.RENDERBUFFER, ms, gl.DEPTH_COMPONENT24, w, h) : gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, w, h); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, t.z); } return t; };
@@ -3123,7 +3965,7 @@ const World = (() => {
   const PL = { // how each place is framed, and where the light comes in
     home: { z: 7.4, y: 1.38, edge: [-.3, 14.4] }, pier: { z: 11.0, y: 2.2, ty: 2.3 }, town: { z: 11.2, y: 2.35 }, hiway: { z: 11.2, y: 2.35 }, plaza: { z: 12.2, y: 2.4, ty: 2.95 }, court: { z: 11.8, y: 2.4, ty: 2.7, wet: .55, roof: 1, near: [2.6, .9, 1] }, hill: { z: 11.6, y: 2.5, ty: 2.75 }, house: { z: 8.4, y: 1.52, edge: [-5.6, 20.1], sh: { day: [[6.75, 8.35, 2.4, .95, -2.5, -.44, -.66], [17.1, 18.3, 2.2, 1.0, -2.5, -.44, -.66]] } }, shed: { z: 9.0, y: 1.75 }, dark: { z: 7.4, y: 1.45, edge: [0, 8.2] }, cafe: { z: 8.4, y: 1.55, edge: [0, 14], in: 1, wet: .30, sh: { day: [[2.6, 6.2, 2.4, .95, -3.5, -.36, -.52]] } }, church: { z: 9.2, y: 2.0, ty: 2.35, edge: [0, 26], in: 1, wet: .5, sh: { day: [[6.4, 7.8, 5.3, 2.5, -7.1, -.30, -.60, [1, .62, .42]], [10.6, 12.0, 5.3, 2.5, -7.1, -.30, -.60, [.62, .80, 1]], [14.8, 16.2, 5.3, 2.5, -7.1, -.30, -.60, [1, .86, .5]]] } }, chapel: { z: 8.4, y: 1.8, edge: [0, 15], in: 1, sh: { day: [[1.75, 2.85, 3.4, 1.1, -4.3, -.34, -.62], [4.35, 5.45, 3.4, 1.1, -4.3, -.34, -.62], [6.95, 8.05, 3.4, 1.1, -4.3, -.34, -.62]], dusk: [[1.75, 2.85, 3.4, 1.1, -4.3, -.5, -.22], [4.35, 5.45, 3.4, 1.1, -4.3, -.5, -.22], [6.95, 8.05, 3.4, 1.1, -4.3, -.5, -.22]] } }, radio: { z: 7.6, y: 1.45, edge: [-.2, 9.2] }, lens: { z: 8.4, y: 1.62, edge: [-3.6, 4], sh: { dusk: [[-3.0, -1.9, 3.0, .8, -2.4, -.2, -.28], [1.3, 2.2, 3.0, .8, -2.4, -.2, -.28]] } }, beach: { z: 11.2, y: 2.3 }, point: { z: 11.4, y: 2.35, ty: 2.5 }, boat: { z: 8.2, y: 1.1, pad: 3 }, isle: { z: 44, y: 33, map: 1 }
   };
-  async function chars() { for (let k = 0; !CH; k++) try { CH = await fetch('g-8e1e56ed/chars.json').then(r => r.json()); } catch (e) { if (k > 6) throw e; await sleep(600 * (k + 1)); } return CH; }
+  async function chars() { for (let k = 0; !CH; k++) try { CH = await fetch('g-0e1d1a24/chars.json').then(r => r.json()); } catch (e) { if (k > 6) throw e; await sleep(600 * (k + 1)); } return CH; }
   const sheetOf = id => A[id].sheet;
   function put(id, o = {}) { const a = A[id] || (A[id] = { id, x: 0, y: 0, z: 0, dir: 1, an: 'idle', t0: S.t, mood: 'neutral', talk: 0, al: 1, bl: 2 + Math.random() * 3, base: 'idle' }); a.sheet = o.sheet || a.sheet || id; Object.assign(a, o); if (o.an) { a.base = o.an; a.t0 = S.t - Math.random(); } if (!TEST) G.sheet('c_' + a.sheet); return a; }
   const drop = id => { delete A[id]; }, clear = (keep = []) => { for (const k in A) if (!keep.includes(k)) delete A[k]; };
@@ -3184,15 +4026,16 @@ const World = (() => {
     const br = CALM ? 0 : 1, sw = Math.sin(S.t * .43) * .035 * br, sv = Math.sin(S.t * .61 + 1) * .016 * br; cam.y = S.cy + sv + (S.place === 'boat' ? Math.sin(S.t * 1.05) * .05 * br : 0); cam.tx = cam.x + S.cdx + sw; cam.ty = S.cty + sv * .5; cam.roll = S.place === 'boat' ? Math.sin(S.t * .8) * .014 * br : 0; if (S.shake > .01) { cam.tx += (Math.random() - .5) * S.shake * .1; cam.ty += (Math.random() - .5) * S.shake * .1; S.shake *= Math.exp(-dt * 5); }
     C.foc[0] = cam.z - (S.focZ || 0); C.foc = p.map ? [cam.z, 9, 0, 0] : [cam.z, .22, .26, 1.15];
   }
-  const MI = ['neutral', 'smile', 'grin', 'worry', 'shock', 'sad', 'angry', 'blink', 'down'], MM = { think: 'worry', side: 'neutral', shut: 'blink', talk: 'neutral' };
+  const MI = ['neutral', 'smile', 'grin', 'worry', 'shock', 'sad', 'angry', 'blink', 'down'], MM = { think: 'worry', side: 'neutral', shut: 'blink', talk: 'neutral', laugh: 'grin', idea: 'smile', proud: 'smile', tired: 'down', bare: 'neutral' }, SCREEN = { type: [.47, .78, .42], laps: [.50, 1.22, .42], phone: [.30, 1.24, .24] }; // where the light of a laptop or a phone comes from, and how strong it is
   const LIT = [0, 0, 0];
   function people() {
     G.actors.length = 0; G.dl.length = 0; if (!CH) return;
     if (S.glass >= 0 && S.place === 'home') { const g = SHG(); if (g) G.actors.push({ sh: g, x: 5.87 + .38, y: 2.32 - .16 - 1.48, z: -2.13, r: [38 * S.glass, 0, 38, 74], ox: .5, oy: 0, dir: 1, shad: 0, glassy: 1 }); }
     for (const id in A) {
       const a = A[id], J = CH[a.sheet], sh = G.sheet('c_' + a.sheet); if (!J || !sh.a || a.al < .02) continue; const q = J.an[a.an] || J.an.idle, fl = .82 + .12 * Math.sin(S.t * 9 + a.x * 7) + .06 * Math.sin(S.t * 23 + a.x * 3), [v, fps, ids] = q, f = J.fr[ids[Math.floor(Math.max(0, S.t - a.t0) * fps * (a.goal || a.an !== 'walk' ? 1 : Math.max(.5, Math.abs(a.v || 2) / 2.05))) % ids.length]], d = a.dir < 0 ? -1 : 1, bob = S.place === 'boat' ? Math.sin(S.t * 1.05 + .3) * .0 : 0;
-      const kk = J.k || 50, fs = J.fs || 26, hs = fs / 2; G.actors.push({ sh, ppm: kk, x: a.x, y: a.y + bob, z: a.z, r: f, ox: d < 0 ? 1 - f[4] / f[2] : f[4] / f[2], oy: f[5], dir: d, gy: a.y > .02 && S.play ? .02 : undefined, old: a.old || 0, al: a.al, shad: a.shad ?? 1, lit: f.length > 8 ? (LIT[0] = 1.15 * fl, LIT[1] = .62 * fl, LIT[2] = .26 * fl, LIT.slice()) : a.lit }); const md = a.bl < 0 && a.mood !== 'grin' ? 'blink' : MM[a.mood] || a.mood, mt = a.talk ? [0, 1, 2, 1, 0, 2][Math.floor(S.t * 11) % 6] : 0, k = J.face[v + MI.indexOf(md) + mt] || J.face[v + '0' + mt]; if (k) G.actors.push({ sh, ppm: kk, fo: [f[0] + f[6] - hs - k[0], f[1] + f[7] - hs - k[1]], x: a.x + (f[6] - f[4]) * d / kk, y: a.y + bob + (f[3] - f[7] - f[5] - hs) / kk, z: a.z + .004, r: [k[0], k[1], fs, fs], ox: .5, oy: 0, dir: d, shad: 0, al: a.al, old: a.old || 0, lit: G.actors[G.actors.length - 1].lit });
-      if (f.length > 8) { const lx = a.x + f[8] * d, ly = a.y + f[9], lz = a.z + .2; G.glow(lx, ly + .06, lz, a.an === 'candle' ? .55 : .7, [1, .58, .22], .85 * fl); G.glow(lx, ly + .06, lz + .01, .12, [1, .95, .7], fl); if (G.dl.length < 4 && (id === 'hero' || a.an === 'lantern')) G.dl.push({ x: lx + .35 * d, y: ly, z: lz + .5, r: 5, c: [1, .62, .30], i: (S.place === 'shed' ? .55 : 1.15) + .12 * Math.sin(S.t * 11) }); }
+      const kk = J.k || 50, fs = J.fs || 26, hs = fs / 2, sq = SCREEN[a.an], sc = sq && /night|stormn/.test(S.set) ? sq[2] * (.94 + .06 * Math.sin(S.t * 3.1 + a.x)) * (S.pl.in ? .45 : 1) : 0; G.actors.push({ sh, ppm: kk, x: a.x, y: a.y + bob, z: a.z, r: f, ox: d < 0 ? 1 - f[4] / f[2] : f[4] / f[2], oy: f[5], dir: d, gy: a.y > .02 && S.play ? .02 : undefined, old: a.old || 0, al: a.al, shad: a.shad ?? 1, lit: f.length > 8 ? (a.an === 'plight' ? [.26, .32, .42] : (LIT[0] = 1.15 * fl, LIT[1] = .62 * fl, LIT[2] = .26 * fl, LIT.slice())) : sc ? [.42 * sc, .62 * sc, .95 * sc] : a.lit }); const md = a.bl < 0 && a.mood !== 'grin' ? 'blink' : MM[a.mood] || a.mood, mt = a.talk ? [0, 1, 2, 1, 0, 2][Math.floor(S.t * 11) % 6] : 0, k = J.face[v + MI.indexOf(md) + mt] || J.face[v + '0' + mt]; if (k) G.actors.push({ sh, ppm: kk, fo: [f[0] + f[6] - hs - k[0], f[1] + f[7] - hs - k[1]], x: a.x + (f[6] - f[4]) * d / kk, y: a.y + bob + (f[3] - f[7] - f[5] - hs) / kk, z: a.z + .004, r: [k[0], k[1], fs, fs], ox: .5, oy: 0, dir: d, shad: 0, al: a.al, old: a.old || 0, lit: G.actors[G.actors.length - 1].lit });
+      if (sc) { const lx = a.x + sq[0] * d, ly = a.y + sq[1], lz = a.z + .1; G.glow(lx, ly, lz, .55 * sc + .1, [.45, .68, 1], .42 * sc); if (G.dl.length < 4 && a.an !== 'phone') G.dl.push({ x: lx - .15 * d, y: ly + .2, z: lz + .5, r: 2.6, c: [.45, .66, 1], i: .8 * sc }); }
+      if (f.length > 8 && a.an === 'plight') { const lx = a.x + f[8] * d, ly = a.y + f[9], lz = a.z + .1; G.glow(lx, ly, lz, .9, [.55, .75, 1], .55); G.glow(lx, ly, lz + .01, .20, [.95, .98, 1], 1); if (G.dl.length < 4) G.dl.push({ x: lx - .5, y: ly, z: lz + .6, r: 4, c: [.7, .85, 1], i: .8 }); } else if (f.length > 8) { const lx = a.x + f[8] * d, ly = a.y + f[9], lz = a.z + .2; G.glow(lx, ly + .06, lz, a.an === 'candle' ? .55 : .7, [1, .58, .22], .85 * fl); G.glow(lx, ly + .06, lz + .01, .12, [1, .95, .7], fl); if (G.dl.length < 4 && (id === 'hero' || a.an === 'lantern')) G.dl.push({ x: lx + .35 * d, y: ly, z: lz + .5, r: 5, c: [1, .62, .30], i: (S.place === 'shed' ? .55 : 1.15) + .12 * Math.sin(S.t * 11) }); }
     }
   }
   // moonlight on the faces, so nobody is lost in the dark
@@ -3289,6 +4132,7 @@ const Snd = (() => {
     coin: () => { burst({ f: 1180, d: .06, v: .10, type: 'square' }); burst({ f: 1570, d: .16, v: .09, type: 'square', at: .06 }); }, tick: () => burst({ f: 1500, d: .02, v: .05, type: 'triangle' }), day: () => { [523, 659, 784, 1046].forEach((f, i) => burst({ f, d: .9, v: .06, at: i * .16 })); }, slot: () => { [659, 784].forEach((f, i) => burst({ f, d: .7, v: .06, at: i * .18 })); }, shutter: () => { burst({ ff: 3200, q: 3, d: .02, v: 1.1 }); burst({ ff: 1800, q: 3, d: .04, v: .9, at: .07 }); }, step: () => burst({ ft: 'lowpass', ff: 700, d: .09, v: .5 }), key: () => burst({ ff: 3000 + Math.random() * 900, q: 4, d: .014, v: .55 }),
     knock1: (at = 0) => { burst({ f: 170, f2: 80, d: .11, v: .8, at }); burst({ ff: 900, q: 2, d: .035, v: .4, at }); }, knockL: (at = 0) => { burst({ f: 150, f2: 62, d: .34, v: .95, at }); burst({ ff: 700, q: 2, d: .05, v: .45, at }); },
     knock: () => { SFX.knock1(0); SFX.knock1(.27); SFX.knockL(.62); }, glass: () => { for (let i = 0; i < 9; i++) burst({ f: 2400 + Math.random() * 3600, d: .10 + Math.random() * .25, v: .07, type: 'triangle', at: Math.random() * .16 }); burst({ ft: 'highpass', ff: 4000, d: .22, v: .25 }); },
+    truck: () => { for (let i = 0; i < 5; i++) burst({ ff: 520, q: 2.2, a: .02, d: .09, v: .34, at: i * .13 }); for (let i = 0; i < 34; i++) { const t = .72 + i * .082, k = Math.min(1, (34 - i) / 12); burst({ f: 58 + (i % 3) * 3 + i * .5, f2: 42, d: .075, v: .20 * k, type: 'sawtooth', at: t }); burst({ ff: 240 + i * 4, q: 1.1, d: .06, v: .30 * k, at: t }); } for (let i = 0; i < 4; i++) burst({ f: 1880, f2: 2260, a: .06, d: .24, v: .045 * (1 - i * .15), type: 'triangle', at: 1.05 + i * .46 }); }, // it starts, it turns around, it goes
     unlock: () => { burst({ f: 880, d: .06, v: .12 }); burst({ f: 1320, d: .1, v: .12, at: .08 }); }, lock: () => { burst({ ff: 2300, q: 5, d: .04, v: .5 }); burst({ f: 210, f2: 120, d: .14, v: .5, at: .14 }); burst({ ff: 1500, q: 4, d: .05, v: .5, at: .16 }); },
     static: () => burst({ ft: 'highpass', ff: 1800, d: .7, v: .10 }), chime: () => { [784, 988, 1175].forEach((f, i) => burst({ f, d: .5, v: .09, at: i * .10 })); }, click: () => burst({ ff: 2600, q: 3, d: .018, v: 1.1 }), page: () => burst({ ft: 'highpass', ff: 2600, a: .03, d: .14, v: .07 }), thump: () => { burst({ f: 62, f2: 40, d: .18, v: .9 }); burst({ f: 56, f2: 38, d: .2, v: .7, at: .26 }); }, good: () => { burst({ f: 660, d: .14, v: .10 }); burst({ f: 990, d: .22, v: .10, at: .08 }); }, bad: () => burst({ f: 196, f2: 150, d: .25, v: .14, type: 'triangle' }), splash: () => burst({ ff: 900, q: .6, d: .3, v: .28 }), clue: () => { burst({ f: 520, d: .25, v: .06 }); burst({ f: 780, d: .5, v: .06, at: .10 }); }
   };
@@ -3296,15 +4140,15 @@ const Snd = (() => {
   let foot = 0; const GROUND = { pier: 'wood', shed: 'wood', house: 'wood', home: 'tile', lens: 'metal', dark: 'tile', radio: 'tile', town: 'stone', beach: 'sand', point: 'grass', hiway: 'stone', plaza: 'stone', court: 'stone', church: 'tile', cafe: 'tile', chapel: 'wood', hill: 'grass' };
   function step(place, wet) { if (!ctx || !on.sound) return; foot ^= 1; const g = GROUND[place] || 'stone', j = .85 + Math.random() * .3, k = foot ? 1 : .86; if (g === 'wood') { burst({ f: 128 * j * k, f2: 74, d: .07, v: .20 }); burst({ ff: 640 * j, q: 1.4, d: .035, v: .20 }); } else if (g === 'sand') burst({ ff: 1500 * j, q: .5, a: .012, d: .11, v: .10 }); else if (g === 'grass') burst({ ff: 2100 * j, q: .6, a: .008, d: .08, v: .08 }); else if (g === 'metal') { burst({ f: 310 * j * k, d: .06, v: .05, type: 'triangle' }); burst({ ff: 1100, q: 2, d: .03, v: .14 }); } else { burst({ ff: 900 * j * k, q: 1.1, d: .04, v: .22 }); burst({ f: 110 * j, f2: 70, d: .04, v: .08 }); } if (wet) burst({ ff: 2600 * j, q: .7, a: .006, d: .12, v: .09 }); }
   // a small voice for each person
-  const VOICE = { me: [208, 'triangle'], dad: [138, 'triangle'], tala: [322, 'square'], lola: [286, 'sine'], isko: [150, 'sawtooth'], mon: [168, 'square'], vee: [262, 'triangle'], crew: [196, 'triangle'], dado: [142, 'sawtooth'], jepoy: [226, 'triangle'], bok: [158, 'triangle'], anton: [184, 'triangle'], ruth: [300, 'sine'], tantan: [240, 'triangle'], tape: [146, 'square'] };
-  function blip(w, m) { if (!ctx || !on.sound) return; const [f, t] = VOICE[w] || VOICE.crew, up = m === 'shock' || m === 'angry' ? 1.12 : m === 'sad' ? .9 : 1; const q = f * up * (.94 + Math.random() * .14); burst({ f: q, f2: q * (.94 + Math.random() * .14), d: .045, v: t === 'sine' ? .075 : t === 'triangle' ? .068 : .034, type: t }); }
+  const VOICE = { me: [208, 'triangle'], dad: [138, 'triangle'], tala: [322, 'square'], lola: [286, 'sine'], isko: [150, 'sawtooth'], mon: [168, 'square'], vee: [262, 'triangle'], crew: [196, 'triangle'], dado: [142, 'sawtooth'], jepoy: [226, 'triangle'], bok: [158, 'triangle'], anton: [184, 'triangle'], ruth: [300, 'sine'], tantan: [240, 'triangle'], tape: [146, 'square'], kenji: [250, 'square'] };
+  function blip(w, m) { if (!ctx || !on.sound) return; const [f, t] = VOICE[w] || VOICE.crew, up = m === 'shock' || m === 'angry' || m === 'laugh' ? 1.12 : m === 'idea' ? 1.07 : m === 'sad' || m === 'tired' ? .9 : m === 'bare' ? .95 : 1; const q = f * up * (.94 + Math.random() * .14); burst({ f: q, f2: q * (.94 + Math.random() * .14), d: .045, v: t === 'sine' ? .075 : t === 'triangle' ? .068 : .034, type: t }); }
   return { start, ambience, music, step, blip, note, sfx: (n, ...a) => { if (ctx && on.sound && SFX[n]) SFX[n](...a); }, set(k, v) { on[k] = v; if (!ctx) return; if (k === 'music') mus.gain.setTargetAtTime(v ? .92 : 0, ctx.currentTime, .1); else { amb.gain.setTargetAtTime(v ? .42 : 0, ctx.currentTime, .1); fx.gain.setTargetAtTime(v ? .9 : 0, ctx.currentTime, .1); } }, get on() { return on; },
     // held tones for the mini games
     tone(type, f, v) { if (!ctx) return { set() { }, stop() { } }; const g = G(0, fx); let s, b; if (type === 'noise') { b = F('bandpass', f, .6, g); s = N(b); } else s = O(type, f, g); g.gain.setTargetAtTime(v, ctx.currentTime, .05); return { set(v2, f2) { g.gain.setTargetAtTime(v2, ctx.currentTime, .05); if (f2 && s.frequency) s.frequency.setTargetAtTime(f2, ctx.currentTime, .05); }, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, .06); setTimeout(() => { try { s.stop(); } catch (e) { } }, 400); } }; } };
 })();
 
 /* ---------- names, clues, chats, places, things to look at ---------- */
-const WHO = { me: ['', '#ffe9c4'], dad: ['Pa', '#d9cfb8'], tala: ['Girl in the helmet', '#7fe0cf'], lola: ['Old woman', '#ffcf94'], isko: ['Old fisherman', '#a9dcf2'], mon: ['Man in gold glasses', '#f3cd62'], vee: ['Voice on the radio', '#ff9f88'], crew: ['Deckhand', '#d5d7d0'], dado: ['Old man with a whistle', '#ff9d8a'], jepoy: ['Tall boy', '#ffc09a'], bok: ['Man at the grill', '#a6dd8f'], anton: ['Priest', '#f3ead2'], ruth: ['Woman at the piano', '#b9c8ff'], tantan: ['Man behind the counter', '#f0c27a'], tape: ['The tape', '#c0cdb8'] };
+const WHO = { me: ['', '#ffe9c4'], dad: ['Pa', '#d9cfb8'], tala: ['Girl in the helmet', '#7fe0cf'], lola: ['Old woman', '#ffcf94'], isko: ['Old fisherman', '#a9dcf2'], mon: ['Man in gold glasses', '#f3cd62'], vee: ['Voice on the radio', '#ff9f88'], crew: ['Deckhand', '#d5d7d0'], dado: ['Old man with a whistle', '#ff9d8a'], jepoy: ['Tall boy', '#ffc09a'], bok: ['Man at the grill', '#a6dd8f'], anton: ['Priest', '#f3ead2'], ruth: ['Woman at the piano', '#b9c8ff'], tantan: ['Man behind the counter', '#f0c27a'], tape: ['The tape', '#c0cdb8'], kenji: ['My cousin', '#8ab6ff'] };
 const CLUES = {
   poster: ['The poster', 'NAWAWALA: Elias Corvera, 21, last seen May 23, 1999. He has my face.', 'elias'],
   knock: ['Two short, one long', 'I knocked the way Pa knocks. Inside the house, a cup broke.', 'dad'],
@@ -3350,9 +4194,16 @@ const CLUES = {
   petition: ['Keep the light', 'A meter of receipt paper. It’s going to need more meters.', 'tantan'],
   lower: ['The lower lights', 'A big light tells you there’s land. The small ones tell you where to put your feet.', 'ruth'],
   darkboat: ['Who waits for the dark?', 'A boat with no lights sat out past the Teeth. When the lighthouse went out, it started to move.', 'mon'],
+  booking: ['Who booked the ride', 'A number from our city, at four in the morning. “The brakes never like the second curve.” Somebody knew the road.', 'dad'],
+  listener: ['One listener', 'Vee’s radio has a stream on the internet. For fifteen years it’s had one listener, every night, until she says good night. It’s our house.', 'dad'],
+  notasked: ['“Not a witness.”', 'Page thirty-one of the inquiry. “CORVERA, Caridad. Mother. Blind. Not a witness.” Nobody ever asked her.', 'lola'],
+  plate: ['ABD 014', 'Kenji took the rain out of Vee’s photo. The truck at the foot of the tower has a number plate, and it’s Mon’s.', 'mon'],
+  engine: ['The loose belt', 'Under the voices on the tape, at 12:14, a truck starts, turns around, and drives away from the tower.', 'mon'],
+  doorbell: ['The doorbell', 'One press, and it reads her a letter. Two short and one long, and it calls him. “Not yet,” she says.', 'lola'],
+  net: ['PAROLA', 'A chain of lunchboxes, from roof to roof. If the cell tower goes down, every phone on the island can still find the next one.', 'kenji'],
   confession: ['What she carried', 'Mon lied to her. She put out the light, and burned her hands trying to bring it back.', 'lola']
 };
-const PHOTOS = { poster: ['poster', 'The wall by the market'], seabook: ['print1', 'His seaman’s book. My phone can’t tell us apart.'], santelmo: ['ph_santelmo', 'The lamp on the Teeth'], lens: ['ph_lens', 'The lens, twenty-seven years without moving'], log: ['log', 'The keeper’s log, May 23, 1999'], stone: ['ph_stone', 'Nine names, and a tenth'], print1: ['print1', 'Foto Estrella, that morning. He did not smile.'], print2: ['print2', '11:20 or so. The light is on. So are the headlights.'], print3: ['print3', 'Arturo and Corazon Luna, 11:30. They’re laughing.'], letter: ['letter', 'One of twenty-seven'], beam: ['ph_beam', 'Two short, one long'], court: [() => val('board') > 1 ? 'ph_court2' : 'ph_court', 'Twenty-seven years, and then twelve seconds'], bell: ['ph_bell', () => val('told_stop') ? 'He stopped when somebody told him to' : 'Twenty-seven, and then he lost count'], roll: ['ph_roll', 'Four hundred and twelve names'], lamps: ['ph_lamps', 'The sun touched the water, and nobody did anything'] };
+const PHOTOS = { poster: ['poster', 'The wall by the market'], selfie: ['ph_selfie', 'For Tita. Kenji says I should look alive more often.'], plate: ['ph_plate', 'What was under the rain'], seabook: ['print1', 'His seaman’s book. My phone can’t tell us apart.'], santelmo: ['ph_santelmo', 'The lamp on the Teeth'], lens: ['ph_lens', 'The lens, twenty-seven years without moving'], log: ['log', 'The keeper’s log, May 23, 1999'], stone: ['ph_stone', 'Nine names, and a tenth'], print1: ['print1', 'Foto Estrella, that morning. He did not smile.'], print2: ['print2', '11:20 or so. The light is on. So are the headlights.'], print3: ['print3', 'Arturo and Corazon Luna, 11:30. They’re laughing.'], letter: ['letter', 'One of twenty-seven'], beam: ['ph_beam', 'Two short, one long'], court: [() => val('board') > 1 ? 'ph_court2' : 'ph_court', 'Twenty-seven years, and then twelve seconds'], bell: ['ph_bell', () => val('told_stop') ? 'He stopped when somebody told him to' : 'Twenty-seven, and then he lost count'], roll: ['ph_roll', 'Four hundred and twelve names'], lamps: ['ph_lamps', 'The sun touched the water, and nobody did anything'] };
 const pic_ = k => { const c = PHOTOS[k][0]; return typeof c === 'function' ? c() : c; }, cap_ = k => { const c = PHOTOS[k][1]; return typeof c === 'function' ? c() : c; }; // what's written under a photo
 const DAYS = ['', 'Tuesday, May 19', 'Wednesday, May 20', 'Thursday, May 21', 'Friday, May 22', 'Saturday, May 23'], SLOTS = ['Morning', 'Afternoon', 'Night'];
 const SHOP = { plug: ['Spark plug', 350, 'Fits an engine from 1974, the boy at the counter swears.'], batteries: ['Batteries', 80, 'Four, size C. For the cassette player in my room.'], has_coffee: ['Barako coffee, to go', 40, 'Strong enough to stand up by itself. Somebody works nights.'], has_bibingka: ['Bibingka from Nena’s', 60, 'Still warm, in banana leaf. Somebody at home would smell it from the gate.'] };
@@ -3378,6 +4229,7 @@ const BGS = {
   beach0: { p: 'beach', t: () => S.slot ? 'dusk' : 'day', me: [9.9, 1], npc: [12.1, -1], isko: 1, folk: [fol('f7', 'idle', 17.6, 1, -1.3), fol('f4', 'talk', 19.0, -1, -1.2)] },
   night0: { p: 'boat', t: 'night', me: [1.0, -1, 'sit', -.32, -.35], npc: [-1.75, 1, 'row', -.32, -.35], cam: [.5, 7.6, 1.0, .62] },
   shop0: { p: 'shed', t: () => S.slot ? 'gold' : 'day', me: [3.2, 1], npc: [5.0, -1] }, shop1: { p: 'shed', t: 'night', me: [3.4, 1], npc: [5.0, -1] },
+  get ken0() { return S.slot > 1 ? { p: 'house', t: 'night', me: [1.0, 1], npc: [2.75, -1, 'type', 0, -1.0], lola: 1 } : { p: 'cafe', t: 'day', me: [4.45, -1], npc: [3.0, 1, 'type', 0, -1.9] }; }, // wherever Kenji has put his laptop
   dark0: { p: 'dark', t: 'dark', me: [2.6, 1], npc: [5.2, -1] }, radio0: { p: 'radio', t: 'night', me: [1.78, 1, 'sit', 0, -.62], npc: [6.35, -1, 'back', 0, -.6] },
   tower0: { p: 'point', t: 'dusk', me: [30.4, 1], npc: [29, 1] }, tower1: { p: 'point', t: 'night', me: [30.4, 1], npc: [28.6, 1], cam: [30.6, 14, 6.6] }, tower2: { p: 'point', t: 'night', me: [-9, 1], cam: [31.2, 41.5, 8.0, 9.6], far: 1 },
   lens0: { p: 'lens', t: 'dusk', me: [-1.5, 1], npc: [-2.4, 1] }, lens1: { p: 'lens', t: 'stormn', me: [2.0, 1], npc: [1.2, 1], lampx: 1.6 }, lens2: { p: 'lens', t: 'stormn', me: [-.9, -1], npc: [-1.9, 1] },
@@ -3399,9 +4251,9 @@ const PLACES = {
 // pins on the island map: name, small line, place, where you arrive, position on the map, side of the label (left, right, top, below), up or down a little, whose news it shows
 const PINS = [
   { k: 'pier', n: 'The pier', p: 'pier', at: [-33, 5], side: 'up', dy: 0, keys: ['pier', 'ferry'] }, { k: 'shed', n: 'Tala’s shed', p: 'shed', at: [-24.6, 8.6], side: 'dn', dy: 0, keys: ['shed'] },
-  { k: 'bok', n: 'Bok’s Burger', s: 'National road', p: 'hiway', x: 17.4, at: [-22, 4.4], side: 'up', dy: 0, keys: ['bok'] }, { k: 'cafe', n: 'Tantantan’s', s: 'Coffee, drinks, food', p: 'hiway', x: 50.6, at: [-11.6, 3.0], side: 'dn', dy: 0, keys: ['tantan'] },
+  { k: 'bok', n: 'Bok’s Burger', s: 'National road', p: 'hiway', x: 17.4, at: [-22, 4.4], side: 'up', dy: 0, keys: ['bok'] }, { k: 'cafe', n: 'Tantantan’s', s: 'Coffee, drinks, food', p: 'hiway', x: 50.6, at: [-11.6, 3.0], side: 'dn', dy: 0, keys: ['tantan', 'kenji'] },
   { k: 'hill', n: 'Adventist church', s: 'On the hill', p: 'hill', x: 17, at: [-17.2, -6.3], side: 'l', dy: 0, keys: ['ruth', 'vespers'] }, { k: 'plaza', n: 'San Telmo Church', s: 'The plaza', p: 'plaza', x: 21.8, at: [-3.4, 1.9], side: 'up', dy: 0, keys: ['anton'] },
-  { k: 'town', n: 'Town', p: 'town', at: [7, 2.6], side: 'dn', dy: 0, keys: ['wall', 'foto', 'radio'] }, { k: 'house', n: 'Corvera house', p: 'house', at: [4.4, -2.5], side: 'r', dy: -.5, keys: ['house', 'step', 'bed'] },
+  { k: 'town', n: 'Town', p: 'town', at: [7, 2.6], side: 'dn', dy: 0, keys: ['wall', 'foto', 'radio'] }, { k: 'house', n: 'Corvera house', p: 'house', at: [4.4, -2.5], side: 'r', dy: -.5, keys: ['house', 'step', 'bed', 'kenjin'] },
   { k: 'court', n: 'Covered court', s: 'Basketball', p: 'court', x: 14.6, at: [15.6, 1.9], side: 'r', dy: .55, keys: ['dado', 'jepoy'] }, { k: 'beach', n: 'Isko’s beach', p: 'beach', at: [18.8, 10.6], side: 'r', dy: 0, keys: ['beach'] }, { k: 'point', n: 'Parola Point', s: 'The lighthouse', p: 'point', at: [32.4, -8.6], side: 'dn', dy: 0, keys: ['tower', 'stone'] }
 ];
 const FIRST = { // the first time you walk in somewhere
@@ -3413,14 +4265,14 @@ const FIRST = { // the first time you walk in somewhere
 const SPOTS = {
   pier: [[3.5, 'Ferry', 'ferry'], [7.9, 'Crates', ['Mangoes, stencilled for the mainland. One chicken, stencilled for nobody.']], [10.4, 'Rice sacks', ['Fifty kilos each. Tala throws these like pillows.', 'I lifted a corner. We’ll leave it at that.']], [12.6, 'Life ring', ['M/V BITUIN. _Bituin_ is star, like _Estrella_ is star.', 'They named the new one after the old one. Nobody ever says so out loud.']], [18.3, 'Fish stall', ['“For you, one-sixty,” says the fish lady. Then she looks up. “For you, free. Please go.”']], [20.9, 'Pogi', ['He sits at the edge and watches the water, like it owes him somebody.', 'His grandfather did the same. It’s a family business.']], [22.3, 'Nets', ['Teal on yellow. Somebody mended this with fishing line, wire, and one shoelace.']], [27.4, 'Abad General', 'pier'], [30.7, 'Fridge', ['ICE COLD. It hums the same note as the ferry.']], [35.6, 'Sign', ['_SOLANA BAY. Rising soon._', 'It has been rising soon since I was in grade school, says the graffiti. The graffiti has had time to fade too.']], [41.2, 'Arch', ['_Mabuhay! Santelmo._ Welcome.', 'From this side it says welcome too. They forgot to paint a goodbye.']], [46.4, 'Notices', ['A fiesta, a land sale, and a notice about the notices.']]],
   town: [[2.6, 'Barangay hall', ['There’s a line outside Kapitan Mon’s door. He isn’t in. That’s what the line is for.', 'The flag is new. The paint isn’t.']], [5.0, 'Notices', ['BINGO, FIESTA, NOTICE. The notice says that notices must have a permit.', 'It doesn’t have a permit.']], [7.3, 'Nena’s bibingka', ['Coals under, coals over. The whole street smells of banana leaf and burnt sugar.', 'Nena wraps one before I ask, and won’t meet my eye. “Your... _his_ favorite,” she says.']], [13.3, 'The wall', 'wall'], [15.4, 'Fruit', ['MURA! says the sign. Cheap. The eggplants look proud of it.']], [19.6, 'Shop window', ['Weddings, graduations, one very serious baby.', 'In the middle there’s a gap in the dust, exactly the size of a frame.']], [21.8, 'Foto Estrella', 'foto'], [24.4, 'Up to Lola’s house', '>house -1.6'], [25.7, 'Cat', ['Orange. Unimpressed. The only one here who has never seen the poster.', 'Or has, and doesn’t care.']], [28.3, 'Panaderia', ['Pan de sal, two pesos each. The woman gives me thirteen and says a dozen.']], [31.3, 'Motorcycle', ['TALA, on the box, in letters that take corners faster than the bike does.']], [34.4, 'Stairs to DZSM', 'radio'], [39.0, 'Aling Baby Store', ['Shampoo by the sachet, cigarettes by the stick, gossip by the kilo.', '“It’s him,” says somebody behind the candy jars. “It’s not him,” says somebody else. They’ve been at it for days.']], [44.6, 'Bougainvillea', ['It has eaten the wall and started on the gate.']], [47.7, 'Hopscotch', ['Chalk _piko_ squares, fresh this morning.', 'I check that nobody is looking. Seven hops. I land it.']], [53.4, 'Hens', ['Two of them, working security.']], [55.5, 'Tricycle', ['SANTELMO TODA. The driver is asleep in the sidecar with his hat on his face.', 'I envy the hat.']], [59.6, 'Old hoop', ['The hoop has no net, and then somebody gave it one made of fishing line.', 'It makes a very good sound.']], [62.6, 'Fiesta stage', ['_Together for the ones who are missing._', 'They mean the nine. They all look at me when they read it.']]],
-  house: [[-1.4, 'Steps', 'step'], [.9, 'Orchids', ['Coconut shells, wire, and somebody’s patience. Seven of them, all leaning toward the voice in the house.']], [2.7, 'Rocking chair', ['It’s moving a little. There’s no wind.', 'It’s just well balanced. I checked. Twice.']], [5.0, 'Pictures', ['A wedding. A man in a keeper’s cap. A small painted boat.', 'And a pale square on the wall, where a school photo used to be.']], [7.6, 'Lola Caring', 'house'], [9.0, 'Radio', ['Always on, always at 98.7, always at the volume of someone breathing.']], [11.2, 'Table', ['Coffee, two cups. She set out two before I woke up.']], [12.4, 'Spice jars', ['Every label is in the same square handwriting. She can’t read them. She keeps them turned to the front anyway.']], [14.9, 'Bed', 'bed'], [17.6, 'Desk', ['His pencils, his ruler, his chewed eraser.', 'I sit down, and my knees go exactly where the paint is worn.']], [19.2, 'Calendar', ['May, 1999. Twenty-three days long, and then the paper gives up.']]],
+  house: [[-1.4, 'Steps', 'step'], [.9, 'Orchids', ['Coconut shells, wire, and somebody’s patience. Seven of them, all leaning toward the voice in the house.']], [2.7, 'Rocking chair', 'kenjin'], [5.0, 'Pictures', ['A wedding. A man in a keeper’s cap. A small painted boat.', 'And a pale square on the wall, where a school photo used to be.']], [7.6, 'Lola Caring', 'house'], [9.0, 'Radio', ['Always on, always at 98.7, always at the volume of someone breathing.']], [11.2, 'Table', ['Coffee, two cups. She set out two before I woke up.']], [12.4, 'Spice jars', ['Every label is in the same square handwriting. She can’t read them. She keeps them turned to the front anyway.']], [14.9, 'Bed', 'bed'], [17.6, 'Desk', ['His pencils, his ruler, his chewed eraser.', 'I sit down, and my knees go exactly where the paint is worn.']], [19.2, 'Calendar', ['May, 1999. Twenty-three days long, and then the paper gives up.']]],
   shed: [[-1.75, 'Laundry', ['Somebody’s whole week, hung up in order of color.', 'There’s one white shirt at the end. I don’t look at it for long.']], [-.4, 'Cat', ['Another orange one. I’m starting to think it’s the same cat.']], [1.9, 'Shelves', ['Bolts, sorted by size. Tea, sorted by mood.']], [5.2, 'Workbench', 'shed'], [8.4, 'Calendar', ['POGI 2026. It’s twelve pictures of the dog from the pier.']], [10.2, 'Motorcycle', ['Two helmets on the hook. One is dusty.']], [13.0, 'Rope', ['Coiled left over right, the way sailors do. Nobody in her family has been a sailor since 1999.']]],
   beach: [[5.2, 'Isko’s boat', ['It’s older than he admits, and he’s older than it is.', 'There’s a second lantern tied under the seat.']], [10.2, 'Net', ['He has mended the same hole so often that it’s the strongest part of the net.']], [12.4, 'Mang Isko', 'beach'], [17.4, 'Drying fish', ['Rows of _tuyo_, facing the sun like tiny sunbathers.', 'Now I’m hungry. That’s how they get you.']], [23.6, 'STA. CLARA', ['She’s the patron saint of clear weather. The boat hasn’t been out in two weeks.']], [28.2, 'Fire', ['It’s been going since before dawn. Somebody always feeds it. I never see who.', 'I put on a stick.']], [33.0, 'Hut', ['One mat, one mug, one photograph of a woman laughing at whoever held the camera.']]],
   point: [[4.5, 'Tree', ['The wind has combed it all to one side. It looks like it’s listening.']], [9.4, 'The stone', 'stone'], [13.0, 'Bench', ['From here you can see everything that’s coming.', 'I think that’s why nobody sits on it.']], [19.6, 'Billboard', ['A marina. A resort. A clinic, very small, in the corner.', '_Demolition May 24._ The paint is still a little wet.']], [24.6, 'Flags', ['Orange flags, one every few steps, all the way to the lighthouse.', 'Somebody has pulled one out and planted a flower in the hole.']], [32.4, 'Lighthouse', 'tower'], [37.6, 'Keeper’s hut', ['Locked, and swept. Somebody still sweeps it.']], [41.8, 'Clothesline', ['Four pegs, waiting for a shirt.']]]
 };
 Object.assign(SPOTS, {
   hiway: [[4.0, 'Waiting shed', ['PLEASE COME AGAIN, says the roof. The bench is worn into the shape of the people who did.']], [7.9, 'Kilometer post', ['KM 2. Under it somebody has scratched “or so.”']], [11.4, 'Jeepney', ['BITUIN. Eleven mirrors, nine silver horses, and a horn that plays a wedding.', 'It leaves when it’s full. It’s been about to leave since Tuesday.']], [15.2, 'Checkers', ['Bottle caps for pieces. Red is losing, and has been since lunch.']], [18.6, 'Bok’s Burger', 'bok'], [21.5, 'One burger', () => val('bok3') ? ['It’s still warm. He made two again.'] : val('bok1') ? ['For whoever isn’t home yet.', 'I look at it for a while. It’s hard not to feel like it’s looking back.'] : ['One burger, wrapped, at the end of the counter. There’s nobody sitting there.']], [27.5, 'Vulcanizing', ['24 HOURS, says the sign. Under it, in chalk: KNOCK HARD.']], [34.8, 'Carabao', ['She looks at me exactly the way she looks at everybody. Then she goes back to the grass.', 'I could stay here all day.']], [39.4, 'Rice fields', ['Green, all the way to the hills. The wind draws on it, and wipes it off, and starts again.']], [42.3, 'Scarecrow', ['White shirt. Arms out. Facing the sea.', 'For a second I thought, great. Another one.']], [47.2, 'Cat', ['The orange cat again. On the only chair in the shade.', 'He must have a motorcycle.']], [49.7, 'Menu board', ['_Barako. Ube latte. Ensaymada the size of your face._', 'Around here, that’s a very specific size.']], [51.2, 'Tantantan’s', '>cafe'], [57.4, 'Path up the hill', '>hill -.4']],
-  cafe: [[1.0, 'Door', '>hiway 51.2'], [3.3, 'Window table', ['The whole field, in a frame. A carabao crosses it from left to right, like a screensaver.']], [4.6, 'Three bulbs', () => val('tan1') ? ['Tan. Tan. Taaan.'] : ['Two round bulbs and a long one. I decide not to say anything.']], [9.35, 'Counter', 'tantan'], [11.7, 'Shelf', ['A mug for everybody who ever left the island. There’s a name under each one, in case they come back thirsty.']], [12.9, 'Blueprint', () => val('tan2') ? ['Pool. Pool bar. Spa. Second pool. Pump room.'] : ['SOLANA BAY, the whole thing, in white lines on blue. It’s a very nice frame.']]],
+  cafe: [[1.0, 'Door', '>hiway 51.2'], [3.3, 'Window table', 'kenji'], [4.6, 'Three bulbs', () => val('tan1') ? ['Tan. Tan. Taaan.'] : ['Two round bulbs and a long one. I decide not to say anything.']], [9.35, 'Counter', 'tantan'], [11.7, 'Shelf', ['A mug for everybody who ever left the island. There’s a name under each one, in case they come back thirsty.']], [12.9, 'Blueprint', () => val('tan2') ? ['Pool. Pool bar. Spa. Second pool. Pump room.'] : ['SOLANA BAY, the whole thing, in white lines on blue. It’s a very nice frame.']]],
   court: [[1.4, 'Fish balls', ['One stick, three sauces, no double dipping. There’s a sign. There’s a drawing on the sign.']], [7.4, 'Far hoop', ['The net on this side is new. The one on the other side has history.']], [19.4, 'Coach', 'dado'], [21.9, 'Scoreboard', () => val('court3') ? [val('board') === 1 ? '80, 78. Nobody has turned it off.' : 'OVERTIME, it says. They’ve decided to leave it like that.'] : ['78, 78. Twelve seconds. I wait for a bit. It’s still twelve.']], [23.9, 'Framed jersey', ['Number 8, behind glass. A bit of tape on the frame says THIS IS THE SPARE. COACH HAS THE REAL ONE.']], [26.4, 'Jepoy', 'jepoy'], [33.0, 'Hoop', ['The rim is bent, a little, to the left. Everybody here aims for it on purpose.']], [38.0, 'Water jugs', ['PLAYERS ONLY. There’s a dog drinking from the lid. Apparently he plays.']]],
   plaza: [[6.6, 'Kiosk', ['Built for a brass band. Now it’s where you wait when it rains. Sometimes, they say, the band still comes, and waits.']], [10.5, 'Bench', ['There’s a chess game scratched into the seat. Somebody has been winning since 1987.']], [20.2, 'Candles', ['White for thanks. Red for love. Blue for exams.', '“And for the ones at sea?” “Those we just give you,” says the woman, and does.']], [23.8, 'San Telmo Church', '>church'], [26.4, 'Balloons', ['A dolphin, a rooster, and a lighthouse. The lighthouse has the longest line.']], [33.9, 'Bell tower', () => val('clock_fixed') ? ['It’s the right time. People keep stopping to look at it, and then at their wrists, and then at each other.'] : ['The clock says four. It said four when I got here.', 'Right twice a day. That beats every clock in our house.']], [38.9, 'San Telmo', ['The sailors’ saint. He’s holding a small ship in both hands, the way you’d carry a full cup.', 'They repaint him every May.']], [42.8, 'Sorbetes', ['Cheese, ube, mango. He rings the little bell twice, short. I finish it in my head.']], [47.4, 'Bench', ['A good place to be looked at from. I give it four minutes.']], [52.6, 'Notices', ['Mass at six. Bingo at seven. Same chairs.']]],
   church: [[1.6, 'Door', '>plaza 23.8'], [3.4, 'Font', ['The rim is worn smooth on one side. A hundred years of people coming in in a hurry.']], [5.6, 'Clockwork', () => val('clock_fixed') ? ['Tick. Tick. It sounds pleased with itself.'] : ['The works of the tower clock. Good brass, no dust, dead still. Somebody cleans it every week and doesn’t say why.']], [11.4, 'Father Anton', 'anton'], [17.4, 'Candles', ['I light one. I’m not sure who it’s for. I figure it’ll be forwarded.']], [20.4, 'Front pew', () => val('anton2') ? ['The floor here is as clean as everywhere else. I look at it for a long time anyway.'] : ['Old wood, polished by knees.']]],
@@ -3452,28 +4304,29 @@ const FOLK = { // who is about, by place, for the three parts of the day
 /* ---------- the big drawn faces beside the text ---------- */
 const CREW = { Deckhand: 'crew', 'Woman at the gate': 'woman', Fisherman: 'fisher', 'Small girl': 'kid' };
 const Face = (() => {
-  let J = null; const IM = {}, Q = { l: null, r: null }, ALT = { think: 'worry', side: 'neutral', grin: 'smile', shut: 'neutral', angry: 'worry', shock: 'worry' }; const app = document.documentElement;
-  const load = n => IM[n] || (IM[n] = new Promise((r, j) => { const i = new Image(); i.onload = () => r(IM[n] = i); i.onerror = e => { delete IM[n]; j(e); }; i.src = `g-8e1e56ed/p_${n}.webp`; }));
-  const ports = () => J ? Promise.resolve(J) : fetch('g-8e1e56ed/ports.json').then(r => r.json()).then(j => J = j);
+  let J = null; const IM = {}, Q = { l: null, r: null }, ALT = { think: 'worry', side: 'neutral', grin: 'smile', shut: 'neutral', angry: 'worry', shock: 'worry', laugh: 'grin', idea: 'smile', proud: 'smile', tired: 'sad', bare: 'neutral' }; const app = document.documentElement;
+  const load = n => IM[n] || (IM[n] = new Promise((r, j) => { const i = new Image(); i.onload = () => r(IM[n] = i); i.onerror = e => { delete IM[n]; j(e); }; i.src = `g-0e1d1a24/p_${n}.webp`; }));
+  const ports = () => J ? Promise.resolve(J) : fetch('g-0e1d1a24/ports.json').then(r => r.json()).then(j => J = j);
   // who can be seen while they speak: somebody behind a wall, a phone or a microphone is only a voice
-  const sheet = w => { if (w === 'me') return 'hero'; const id = w === 'crew' ? CREW[S.names.crew] || 'crew' : w, a = World.A[id]; if (!a || w === 'dad' || w === 'tape' || a.an === 'back') return null; return w === 'tala' && S.tala_seen ? 'talaf' : id; };
+  let onCall = ''; const call = w => { if (TEST) return; onCall = w; app.classList.toggle('call', !!w); let f = $('#cf'); if (!f) { f = el('div', '', '<b></b><i></i>'); f.id = 'cf'; $('#fr').after(f); } if (w) f.firstChild.textContent = S.names[w] || WHO[w][0]; }; // somebody on a video call is a face in a phone
+  const sheet = w => { if (w === 'me') return 'hero'; if (w && w === onCall) return w; const id = w === 'crew' ? CREW[S.names.crew] || 'crew' : w, a = World.A[id]; if (!a || w === 'dad' || w === 'tape' || a.an === 'back') return null; return w === 'tala' && S.tala_seen ? 'talaf' : id; };
   function paint(q) {
     const { cx, im, j, mood, mt, bl } = q, M = j.m, m = M[mood + '0'] !== undefined ? mood : M[(ALT[mood] || 'neutral') + '0'] !== undefined ? ALT[mood] || 'neutral' : 'neutral'; cx.clearRect(0, 0, 198, 248);
     if (j.full) { const i = M[m + mt]; cx.drawImage(im, i % j.cols * 198, (i / j.cols | 0) * 248, 198, 248, 0, 0, 198, 248); return; }
-    cx.drawImage(im, 0, 0, 198, 248, 0, 0, 198, 248); const [x, y, w, h] = j.box, cell = (k, a, b) => { const i = M[k]; if (i === undefined) return; cx.clearRect(x, y + a, w, b - a); cx.drawImage(im, j.ox + i % j.cols * w, (i / j.cols | 0) * h + a, w, b - a, x, y + a, w, b - a); }; cell(m + mt, 0, h); if (bl && m !== 'shut') cell('shut0', 4, 44);
+    cx.drawImage(im, 0, 0, 198, 248, 0, 0, 198, 248); const [x, y, w, h] = j.box, cell = (k, a, b) => { const i = M[k]; if (i === undefined) return; cx.clearRect(x, y + a, w, b - a); cx.drawImage(im, j.ox + i % j.cols * w, (i / j.cols | 0) * h + a, w, b - a, x, y + a, w, b - a); }; cell(m + mt, 0, h); if (bl && m !== 'shut' && !(q.n === 'kenji' && /^(laugh|idea|shock|bare)$/.test(m))) cell('shut0', 4, 44);
   }
   async function on(side, n, mood = 'neutral', cv) { await ports(); const im = await load(n), c = cv || $('#f' + side), q = Q[side] = { cx: c.getContext('2d'), im, j: J[n], n, mood, mt: 0, bl: 0, nb: 1.5 + Math.random() * 3, talk: 0, key: '', c }; paint(q); return q; }
   let now = '';
   async function show(w, mood) { try { await show_(w, mood); } catch (e) { off(); } }
   async function show_(w, mood) {
     const n = TEST ? null : sheet(w), side = w === 'me' ? 'l' : 'r'; if (!n) { if (hold) return; if (!w) app.classList.add('dimf'); else off(); return; } const o = Q[side]; app.classList.remove('dimf');
-    if (!o || o.n !== n) { const t = show.t = Symbol(); const c = $('#f' + side); if (o && now === side) { app.classList.remove('f' + side); await sleep(110); } await on(side, n, mood); if (show.t !== t) return; } else { o.mood = mood || 'neutral'; o.key = ''; } if (now !== side) { app.classList.remove('fl', 'fr'); app.classList.add('f' + side); now = side; } else app.classList.add('f' + side);
+    if (!o || o.n !== n) { const t = show.t = Symbol(); const c = $('#f' + side); if (o && now === side) { app.classList.remove('f' + side); await sleep(110); } await on(side, n, mood); if (show.t !== t) return; } else { show.t = 0; o.mood = mood || 'neutral'; o.key = ''; } if (now !== side) { app.classList.remove('fl', 'fr'); app.classList.add('f' + side); now = side; } else app.classList.add('f' + side);
   }
   async function pair(a, b) { if (TEST) return; await Promise.all([on('l', a, 'smile'), on('r', b, 'smile')]); hold = 1; now = 'l'; app.classList.remove('dimf'); app.classList.add('fl', 'fr'); }
   let hold = 0; function off() { hold = 0; show.t = 0; now = ''; app.classList.remove('fl', 'fr', 'dimf'); }
   const talk = v => { for (const k of ['l', 'r']) if (Q[k]) Q[k].talk = v && now === k ? 1 : 0; };
   function tick(dt, t) { for (const k in Q) { const q = Q[k]; if (!q) continue; q.nb -= dt; q.bl = q.nb < 0 ? 1 : 0; if (q.nb < -.12) q.nb = 1.6 + Math.random() * 3.8; q.mt = q.talk ? [0, 1, 1, 0, 1, 0, 1, 1][Math.floor(t * 9) % 8] : 0; const s = q.mood + q.mt + q.bl; if (s !== q.key) { q.key = s; paint(q); } } }
-  return { show, off, pair, talk, tick, on, load, ports, paint, Q, get J() { return J; } };
+  return { show, off, call, pair, talk, tick, on, load, ports, paint, Q, get J() { return J; } };
 })();
 
 /* ---------- story runtime ---------- */
@@ -3507,6 +4360,7 @@ const fresh = () => ({ name: HERO, day: 1, slot: 1, money: 500, him: 0, self: 0,
     line(s); i++;
   }
 })($('#story').textContent);
+if (store.get('seenv', 0) !== P.ops.length) { seen.clear(); store.set('seenv', P.ops.length); } // the script has changed: what was read before has other numbers now
 
 const val = k => { k = k.trim(); if (k === 'clues') return S.cl.length; const v = S[k]; return v === undefined ? (S.cl.includes(k) ? 1 : 0) : v === true ? 1 : v === false ? 0 : v; };
 const test = c => !c || c.split('|').some(a => a.split('&').every(t => { t = t.trim(); const m = t.match(/^(\w+)\s*([<>=])\s*(\w+)$/); if (m) { const a = val(m[1]), b = isNaN(m[3]) ? m[3] : +m[3]; return m[2] === '<' ? a < b : m[2] === '>' ? a > b : a == b; } return t[0] === '!' ? !val(t.slice(1)) : !!val(t); }));
@@ -3577,14 +4431,14 @@ const CMD = {
   amb(a) { vis.amb = a; Snd.ambience(a); }, music(a) { vis.music = a; Snd.music(a); }, show(a) { vis.npc = a; placeNpc(a); WS.talkers = A[a] ? ['hero', a] : []; if (A[a] && A.hero && Math.abs(A[a].x - A.hero.x) > .3) A.hero.dir = A[a].x > A.hero.x ? 1 : -1; }, hide() { vis.npc = null; WS.talkers = []; Face.off(); }, me() { },
   async fade(a) { hideBox(); artOff(); if (a === 'black') { await World.fade(1, [0, 0, 0], 1.6); vis.black = 1; vis.set = 0; } }, async unfade() { vis.set = 1; await reveal(); }, async wait(a) { hideBox(); if (!TEST) await sleep(+a * (skip ? .15 : 1)); }, sfx(a) { Snd.sfx(a); }, flash() { Stage.st.white = 1; Snd.sfx('chime'); },
   at(a) { const [x, d, an, z] = a.split(' '); World.put('hero', { x: +x, dir: +d, an: an || 'idle', y: 0, z: +(z || 0), tz: undefined, goal: null }); World.T.snap = 1; }, async go(a) { hideBox(); const [x, ...q] = a.split(' '), r = q.includes('run') ? 'run' : '', z = q.find(k => /^-?\d/.test(k)); if (z !== undefined) A.hero.tz = +z; if (skip) { A.hero.x = +x; return; } World.anim('hero', 'idle'); await World.walkTo('hero', +x, r === 'run' || Math.abs(+x - A.hero.x) > 7); }, async stroll(a) { hideBox(); await stroll(a); },
-  npc(a) { const [id, x, d, an, z, sh] = a.split(' '), o = A[id], vis_ = !vis.black; const sheet = sheetName(sh || (id === 'tala' && S.tala_seen ? 'talaf' : id)); if (o && vis_ && o.sheet === sheet && Math.abs(o.x - x) < 4 && o.y === 0) { o.base = an || 'idle'; o.tz = +(z || 0); const f = () => { o.dir = +d; World.anim(id, an || 'idle'); }; if (Math.abs(o.x - x) > .25) World.walkTo(id, +x).then(f); else { o.x = +x; f(); } } else World.put(id, { sheet, x: +x, dir: +d, an: an || 'idle', z: +(z || 0), y: 0, tz: undefined, goal: null, al: vis_ && !o ? 0 : 1, alTo: 1 }); },
+  npc(a) { const [id, x, d, an, z, sh] = a.split(' '), o = A[id], vis_ = !vis.black; const sheet = sheetName(sh || (id === 'tala' && S.tala_seen ? 'talaf' : id)); if (o && vis_ && o.sheet === sheet && Math.abs(o.x - x) < 4 && o.y === 0) { o.base = an || 'idle'; o.tz = +(z || 0); const f = () => { o.dir = +d; World.anim(id, an || 'idle'); }; if (Math.abs(o.x - x) > .25) { World.anim(id, 'walk', true); World.walkTo(id, +x).then(f); } else { o.x = +x; f(); } } else World.put(id, { sheet, x: +x, dir: +d, an: an || 'idle', z: +(z || 0), y: 0, tz: undefined, goal: null, al: vis_ && !o ? 0 : 1, alTo: 1 }); },
   async walk(a) { const [id, x] = a.split(' '); if (A[id]) { A[id].base = 'idle'; World.walkTo(id, +x); } }, back(a) { const [id, x] = a.split(' '), o = A[id]; if (o) { o.back = 1; World.walkTo(id, +x).then(() => o.back = 0); } }, out(a) { const o = A[a]; if (o) { o.alTo = 0; setTimeout(() => A[a] === o && World.drop(a), 900); } if (vis.npc === a) { vis.npc = null; WS.talkers = []; } },
   pose(a) { const t = a.split(' '); const id = t.length > 1 ? t[0] : 'hero', n = t[t.length - 1]; if (id === 'hero' && WS.place === 'boat') return; if (A[id]) { A[id].goal = null; World.anim(id, ALIAS[n] || n); A[id].tmp = /^(scared|shrug)$/.test(n) ? 3 : n === 'sad' && id === 'hero' ? 5 : 0; } }, turn(a) { const [id, d] = a.split(' '); if (A[id]) A[id].dir = +d; }, face(a) { const [id, m] = a.split(' '); if (A[id]) A[id].mood = A[id].hold = m; },
   cam(a) { if (!a) { World.T.auto = true; return; } cam(...a.split(' ').map(Number)); }, art(a) { if (a === 'off') return artOff(); vis.art = a; const q = $('#art'); q.innerHTML = `<img src="${pict(a)}" alt="">`; q.className = 'on a-' + a; Snd.sfx('page'); }, glass(a) { WS.glass = +a; }, crowd(a) { crowd(a); }, rain(a) { WS.rain = 1; Snd.ambience(vis.amb = 'storm'); Stage.st.white = .25; }, lamp(a) { WS.lampTo = +a ? 1 : .12; Snd.sfx('lock'); },
   async card(a) { hideBox(); const [t, s] = a.split('|'); await card(t, s); }, async day(a) { const [d, s] = a.split(' ').map(Number), nd = d !== S.day; S.day = d; S.slot = s; hud(); if (nd && d > 1) { hideBox(); artOff(); if (!WS.fadeTo) await World.fade(1); vis.black = 1; vis.set = 0; Snd.sfx('day'); await card(DAYS[d].split(',')[0], ['', '', 'Four days left', 'Three days left', 'One day left', 'The twenty-third'][d]); } },
   heart() { Stage.st.pulse = 1; WS.shake = .6; Snd.sfx('thump'); if (navigator.vibrate && !CALM) try { navigator.vibrate([30, 120, 40]); } catch (e) { } }, async eyes() { hideBox(); const e = $('#eyes'); e.className = 'on'; if (!TEST) await sleep(2500); e.className = ''; if (!TEST) await sleep(350); },
   clue(a) { if (!CLUES[a]) console.warn('clue?', a); if (S.cl.includes(a)) return; S.cl.push(a); S.newClue = 1; Snd.sfx('clue'); toast('Noted: ' + CLUES[a][0], 'clue'); hud(); }, photo(a) { if (!S.ph.includes(a)) { S.ph.push(a); if (!/^(poster|seabook|print|letter|log)/.test(a) && !TEST) { Stage.st.white = .7; Snd.sfx('shutter'); toast('Photo saved', ''); } } },
-  item(a) { S['it_' + a] = 1; Snd.sfx('good'); toast({ key: 'A brass key', tape: 'A cassette tape' }[a] || a, 'clue'); }, set(a) { effect(a); }, setmask(a) { S.him = +a; sepia(); }, colorback() { root.style.setProperty('--old', 0); if (A.hero) { A.hero.oldTo = 0; } Stage.st.white = .8; Snd.sfx('chime'); }, name(a) { const [w, ...n] = a.split(' '); S.names[w] = n.join(' '); }, as(a) { S.names.crew = a; },
+  item(a) { S['it_' + a] = 1; Snd.sfx('good'); toast({ key: 'A brass key', tape: 'A cassette tape' }[a] || a, 'clue'); }, set(a) { effect(a); }, setmask(a) { S.him = +a; sepia(); }, today(a) { S[a] = S.day; }, call(a) { vis.call = a === 'off' ? '' : a; Face.call(vis.call); if (!vis.call) Face.off(); }, colorback() { root.style.setProperty('--old', 0); if (A.hero) { A.hero.oldTo = 0; } Stage.st.white = .8; Snd.sfx('chime'); }, name(a) { const [w, ...n] = a.split(' '); S.names[w] = n.join(' '); }, as(a) { S.names.crew = a; },
   sea(a) { WS.sea = a === 'off' ? 0 : 1; }, async both(a) { hideBox(); const [l, r] = a.split(' '); await Face.pair(l, r); }, beam(a) { Stage.st.beamTo = a === 'on' ? 1 : 0; vis.beam = Stage.st.beamTo; }, async tut(a) { hideBox(); if (a === 'map') S.x.map = 1; await tutorial(a); }, async game(a) { hideBox(); const [n, ...r] = a.split(' '), o = {}; r.forEach(q => { const [k, v] = q.split('='); o[k] = v; }); vis.g = 1; root.classList.add('ingame'); await Games[n](o); root.classList.remove('ingame'); vis.g = 0; if (A.hero && A.hero.an !== A.hero.base) World.anim('hero', A.hero.base); }, pay(a) { const n = k => S[k] || 0, v = { catch: Math.min(300, 80 + n('catch_score') * 10), hoops: 10 + Math.min(60, n('hoops_score') * 2), duel: 30, burger: Math.min(180, 30 + n('burger_score') * 15), barista: Math.min(180, 20 + Math.round(n('cafe_score') / 20) * 10) }[a] || 180; effect('money+' + v); },
   async explore(a) { hideBox(); await explore(a); }, async phone(a) { hideBox(); const [w, id] = a.split(' '); if (A.hero && !/^(sit|gsit|crouch)$/.test(A.hero.an)) World.anim('hero', 'phone', true); await phoneChat(id); if (A.hero) World.anim('hero', A.hero.base); }, text(a) { const [w, ...t] = a.split(' '); message(w, t.join(' ')); }, ret() { return 'ret'; }, hub() { return 'hub'; }, slot() { return 'slot'; }, sleep() { return 'sleep'; }, end(a) { R.end = a; return 'end'; }
 };
@@ -3606,7 +4460,7 @@ async function run(from) {
       hideBox(); artOff(); if (r === 'end') return ending(R.end); if (r === 'hub') return hub(); if (r === 'slot') return nextSlot(); if (r === 'sleep') return nextDay(); }
   }
 }
-const goto = l => { hideBox(); optOff(); vis.npc = null; closeAll(); root.classList.remove('title'); root.classList.add('play'); run(P.lab[l]); };
+const goto = l => { hideBox(); optOff(); vis.npc = null; vis.call = ''; Face.call(''); closeAll(); root.classList.remove('title'); root.classList.add('play'); run(P.lab[l]); };
 const call = l => new Promise(res => { R.stack.push({ res, run: R.run, i: R.i, lab: R.lab }); run(P.lab[l]); }); // play a small scene, then come back
 async function nextSlot() { S.slot++; vis.npc = null; if (S.slot > 2) { S.slot = 2; return bedtime(); } hud(); if (!TEST) { R.run++; await World.fade(1, [0, 0, 0], 2); vis.black = 1; vis.set = 0; Snd.sfx('slot'); await card(SLOTS[S.slot], DAYS[S.day].split(',')[0], 1); } hub(); }
 async function bedtime() {
@@ -3617,12 +4471,12 @@ function nextDay() { S.day++; S.slot = 0; if (S.day > 5) S.day = 5; const d = S.
 
 /* ---------- saves ---------- */
 const keepA = () => { const o = {}; for (const k in A) { const a = A[k]; o[k] = { sheet: a.sheet, x: +(a.goal ? a.goal.x : a.x).toFixed(2), y: a.y, z: +(a.tz ?? a.z).toFixed(2), dir: a.dir, an: a.base || 'idle', mood: a.mood, hold: a.hold, pat: a.pat }; } return o; };
-function snap() { return JSON.parse(JSON.stringify({ v: 3, S, lab: R.lab, off: R.i - (P.lab[R.lab] || 0), hub: !!R.hub, vis: Object.assign({}, vis, { A: keepA(), pl: WS.place, set: WS.set, glass: WS.glass, cam: World.T.auto ? null : [World.T.x, World.T.z, World.T.y, World.T.ty], lampTo: WS.lampTo, rain: WS.rain }), when: Date.now() })); }
+function snap() { return JSON.parse(JSON.stringify({ v: 4, S, lab: R.lab, off: R.i - (P.lab[R.lab] || 0), hub: !!R.hub, vis: Object.assign({}, vis, { A: keepA(), pl: WS.place, set: WS.set, glass: WS.glass, cam: World.T.auto ? null : [World.T.x, World.T.z, World.T.y, World.T.ty], lampTo: WS.lampTo, rain: WS.rain }), when: Date.now() })); }
 let cur = null; const chk = store.get('days', {});
 function checkpoint() { if (!S || R.stack.length) return; cur = snap(); store.set('auto', cur); if (/^day[2-5]$/.test(R.lab)) { const d = R.lab.slice(3); chk[d] = cur; store.set('days', chk); } store.set('seen', [...seen]); }
 async function restore(q) {
   q = JSON.parse(JSON.stringify(q)); R.run++; const me = R.run; R.stack = []; R.hub = false; closeAll(); hideBox(); optOff(); artOff(); mapOff(); tap = null; setSkip(false); root.classList.remove('roam', 'title'); root.classList.add('play'); await World.fade(1, [0, 0, 0], 4); if (me !== R.run) return; S = Object.assign(fresh(), q.S, { name: HERO }); vis = Object.assign({}, q.vis); vis.black = 1; vis.set = 0; hud(); if (vis.amb) Snd.ambience(vis.amb); if (vis.music) Snd.music(vis.music); Stage.st.beamTo = vis.beam || 0;
-  if (q.hub) { World.clear(); return hub(q.S.rx); } const b = P.lab[q.lab]; if (b == null) return hub(); let i = b + q.off; const o = P.ops[i]; if (!o || (o.t !== 'pick' && o.t !== 'say' && o.t !== 'cmd')) i = b + 1; if (/^day[2-5]$/.test(q.lab) && q.off < 2) i = b; if ((q.v || 2) < 3 && /^(finale|end_light|light_up|end_twenty)$/.test(q.lab)) i = b; R.lab = q.lab; // these scenes have grown since version 2: begin them again
+  if (q.hub) { World.clear(); return hub(q.S.rx); } const b = P.lab[q.lab]; if (b == null) return hub(); let i = b + q.off; const o = P.ops[i]; if (!o || (o.t !== 'pick' && o.t !== 'say' && o.t !== 'cmd')) i = b + 1; if (/^day[2-5]$/.test(q.lab) && q.off < 2) i = b; if ((q.v || 2) < 4 && /^(room1|day3|day4|vee_again|board|day5|day5_mid|finale|end_|light_up|leave)/.test(q.lab)) i = b; R.lab = q.lab; Face.call(vis.call || ''); // these scenes have grown since version 3: begin them again
   if (q.vis.pl && !/^day[2-5]$/.test(q.lab)) { await World.enter(q.vis.pl, q.vis.set); World.clear(); for (const k in q.vis.A) World.put(k, q.vis.A[k]); WS.mode = 'scene'; WS.glass = q.vis.glass ?? -1; WS.lampTo = q.vis.lampTo ?? 1; WS.rain = q.vis.rain || 0; if (q.vis.cam) cam(...q.vis.cam); World.T.snap = 1; WS.talkers = vis.npc && A[vis.npc] ? ['hero', vis.npc] : []; vis.set = 1; sepia(); if (vis.art) CMD.art(vis.art); }
   if (me !== R.run) return; if (vis.say && P.ops[i].t === 'pick') { const [w, x, m] = vis.say; await reveal(); setLine(w, x); UI.box.classList.add('rdy'); if (w) Face.show(w, m || 'neutral'); } run(i);
 }
@@ -3686,7 +4540,13 @@ Games.board = () => new Promise(res => {
   if (TEST) { S.culprit = window.__culprit || 'lola'; return res(); }
   const g = gameLayer('board', '<div class="top"><p class="tip">Put the night in order. Tap what happened first.</p></div><ol></ol><div class="cards scroll"></div>'), ol = g.querySelector('ol'), cd = g.querySelector('.cards'), tip = g.querySelector('.tip'); let n = 0; const mix = EV.map((e, i) => i).sort((a, b) => ((a * 7 + 3) % 6) - ((b * 7 + 3) % 6)); EV.forEach(e => ol.append(el('li', '', `<b>${e[0]}</b><span></span>`)));
   mix.forEach((i, z) => { const e = EV[i], b = btn(e[2] ? e[1] : 'Something I haven’t found out', () => { if (i !== n && !(EV[i][2] === EV[n][2] && !e[2])) { Snd.sfx('bad'); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); return; } const t = n; ol.children[t].querySelector('span').textContent = EV[t][2] ? EV[t][1] : '…'; ol.children[t].classList.add('in'); b.remove(); Snd.sfx('knock1'); n++; if (n === EV.length) ask(); else tip.textContent = 'And then?'; }, 'ev e' + z % 3 + (e[2] ? '' : ' un')); cd.append(b); });
-  function ask() { tip.textContent = 'At 11:34, whose hands were on the lamp?'; ol.className = 'sm'; cd.className = 'cards su scroll'; SU.forEach(([k, t, f]) => { const ev = f.filter(q => val(q[0])), b = btn(`<canvas width="198" height="150"></canvas><b>${t}</b>${ev.length ? ev.slice(-3).map(q => `<small>${q[1]}</small>`).join('') : '<small>Nothing I can point to.</small>'}`, () => { S.culprit = k; gameOff(); res(); }, 'sus s-' + k); cd.append(b); suspect(b.querySelector('canvas'), k); }); }
+  function ask() { tip.textContent = 'At 11:34, whose hands were on the lamp?'; ol.className = 'sm'; cd.className = 'cards su scroll'; const B_ = {}; if (val('met_kenji')) askKenji(B_); SU.forEach(([k, t, f]) => { const ev = f.filter(q => val(q[0])), b = B_[k] = btn(`<canvas width="198" height="150"></canvas><b>${t}</b>${ev.length ? ev.slice(-3).map(q => `<small>${q[1]}</small>`).join('') : '<small>Nothing I can point to.</small>'}`, () => { S.culprit = k; gameOff(); res(); }, 'sus s-' + k); cd.append(b); suspect(b.querySelector('canvas'), k); }); }
+  function askKenji(B_) { // he can't say who it was, but he can say who it wasn't
+    const why = [['isko', val('alibi'), 'Kenji: “Isko was in the water with one good shoulder. Cross him out.”'], ['elias', val('alibi') || val('log'), 'Kenji: “Elias was rowing. Nobody can row and climb two hundred steps.”'], ['mon', val('levers'), 'Kenji: “Only family knows the order. Mon would’ve flooded the lamp.”']].filter(q => q[1]); let i = 0;
+    const b = btn('<canvas width="198" height="110"></canvas><span>Ask Kenji</span>', () => {
+      const c = b.querySelector('canvas'); if (i < why.length) { tip.textContent = why[i][2]; B_[why[i][0]].classList.add('out'); Snd.sfx('scrape'); faceOn(c, 'kenji', 'think', 60); } else { tip.textContent = why.length === 3 ? 'Kenji: “I’m not going to say it. But look at who’s left.”' : why.length ? 'Kenji: “That’s all I can cross out. We don’t know enough about that lamp.”' : 'Kenji: “I can’t cross anybody out. We don’t know enough. I’m sorry.”'; faceOn(c, 'kenji', 'shut', 60); b.disabled = true; } i++;
+    }, 'kenb'); g.append(b); g.classList.add('hask'); faceOn(b.querySelector('canvas'), 'kenji', 'neutral', 60);
+  }
   async function suspect(c, k) { const n = k === 'elias' ? 'hero' : k; await Face.ports(); const im = await Face.load(n), x = stat(c); x.drawImage(im, 0, 14, 198, 150, 0, 0, 198, 150); }
 });
 
@@ -3694,7 +4554,7 @@ Games.board = () => new Promise(res => {
 const FD = {"tick":[1,1,84,134],"shore":[86,1,640,120],"bell0":[727,1,190,118],"bell1":[1,136,190,118],"bell2":[192,136,190,118],"bell3":[383,136,190,118],"bell4":[574,136,190,118],"bell5":[765,136,190,118],"bell6":[1,255,190,118],"bell7":[192,255,190,118],"bell8":[383,255,190,118],"bell9":[574,255,190,118],"bell10":[765,255,190,118],"bell11":[1,374,190,118],"bell12":[192,374,190,118],"bell13":[383,374,190,118],"bell14":[574,374,190,118],"bell15":[765,374,190,118],"bell16":[1,493,190,118],"c_burger":[192,493,640,112],"c_cafe":[1,612,640,112],"glass":[642,612,64,100],"g_mask":[707,612,64,100],"g_shine":[772,612,64,100],"spat":[837,612,26,64],"j_barako":[864,612,46,56],"j_milk":[911,612,46,56],"j_ube":[958,612,46,56],"j_cocoa":[1,725,46,56],"j_latik":[48,725,46,56],"j_cala":[95,725,46,56],"j_ice":[142,725,46,56],"j_gum":[189,725,46,56],"b_cheese":[236,725,58,40],"b_lett":[295,725,58,40],"b_tom":[354,725,58,40],"b_onion":[413,725,58,40],"b_egg":[472,725,58,40],"b_sauce":[531,725,58,40],"b_top":[590,725,58,40],"b_pinya":[649,725,58,40],"k_cake":[708,725,52,34],"k_ens":[761,725,52,30],"k_waffle":[814,725,52,30],"boat":[867,725,46,30],"k_pandesal":[914,725,52,28],"top":[1,782,58,25],"g_raw":[60,782,50,25],"g_half":[111,782,50,25],"g_done":[162,782,50,25],"g_burnt":[213,782,50,25],"paper":[264,782,78,22],"cube":[343,782,17,16],"egg":[361,782,62,14],"bot":[424,782,58,13],"cheese":[483,782,62,13],"lett":[546,782,64,13],"p_raw":[611,782,56,12],"p_half":[668,782,56,12],"patty":[725,782,56,12],"p_burnt":[782,782,56,12],"sauce":[839,782,52,10],"pinya":[892,782,58,9],"tom":[951,782,58,8],"onion":[1,808,56,8]};
 
 /* ---------- the games in the new places ---------- */
-const Food = { im: null, load() { return Food.im ? Promise.resolve(Food.im) : new Promise((r, j) => { const i = new Image(); i.onload = () => r(Food.im = i); i.onerror = j; i.src = 'g-8e1e56ed/g_food.webp'; }); } };
+const Food = { im: null, load() { return Food.im ? Promise.resolve(Food.im) : new Promise((r, j) => { const i = new Image(); i.onload = () => r(Food.im = i); i.onerror = j; i.src = 'g-0e1d1a24/g_food.webp'; }); } };
 const inset = k => { const v = parseFloat(getComputedStyle(root).getPropertyValue(k)); return v > 0 ? v : 0; };
 function drawn(g, hh = 226) { // a canvas for drawn games: one drawn pixel always covers whole screen pixels
   const d = devicePixelRatio || 1, c = el('canvas', 'art'), B = { c, x: c.getContext('2d') }; const fit = () => { B.k = Math.max(1, Math.round(View.h * d / hh)) / d; B.W = Math.ceil(View.w / B.k); B.H = Math.ceil(View.h / B.k); c.width = B.W; c.height = B.H; c.style.width = B.W * B.k + 'px'; c.style.height = B.H * B.k + 'px'; B.x.imageSmoothingEnabled = false; B.l = inset('--sl') / B.k; B.r = inset('--sr') / B.k; B.fit && B.fit(); }; fit(); addEventListener('resize', fit); B.off = () => removeEventListener('resize', fit); g.prepend(c);
@@ -3914,11 +4774,82 @@ Games.hymn = () => new Promise(async res => {
   });
 });
 
+/* ---------- Kenji's table: a picture full of rain, a tape full of hum, and eight lunchboxes ---------- */
+const later = (f, ms) => setTimeout(f, ms / (window.__fast || 1));
+// the second print: three exposures that have to lie on top of each other, and then the focus
+Games.sharpen = () => new Promise(async res => {
+  if (TEST) return res(); const im = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = pict('ph_plate'); }); if (!im) return res();
+  const g = gameLayer('sharpen', '<div class="top"><p class="tip">Drag the red picture onto the green one.</p></div><b class="fn">print02 FINAL final2.jpg</b><div class="rgb"><i></i><i></i><i></i></div>'), tip = g.querySelector('.tip'), fn = g.querySelector('.fn'), rg = g.querySelectorAll('.rgb i'), B = drawn(g, 340), x = B.x, w = 198, h = 118, CX = 28, CY = 36;
+  const cv = (a, b) => { const c = el('canvas'); c.width = a; c.height = b; const z = c.getContext('2d'); z.imageSmoothingEnabled = false; return [c, z]; }, tint = c => { const [q, z] = cv(w, h); z.fillStyle = '#e2dbc8'; z.fillRect(0, 0, w, h); z.drawImage(im, CX, CY, w - 8, h - 8, 4, 4, w - 8, h - 8); z.globalCompositeOperation = 'multiply'; z.fillStyle = c; z.fillRect(0, 0, w, h); return q; };
+  const L = [{ c: tint('#0f0'), x: 0, y: 0 }, { c: tint('#f00'), x: -37, y: 14 }, { c: tint('#00f'), x: 31, y: -17 }], [mix, mz] = cv(w, h), [tiny, tz] = cv(w, h), aim = .66, R = [...Array(120)].map(() => [Math.random(), Math.random(), 8 + Math.random() * 18, .7 + Math.random()]);
+  let st = 1, lock = 0, foc = .08, last = null, T = 0, auto = 0, done = 0, grab = 0, z = 2, X0 = 0, Y0 = 0; B.fit = () => { z = B.H > 335 ? 2 : B.H > 285 ? 1.75 : 1.5; X0 = Math.round(B.W / 2 - w * z / 2); Y0 = Math.round((B.H - h * z) / 2 + 16); B.css(fn, X0 + 4, Y0 - 17); B.css(g.querySelector('.rgb'), X0 + w * z - 52, Y0 - 17); }; B.fit();
+  const dn = e => { if (e.target.closest('.b') || done) return; e.preventDefault(); Snd.start(); last = B.at(e); grab = 1; }, mv = e => { if (!last || done) return; const p = B.at(e), dx = p[0] - last[0], dy = p[1] - last[1]; last = p; if (st < 3) { L[st].x = clamp(L[st].x + dx / z, -70, 70); L[st].y = clamp(L[st].y + dy / z, -50, 50); } else foc = clamp(foc + dx / (w * z * .9)); }, up = () => { last = null; grab = 0; }, kd = e => { const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!d || done) return; e.preventDefault(); if (st < 3) { L[st].x += d[0] * 1.5; L[st].y += d[1] * 1.5; } else foc = clamp(foc + d[0] * .02); };
+  g.addEventListener('pointerdown', dn); addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up); addEventListener('keydown', kd); assist(g, () => auto = 1, 16000); if (window.__dbg) window.__GL = { B, L, get z() { return z; }, get st() { return st; }, get foc() { return foc; }, aim };
+  const off = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); removeEventListener('keydown', kd); B.off(); };
+  loop(g, 'sharpen', dt => {
+    T += dt; const W = B.W, H = B.H, a = L[st] || {}, w2 = Math.round(w * z), h2 = Math.round(h * z); if (auto && !done) { if (st < 3) { a.x -= clamp(a.x, -dt * 40, dt * 40); a.y -= clamp(a.y, -dt * 40, dt * 40); } else foc += clamp(aim - foc, -dt * .35, dt * .35); }
+    if (st < 3) { const d = Math.hypot(a.x, a.y); if (d < 6 && !(grab && d > 3.6)) { a.x *= Math.exp(-dt * 7); a.y *= Math.exp(-dt * 7); } if (d < 1.2) { lock += dt; if (lock > .22) { a.x = a.y = 0; rg[st].className = rg[0].className = 'on'; lock = 0; st++; Snd.sfx(st > 2 ? 'good' : 'knock1'); last = null; tip.textContent = st === 2 ? 'Now the blue one.' : 'Now the focus. Slide until you can read it.'; } } else lock = 0; }
+    else if (!done) { const d = Math.abs(foc - aim); if (d < .035) { if (!grab) foc = lerp(foc, aim, 1 - Math.exp(-dt * 6)); lock += dt; if (lock > .55) { done = .001; foc = aim; tip.textContent = 'A, B, D. Zero, one, four.'; Snd.sfx('good'); later(async () => { off(); gameOff(); res(); }, 2400); } } else lock = Math.max(0, lock - dt); }
+    x.clearRect(0, 0, W, H); x.fillStyle = 'rgba(8,10,18,.84)'; x.fillRect(0, 0, W, H); x.fillStyle = '#4b5269'; x.fillRect(X0 - 8, Y0 - 26, w2 + 16, h2 + 34); x.fillStyle = '#232a3d'; x.fillRect(X0 - 5, Y0 - 23, w2 + 10, h2 + 28); x.fillStyle = '#05060a'; x.fillRect(X0, Y0, w2, h2);
+    mz.globalCompositeOperation = 'source-over'; mz.globalAlpha = 1; mz.fillStyle = '#000'; mz.fillRect(0, 0, w, h); mz.globalCompositeOperation = 'lighter'; L.forEach((q, i) => { mz.globalAlpha = i > st ? .34 : 1; mz.drawImage(q.c, Math.round(q.x), Math.round(q.y)); }); mz.globalAlpha = 1;
+    const bl = st < 3 ? 3.7 : 1 + Math.min(13, Math.max(0, Math.abs(foc - aim) - .03) * 24), tw = Math.max(8, Math.round(w / bl)), th = Math.max(6, Math.round(h / bl)); tz.imageSmoothingEnabled = true; tz.clearRect(0, 0, w, h); tz.drawImage(mix, 0, 0, w, h, 0, 0, tw, th); x.imageSmoothingEnabled = false; x.drawImage(tiny, 0, 0, tw, th, X0, Y0, w2, h2);
+    const n = done ? 0 : st < 3 ? 120 - st * 36 : Math.round(16 * Math.min(1, Math.abs(foc - aim) * 4)); x.fillStyle = 'rgba(226,236,255,.5)'; for (let i = 0; i < n; i++) { const q = R[i], y = ((q[1] + T * q[3]) % 1) * (h2 + 24) - 24, xx = ((q[0] - T * .3 * q[3]) % 1 + 1) % 1 * w2; for (let k = 0; k < q[2]; k += 4) { const X = Math.round(xx - k * .5), Y = Math.round(y + k); if (X >= 0 && X < w2 - 1 && Y >= 0 && Y < h2 - 3) x.fillRect(X0 + X, Y0 + Y, 2, 4); } }
+    if (st > 2 && !done) { const y = Y0 + h2 + 14, W2 = 260, bx = Math.round(W / 2 - W2 / 2); x.fillStyle = '#10131d'; x.fillRect(bx - 5, y - 5, W2 + 10, 14); x.fillStyle = '#3a425c'; x.fillRect(bx, y, W2, 4); x.fillStyle = '#ffb84d'; x.fillRect(Math.round(bx + foc * W2) - 5, y - 5, 10, 14); }
+    if (done) { done += dt; if (Math.sin(done * 9) > -.2) { x.strokeStyle = '#ffb84d'; x.lineWidth = 3; const k = z; x.strokeRect(X0 + (91 - CX + 1) * k, Y0 + (104 - CY + 1) * k, 70 * k, 30 * k); } }
+  });
+});
+// the tape: find what the hum is saying, and say the opposite
+Games.hum = () => new Promise(res => {
+  if (TEST) return res(); const g = gameLayer('hum', '<div class="top"><p class="tip">Red is the hum. Drag the blue wave until it’s the exact opposite.</p></div><b class="lab la">The tape</b><b class="lab lb">What’s left</b>'), tip = g.querySelector('.tip'), la = g.querySelector('.la'), lb = g.querySelector('.lb'), B = drawn(g), x = B.x; const HU = [{ k: 2 * Math.PI / 104, A: 27, p: .9, f: 118 }, { k: 2 * Math.PI / 58, A: 17, p: 2.6, f: 236 }];
+  let i = 0, ph = 0, am = 12, last = null, T = 0, lock = 0, auto = 0, done = 0, bd = 0, gone = [0, 0]; const hm = Snd.tone('sawtooth', 118, 0), h2 = Snd.tone('sawtooth', 236, 0), ns = Snd.tone('noise', 1700, .03), en = Snd.tone('sawtooth', 47, 0), bt = Snd.tone('triangle', 2050, 0); const u0 = HU[0]; ph = u0.p + Math.PI + 1.9; am = 11;
+  const y1 = () => Math.round(B.H * .43), y2 = () => Math.round(B.H * .80); B.fit = () => { B.css(la, 12 + B.l, y1() - 50); B.css(lb, 12 + B.l, y2() - 32); }; B.fit();
+  const dn = e => { if (e.target.closest('.b') || done) return; e.preventDefault(); Snd.start(); last = B.at(e); }, mv = e => { if (!last || done) return; const p = B.at(e); ph -= (p[0] - last[0]) * HU[i].k; am = clamp(am - (p[1] - last[1]) * .5, 3, 44); last = p; }, up = () => last = null, kd = e => { if (done) return; if (e.key === 'ArrowLeft') ph += .12; else if (e.key === 'ArrowRight') ph -= .12; else if (e.key === 'ArrowUp') am = Math.min(44, am + 1); else if (e.key === 'ArrowDown') am = Math.max(3, am - 1); else return; e.preventDefault(); };
+  g.addEventListener('pointerdown', dn); addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up); addEventListener('keydown', kd); assist(g, () => auto = 1, 18000); const off = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); removeEventListener('keydown', kd); B.off(); };
+  const wrap = a => { a = (a + Math.PI) % (2 * Math.PI); return (a < 0 ? a + 2 * Math.PI : a) - Math.PI; }, resid = () => { const u = HU[i], d = wrap(ph - u.p); return Math.sqrt(Math.max(0, u.A * u.A + am * am + 2 * u.A * am * Math.cos(d))) / u.A; }; if (window.__dbg) window.__GL = { B, HU, get i() { return i; }, get ph() { return ph; }, get am() { return am; }, resid, wrap, get done() { return done; } };
+  const eng = X => { const q = ((X / 9) % 1 + 1) % 1; return (q < .3 ? Math.sin(q / .3 * Math.PI) * 8 : -Math.sin((q - .3) / .7 * Math.PI) * 3) * (.75 + .25 * Math.sin(X / 31)); }; // under it all, something with four cylinders
+  loop(g, 'hum', dt => {
+    T += dt; const W = B.W, H = B.H, u = HU[i], r = done ? 0 : resid(); if (auto && !done) { ph += clamp(wrap(u.p + Math.PI - ph), -dt * 1.6, dt * 1.6); am += clamp(u.A - am, -dt * 14, dt * 14); }
+    if (!done) { if (r < .30 && !last) { ph += wrap(u.p + Math.PI - ph) * (1 - Math.exp(-dt * 5)); am = lerp(am, u.A, 1 - Math.exp(-dt * 5)); } if (r < .17) { lock += dt; if (lock > .5) { lock = 0; gone[i] = 1; if (i === 0) { i = 1; ph = HU[1].p + Math.PI - 2.1; am = 30; last = null; Snd.sfx('good'); tip.textContent = 'It’s quieter. But there’s another one underneath it.'; } else { done = .001; Snd.sfx('good'); tip.textContent = 'Listen.'; later(() => { off(); [hm, h2, ns, en, bt].forEach(q => q.stop()); gameOff(); res(); }, 3600); } } } else lock = Math.max(0, lock - dt); }
+    const l0 = gone[0] ? 0 : Math.min(1, i === 0 ? r : 0), l1 = gone[1] ? 0 : i === 1 ? Math.min(1, r) : .5; hm.set(.05 * l0, 118); h2.set(.028 * l1, 236); const e = done ? 1 : gone[0] ? .35 * (1 - Math.min(1, r)) : 0; bd += dt; en.set(.085 * e * (.55 + .45 * Math.sin(T * 9.2 * 6.283)), 47 + Math.sin(T * 2) * 2); bt.set(done && (bd % .52) < .26 ? .02 : 0, 1950 + 500 * ((bd % .52) / .26)); ns.set(done ? .012 : .03);
+    x.clearRect(0, 0, W, H); x.fillStyle = 'rgba(7,10,18,.88)'; x.fillRect(0, 0, W, H); x.fillStyle = '#141a2a'; x.fillRect(0, y1() - 54, W, 108); x.fillStyle = '#10131d'; x.fillRect(0, y2() - 34, W, 58); x.fillStyle = '#232b41'; for (let q = 0; q < W; q += 24) { x.fillRect(q, y1() - 54, 1, 108); x.fillRect(q, y2() - 34, 1, 58); } x.fillRect(0, y1(), W, 1); x.fillRect(0, y2() - 5, W, 1);
+    const wave = (f, y0, c, t = 2) => { x.fillStyle = c; let p = null; for (let X = 0; X < W; X++) { const y = Math.round(y0 + f(X)); const a = p === null ? y : Math.min(p, y), b = p === null ? y : Math.max(p, y); x.fillRect(X, a, 1, Math.max(t, b - a + t - 1)); p = y; } }, dr = T * 1.1, S1 = X => Math.sin(u.k * X + u.p + dr), S2 = X => Math.sin(u.k * X + ph + dr), grain = X => (Math.sin(X * 1.7 + T * 31) + Math.sin(X * .73 - T * 47)) * .7;
+    if (!done) { wave(X => u.A * S1(X) + grain(X), y1(), '#e0604a', 3); x.globalAlpha = .9; wave(X => am * S2(X), y1(), '#7fc4ff', 3); x.globalAlpha = 1; if (r < .5) { x.fillStyle = '#ffe9c4'; } }
+    const show = done ? 1 : gone[0] ? .55 : .3; wave(X => (done ? 0 : .55 * (u.A * S1(X) + am * S2(X))) + grain(X) * .6 + eng(X + T * 60) * show * (done ? 1.35 : 1), y2() - 5, done ? '#ffb84d' : r < .22 ? '#9fe3a8' : '#d9d3cc', 2);
+    if (!done) { const w = 120, k = clamp(1 - r / 1.4), X = Math.round(W - B.r - w - 14), Y = y1() - 48; x.fillStyle = '#0a0d15'; x.fillRect(X - 2, Y - 2, w + 4, 8); x.fillStyle = r < .22 ? '#9fe3a8' : '#7fc4ff'; x.fillRect(X, Y, Math.round(w * k), 4); }
+  });
+});
+// eight boxes, twelve roofs: everybody has to be near one, and the boxes have to be able to see each other
+const MESH = [
+  ['pier', 'The pier', -33, 5, 'up', 'On top of the fridge. It hums a little louder now.'], ['shed', 'Tala’s shed', -24.6, 8.6, 'dn', 'Tala asks who’s going to pay for the electricity.'], ['bok', 'Bok’s Burger', -22, 4.4, 'up', 'Kuya Bok asks for two. It’s a policy.'], ['hill', 'The hill', -17.2, -6.3, 'up', 'Sister Ruth puts a doily under it.'], ['cafe', 'Tantantan’s', -11.6, 3.0, 'dn', 'Next to the wifi, so that it has somebody to talk to.'], ['plaza', 'Bell tower', -3.4, 1.9, 'up', 'Father Anton blesses it. It can’t hurt.'],
+  ['house', 'Lola’s house', 4.4, -2.5, 'up', 'Lola Caring dusts it.'], ['town', 'Town', 7, 2.6, 'dn', 'Nena trades her roof for a dozen eggs.'], ['court', 'The court', 15.6, 1.9, 'up', 'Coach Dado says the roof leaks. He finds it a raincoat.'], ['beach', 'The beach', 18.8, 10.6, 'dn', 'Isko hangs it up next to the lantern.'], ['board', 'The billboard', 25.4, -4.4, 'dn', 'On the back of “Rising soon.” Mon will never look there.'], ['point', 'Lighthouse', 32.4, -8.6, 'up', 'The tallest roof on the island, and nobody lives in it.']
+];
+const REACH = 11.1, SEE = 12.2; // how far a phone can shout, and how far a box can
+const meshState = on => { const P = MESH.map(m => [m[2], m[3]]), D = (a, b) => Math.hypot(P[a][0] - P[b][0], P[a][1] - P[b][1]), B_ = [...on], G_ = []; const left = new Set(B_); while (left.size) { const q = [left.values().next().value], c = []; left.delete(q[0]); while (q.length) { const a = q.pop(); c.push(a); for (const b of [...left]) if (D(a, b) < SEE) { left.delete(b); q.push(b); } } G_.push(c); } const main = G_.sort((a, b) => b.length - a.length)[0] || []; const ok = P.map((_, i) => main.some(b => D(i, b) < REACH) ? 2 : B_.some(b => D(i, b) < REACH) ? 1 : 0), links = []; for (let a = 0; a < B_.length; a++) for (let b = a + 1; b < B_.length; b++) if (D(B_[a], B_[b]) < SEE) links.push([B_[a], B_[b]]); return { ok, links, main, all: ok.every(v => v === 2) }; };
+Games.mesh = () => new Promise(async res => {
+  if (TEST) { S.boxes = 8; return res(); } const N = 8; await gfade(); await World.enter('isle', S.slot > 1 ? 'night' : S.slot ? 'dusk' : 'day'); World.clear(); WS.mode = 'map'; WS.talkers = []; const asp = View.w / View.h, dist = Math.max(56, 40 / (Math.tan(15 * Math.PI / 180) * asp)); cam(-.4, dist * .815, dist * .605 + 2.6, 2.4); World.T.snap = 1; Object.assign(World.cam, { fov: 30 });
+  const g = gameLayer('mesh', '<div class="top"><p class="tip">Put boxes on roofs. Everybody needs one close by, and the boxes have to be able to see each other.</p></div><div class="score l"><b>8</b><small>boxes left</small></div><div class="score time"><b>0/12</b><small>on the network</small></div><div class="nodes"></div>'), tip = g.querySelector('.tip'), nb = g.querySelector('.score.l b'), nn = g.querySelector('.score.time b'), nd = g.querySelector('.nodes'), on = new Set(); const B = drawn(g), x = B.x; let st = meshState(on), T = 0, won = 0, over = 0, last = -1, wasLit = false;
+  const E = MESH.map((m, i) => { const b = el('button', 'node ' + m[4], `<i></i><span>${m[1]}</span>`); b.setAttribute('aria-label', m[1]); b.onclick = () => tapN(i); nd.append(b); return b; });
+  const draw = () => { nb.textContent = N - on.size; nn.textContent = st.ok.filter(v => v === 2).length + '/12'; E.forEach((b, i) => { b.className = 'node ' + MESH[i][4] + (on.has(i) ? ' box' : '') + (st.ok[i] === 2 ? ' ok' : st.ok[i] ? ' half' : ''); }); };
+  const tapN = (i, quiet) => { if (won) return; Snd.start(); if (on.has(i)) { on.delete(i); Snd.sfx('tick'); tip.textContent = 'You take it down again.'; } else if (on.size >= N) { Snd.sfx('bad'); tip.textContent = 'No more boxes. Tap one to take it down.'; return; } else { on.add(i); last = i; Snd.sfx('knock1'); if (!quiet) tip.textContent = MESH[i][5]; } st = meshState(on); draw(); if (st.all) { won = .001; S.boxes = on.size; tip.textContent = on.size < N ? `Everybody’s on. And there ${N - on.size > 1 ? 'are ' + (N - on.size) + ' boxes' : 'is one box'} left over.` : 'Everybody’s on.'; Snd.sfx('good'); later(end, 4200); } else if (on.size === N) later(() => { if (won || on.size < N) return; tip.textContent = st.main.length < on.size ? 'Two groups, and they can’t see each other. Move a box into the gap.' : `${MESH[st.ok.findIndex(v => v < 2)][1]} is too far away from everybody. Move a box closer.`; }, 1700); };
+  let auto = 0; assist(g, () => auto = .01, 22000); draw(); gshow(); const sol = [2, 4, 5, 7, 8, 10]; if (window.__dbg) window.__GL = { on, tapN, sol, E, get won() { return won; } };
+  WS.play = {
+    step(dt) { T += dt; for (let i = 0; i < 12; i++) { const [X, Y] = World.toScreen(MESH[i][2], .7, MESH[i][3]); E[i].style.transform = `translate(${X.toFixed(1)}px,${Y.toFixed(1)}px)`; } if (auto && !won) { auto += dt; if (auto > .45) { auto = .01; const bad = [...on].find(i => !sol.includes(i)), nx = sol.find(i => !on.has(i)); bad !== undefined ? tapN(bad, 1) : nx !== undefined && tapN(nx); } } if (won) won += dt; },
+    draw() { // lines between the boxes, and how far each of them can hear
+      const at = (X, y, Z) => { const [a, b] = World.toScreen(X, y, Z); return [a / B.k, b / B.k]; }, sig = [[0, .16], [.34, .5], [.68, 1.3]], u = won ? (won * .8) % 1.9 : 0, lit = !won || sig.some(([p0, p1]) => u >= p0 && u < p1); x.clearRect(0, 0, B.W, B.H);
+      const line = (a, b, c, w) => { const dx = b[0] - a[0], dy = b[1] - a[1], n = Math.ceil(Math.max(Math.abs(dx), Math.abs(dy))); x.fillStyle = c; for (let q = 0; q <= n; q++) x.fillRect(Math.round(a[0] + dx * q / n - w / 2), Math.round(a[1] + dy * q / n - w / 2), w, w); };
+      if (!won) for (const i of on) { const m = MESH[i], good = st.main.includes(i), nw = i === last; x.globalAlpha = nw ? .95 : .34; x.fillStyle = good ? '#a5f0b8' : '#ffc66b'; for (let q = 0; q < 52; q++) { const a = q / 52 * 6.2832 + T * .10, [X, Y] = at(m[2] + Math.cos(a) * REACH, .5, m[3] + Math.sin(a) * REACH); x.fillRect(Math.round(X), Math.round(Y), nw ? 2 : 1, nw ? 2 : 1); } } x.globalAlpha = 1;
+      for (const [a, b] of st.links) { const p = MESH[a], q = MESH[b], good = st.main.includes(a), P0 = at(p[2], .7, p[3]), P1 = at(q[2], .7, q[3]); line(P0, P1, '#0b0f1acc', 4); line(P0, P1, !lit ? '#2f6b4a' : good ? '#7fe39a' : '#ffb84d', 2); const k = (T * .6 + a * .13) % 1; x.fillStyle = '#ffffff'; for (const z of [k, (k + .5) % 1]) if (lit) x.fillRect(Math.round(lerp(P0[0], P1[0], z)) - 1, Math.round(lerp(P0[1], P1[1], z)) - 1, 3, 3); }
+      if (won) { E.forEach((b, i) => b.classList.toggle('lit', lit)); if (lit !== wasLit && lit) Snd.sfx('key'); wasLit = lit; }
+    }
+  };
+  const end = async () => { if (over) return; over = 1; await gfade(); WS.play = null; B.off(); gameOff(); World.T.auto = true; vis.black = 1; vis.set = 0; res(); };
+});
+
 /* ---------- walking about, looking at things, the map ---------- */
-const KEYS = { house: ['house', 'step', 'bed'], town: ['wall', 'foto', 'radio'], pier: ['pier', 'ferry'], shed: ['shed'], beach: ['beach'], point: ['tower', 'stone'], hiway: ['bok'], cafe: ['tantan'], court: ['dado', 'jepoy'], church: ['anton'], chapel: ['ruth'], hill: ['vespers'] };
-const PERSON = { dado: 'dado', jepoy: 'jepoy', bok: 'bok', anton: 'anton', tantan: 'tantan', ruth: 'ruth' }; // whoever has something to say
+const KEYS = { house: ['house', 'step', 'bed', 'kenjin'], town: ['wall', 'foto', 'radio'], pier: ['pier', 'ferry'], shed: ['shed'], beach: ['beach'], point: ['tower', 'stone'], hiway: ['bok'], cafe: ['tantan', 'kenji'], court: ['dado', 'jepoy'], church: ['anton'], chapel: ['ruth'], hill: ['vespers'] };
+const PERSON = { dado: 'dado', jepoy: 'jepoy', bok: 'bok', anton: 'anton', tantan: 'tantan', ruth: 'ruth', kenji: 'kenji', kenjin: 'kenji' }; // whoever has something to say (the cousin is at the coffee shop by day, and on the porch at night)
 const Walk = { list: [], h: null, near: null, el: [], tip: 0 };
-const VERB = { map: 'Leave', ferry: 'Ferry', pier: 'Shop', wall: 'Read', foto: 'Go in', radio: 'Go up', house: 'Talk', bed: 'Sleep', shed: 'Talk', beach: 'Talk', stone: 'Read', tower: 'Go in', step: 'Look', dado: 'Talk', jepoy: 'Talk', bok: 'Talk', anton: 'Talk', tantan: 'Talk', ruth: 'Talk', vespers: 'Sit' };
+const VERB = { map: 'Leave', ferry: 'Ferry', pier: 'Shop', wall: 'Read', foto: 'Go in', radio: 'Go up', house: 'Talk', bed: 'Sleep', shed: 'Talk', beach: 'Talk', stone: 'Read', tower: 'Go in', step: 'Look', dado: 'Talk', jepoy: 'Talk', bok: 'Talk', anton: 'Talk', tantan: 'Talk', ruth: 'Talk', vespers: 'Sit', kenji: 'Talk', kenjin: 'Talk' };
 function walkOn(list, h, lane, on) { // give the player the controls; on: keep walking if the arrow is still held
   if (lane) WS.lane = lane.slice(); Object.assign(World.held, on ? { to: null } : { l: 0, r: 0, to: null, hold: 0, t0: 0 }); Walk.push = 0; Walk.list = list; Walk.h = h; Walk.near = null; WS.mode = 'roam'; WS.lock = 0; WS.talkers = []; if (A.hero) { A.hero.v = 0; A.hero.base = 'idle'; if (!/^(idle)$/.test(A.hero.an)) World.anim('hero', 'idle'); }
   $('#act').classList.remove('on', 'hot'); const w = $('#spots'); w.innerHTML = ''; Walk.el = list.map(s => { const b = el('button', 'spot ' + (s.kind || '') + (s.hot ? ' hot' : '') + (s.got ? ' got' : ''), `<i></i><span>${esc(s.n)}</span>`); b.onclick = () => { Snd.start(); interact(s); }; w.append(b); s.b = b; s.on = ''; return b; }); root.classList.add('roam'); root.classList.remove('scene', 'busy');
@@ -3996,29 +4927,73 @@ function acts(k) { // what can happen in a place right now: [text, note, scene, 
   if (k === 'vespers') { if (n('ruth2') && !n('ruth3') && S.day === 4 && s === 1) { idle = 'They’re all sitting in the grass with their shoes off, looking the same way.'; next('Sit down with them', 'ruth3'); } else idle = s === 2 ? 'Black water. Somewhere out there is a rock with a lamp on it.' : 'Three benches, all facing the sea. Nobody has ever moved them.'; }
   if (k === 'pier') A.push(['Shop at Abad General', '', 'shop', 1, (n('met_tala') && !n('plug') && !n('generator')) || (n('has_tape') && !n('heard_tape') && !n('batteries'))]);
   if (k === 'ferry') { if (s === 0) { idle = 'The first ferry is loading. There’s room on it. If I go now, the story ends here.'; A.push(['Take the ferry home', 'Ends the story', 'leave', 1]); } else idle = 'The ferry is asleep. It leaves in the mornings, if anybody wants to go.'; }
+  if (k === 'kenji' || k === 'kenjin') {
+    const night = k === 'kenjin', here = n('met_kenji') && night === s > 1; if (!here) idle = night ? ['It’s moving a little. There’s no wind.', 'It’s just well balanced. I checked. Twice.'] : n('met_kenji') ? ['Kenji’s gone up to the house for the night. He’s left a ring on the table, where the coffee was.'] : ['The whole field, in a frame. A carabao crosses it from left to right, like a screensaver.'];
+    else { idle = night ? n('net') ? 'He’s rocking, with a row of green dots on his knees. Every now and then he counts them.' : 'The laptop’s the only thing on the porch with a light on. It makes him look like a very worried ghost.' : n('ken_true') ? 'He’s rehearsing. He says “scalability” to the window. The window isn’t convinced.' : 'He’s typing with his tie over his shoulder, so that it stays out of the coffee.'; const home = S.home_day !== S.day; kenNews().slice(0, home ? 2 : 3).forEach(q => next(q[0], q[1])); if (home) again('Talk about home', S.him > 2 ? 'Feel like myself again' : '', 'ken_home'); again('“What should I do next?”', '', 'ken_hint'); } }
   return { A, idle };
 }
+/* ---- the cousin: what he can do something about, and what he thinks I should do next ---- */
+function kenNews() { // [what I ask, the scene, the line in my notebook]
+  const n = val, d = S.day, L = [], add = (...q) => L.push(q);
+  if (n('has_tape') && !n('heard_tape') && !n('batteries')) add('Ask him for batteries', 'ken_batt', 'The tape needs power. Kenji has everything else in that bag of his, so why not batteries?');
+  if (d === 4 && n('net') && !n('ken_true')) add('Ask him about Saturday', 'ken_true', 'Kenji looks to the left whenever I say “Saturday.”');
+  if (n('knows_dad') && !n('ken_dad')) add('Tell him about Pa', 'ken_dad', 'I should tell Kenji about Pa.');
+  if (n('truck') && !n('ken_photo')) add('Show him the photo of the truck', 'ken_photo', 'Vee’s second print is mostly rain. Kenji’s good with bad pictures.');
+  if (n('heard_tape') && !n('ken_tape')) add('Give him the tape', 'ken_tape', 'There’s something underneath the voices on that tape. Kenji has headphones.');
+  if (n('read_letters') && !n('button')) add('Ask him to build something for Lola', 'ken_button', 'Twenty-seven letters, and nobody she can ask. Maybe Kenji can build something.');
+  if (!n('ken_number')) add('Ask about the two numbers', 'ken_number', 'Somebody booked my ride, and somebody texted me “welcome home.” Kenji could find out who.');
+  if (d > 2 && !n('ken_file')) add('Ask what he’s found about 1999', 'ken_file', 'Kenji has found the old inquiry. All two hundred and fourteen pages of it.');
+  if (n('met_vee') && !n('ken_stream')) add('Ask him what’s so funny', 'ken_stream', 'Kenji keeps laughing at something to do with Vee’s radio.');
+  if (d > 2 && !n('net')) add('Ask about the lunchboxes', 'ken_net', 'Kenji has eight lunchboxes. There isn’t any lunch in them.'); return L;
+}
+function kenHint() { // [his face, what he says]: the most useful thing I could do with this part of the day
+  const n = val, s = S.slot, d = S.day, tin = !n('read_letters') && (n('crossed') || n('daniel') || n('alibi')), H = (m, t, k) => [m, t, k];
+  if (n('has_tape') && !n('heard_tape') && !n('batteries')) return H('think', 'That tape’s no good without power. Come and see me. I’ve got a power bank, and no shame.', 'ken_batt');
+  if (s > 1) {
+    if (!n('met_vee')) return H('idea', 'Go up to the radio station. She’s only there at night. And take her a coffee, it’s forty pesos at the pier. People say more with a cup in their hands.', 'vee1');
+    if (d === 4 && tin) return H('worry', 'It’s the last night. Go and sit with your lola, and ask her about the biscuit tin. Nothing else is as important as that.', 'letters');
+    if (n('met_isko') && !n('alibi')) return H('think', 'The old man told you to come at night, didn’t he? So go down to the beach. And hold on to something. You can’t swim.', 'isko2');
+    if (tin) return H('think', 'Go and talk to your lola. That biscuit tin’s a lot heavier than biscuits.', 'letters');
+    if (n('tala') > 3 && !n('roof')) return H('smile', 'There’s a light on in Tala’s shed. Nobody should have to fix things by themselves at night. I’d know.', 'roof');
+    if (!n('sat_night') && n('lola') < 8) return H('smile', 'Go and sit with your lola for a bit. You don’t have to find anything out. That’s usually when you do.', 'lola_night');
+    if (n('has_tape') && !n('heard_tape')) return H('idea', 'Go to bed. But play that tape first, on the machine in his room. And tomorrow, bring it to me.', 'bed');
+    return H('tired', 'We’ve run out of night. Go to bed. Even I go to bed. Sometimes.', 'bed');
+  }
+  if (s === 0 && !n('met_isko')) return H('idea', 'There’s an old man on the beach who keeps looking at your feet. He’s only there in the mornings, so go now.', 'isko1');
+  if (s === 1 && !n('log')) return H('idea', 'The lighthouse. The stairs are in the shade in the afternoon, I checked on the satellite. And take that key with you.', 'tower1');
+  if (n('darkroom_open') && !n('has_tape')) return H('think', 'Vee’s waiting for you in the darkroom, behind the photo studio. It has to be daytime. And don’t switch on the light.', 'foto1');
+  if (!n('met_tala')) return H('think', 'Go and talk to Tala. She works days, in the shed over the water. There’s an engine in there that needs something.', 'tala1');
+  if (n('plug') && !n('generator')) return H('laugh', 'You’ve been walking around with a spark plug in your pocket! Take it to Tala!', 'tala2');
+  if (!n('generator')) return H('think', 'Tala’s generator needs a spark plug. It’s three-fifty, at the pier.' + (S.money < 350 ? ' And you’re broke. Flip some burgers. They don’t take up the day.' : ' You’ve got that much. I can see your money, it’s up in the corner.'), 'plug');
+  if (s === 0 && !n('log')) return H('think', 'Keep this afternoon free, for the lighthouse. You could do something nice for your lola until then.', 'lola_day');
+  if (n('lola') < 6) return H('smile', 'You know everything about that house, except how your lola’s doing today. Go and help her with something.', 'lola_day');
+  if (!n('seen_stone')) return H('think', 'Have you read all the names on that stone, up at the point? Go and count them.', 'stone1');
+  const q = leads2().find(t => !/^Kenji|kenji/.test(t) && !/tomorrow|Friday/.test(t)); if (q) return H('think', `I’ve got it here, in the spreadsheet. “${q}” So that’s where I’d go.`);
+  return H('proud', 'Honestly? You’ve done everything on my list. I had to add a second page.');
+}
+const kenLeft = () => { const k = (4 - S.day) * 3 + 3 - S.slot; return k < 2 ? 'This is the last part of the day we’ve got before Saturday.' : `That’s one of ${['', '', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][k] || k} parts of the day we’ve got left before Saturday.`; };
 function people(p, same) { // who is where, at this hour
   const s = S.slot, n = val, on = new Set(['hero']), day = s < 2;
   const put = (id, x, z, dir, an, sheet) => { on.add(id); const a = A[id]; if (same && a && a.y === 0 && (a.al ?? 1) > .5 && Math.abs(a.x - x) < 9 && (!sheet || a.sheet === sheet)) { a.mood = 'neutral'; a.hold = null; a.alTo = 1; a.tz = z; const f = () => { if (A[id] !== a || WS.mode !== 'roam') return; a.dir = dir; World.anim(id, an); }; a.base = an; if (Math.abs(a.x - x) > .2) World.walkTo(id, x).then(f); else f(); } else World.put(id, { sheet: sheet || id, x, z, dir, an, y: 0, mood: 'neutral', hold: null, goal: null, tz: undefined, al: same ? 0 : 1, alTo: 1 }); };
   if (p === 'house') put('lola', 7.55, -1.12, 1, 'sit'); if (p === 'beach') { if (s === 0) put('isko', 12.1, -.9, -1, 'mend'); else if (s === 2 && n('met_isko') && !n('alibi')) put('isko', 7.1, -.5, 1, 'lantern'); } if (p === 'shed' && (day || (n('tala') > 3 && !n('roof')))) put('tala', 5.2, -1.05, 1, 'work');
   if (p === 'court') { if (day) { put('dado', 19.4, -.5, 1, n('court1') ? 'clip' : 'whist'); put('jepoy', 26.4, -1.5, n('court2') ? 1 : -1, 'drib'); } else if (S.day === 4 && n('court2') && !n('court3')) { put('dado', 18.0, -.5, 1, 'idle'); put('jepoy', 26.4, -1.5, -1, 'ready'); put('jo', 22.6, -1.9, -1, 'idle'); put('jb', 24.0, -2.3, -1, 'sit'); put('jr', 28.4, -2.4, 1, 'ready'); } }
+  if (n('met_kenji') && p === 'cafe' && day) put('kenji', 3.0, -1.9, 1, 'type'); if (n('met_kenji') && p === 'house' && !day && S.day < 5) put('kenji', 2.75, -1.0, -1, 'type');
   if (p === 'hiway') put('bok', 18.6, -4.15, -1, 'cook'); if (p === 'cafe') put('tantan', 9.35, -2.75, -1, n('tan1') ? 'pour' : 'wipe'); if (p === 'church') put('anton', 11.4, -.7, 1, n('anton1') ? s === 2 ? 'lantern' : 'think' : 'up'); if (p === 'chapel') put('ruth', 9.1, -1.8, 1, 'play');
   if (p === 'hill' && S.day === 4 && s === 1 && n('ruth2') && !n('ruth3')) { put('ruth', 37.4, -1.2, 1, 'idle'); put('choir', 39.6, -2.0, 1, 'sing'); put('choirm', 41, -1.6, 1, 'sing'); put('kid', 36.4, -2.0, 1, 'idle'); }
-  if (S.day < 5) ((FOLK[p] || [])[s] || []).forEach((f, i) => { const id = 'folk' + i; on.add(id); if (same && A[id] && A[id].sheet === f[0]) return; if (on.has(f[0]) && A[f[0]]) return; World.put(id, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4], pat: f[5] ? [f[5], f[6]] : null, pan: f[1], slow: f[1] === 'run' ? 2.5 : 1.1 + i * .13, wait: 1 + i * 2 }); }); return on;
+  if (S.day < 5) ((FOLK[p] || [])[s] || []).forEach((f, i) => { const id = 'folk' + i; if (on.has('kenji') && p === 'cafe' && f[2] < 4) return; on.add(id); if (same && A[id] && A[id].sheet === f[0]) return; if (on.has(f[0]) && A[f[0]]) return; World.put(id, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4], pat: f[5] ? [f[5], f[6]] : null, pan: f[1], slow: f[1] === 'run' ? 2.5 : 1.1 + i * .13, wait: 1 + i * 2 }); }); return on;
 }
 function spotList(p) {
-  const L = SPOTS[p].map(([x, n, f], i) => { const s = { x, n, f, i, p }; if (typeof f === 'string') { s.verb = VERB[f] || 'Look'; s.hot = acts(f).A.some(a => a[4]); if (f === 'house') Object.assign(s, { who: 'lola', y: 1.75, z: -1, sx: 8.75, n: S.names.lola || 'Old woman' }); if (f === 'beach') { const o = A.isko; if (o) Object.assign(s, { x: o.x, who: 'isko', y: 2.0, z: -.7, sx: o.x + (o.dir < 0 ? -1.3 : 1.3), n: S.names.isko || 'Old fisherman' }); else Object.assign(s, { n: 'Nets', verb: 'Look' }); } if (f === 'shed') { if (A.tala) Object.assign(s, { who: 'tala', y: 2.05, z: -.9, sx: 3.9, n: 'Tala' }); } if (f === 'tower') { s.y = 2.2; } if (f === 'radio') s.y = 1.8; if (f[0] === '>') { const q = f.slice(1).split(' ')[0]; Object.assign(s, { kind: 'exit door', verb: PLACES[p].out ? 'Go out' : q === 'hill' || q === 'house' ? 'Go up' : 'Go in', y: PLACES[p].out ? 2.0 : 2.3, z: -.6, r: 1.0, hot: !PLACES[p].out && (KEYS[q] || []).concat(q === 'hill' ? KEYS.chapel : []).some(z => acts(z).A.some(a => a[4])) }); } if (PERSON[f]) { const o = A[PERSON[f]]; if (o) Object.assign(s, { x: o.goal ? o.goal.x : o.x, who: PERSON[f], y: f === 'bok' ? 2.25 : f === 'ruth' ? 1.75 : 2.05, z: o.z, n: S.names[f] || n, sx: { dado: 17.9, jepoy: 24.6, bok: 17.3, anton: 9.9, tantan: 8.0, ruth: 7.6 }[f] }); else s.verb = 'Look'; if (f === 'dado' && !o) Object.assign(s, { n: 'The court', y: 1.6 }); } if (f === 'vespers' && A.ruth) Object.assign(s, { x: 35.4, n: 'Everybody' }); } return s; });
+  const L = SPOTS[p].map(([x, n, f], i) => { const s = { x, n, f, i, p }; if (typeof f === 'string') { s.verb = VERB[f] || 'Look'; s.hot = acts(f).A.some(a => a[4]); if (f === 'house') Object.assign(s, { who: 'lola', y: 1.75, z: -1, sx: 8.75, n: S.names.lola || 'Old woman' }); if (f === 'beach') { const o = A.isko; if (o) Object.assign(s, { x: o.x, who: 'isko', y: 2.0, z: -.7, sx: o.x + (o.dir < 0 ? -1.3 : 1.3), n: S.names.isko || 'Old fisherman' }); else Object.assign(s, { n: 'Nets', verb: 'Look' }); } if (f === 'shed') { if (A.tala) Object.assign(s, { who: 'tala', y: 2.05, z: -.9, sx: 3.9, n: 'Tala' }); } if (f === 'tower') { s.y = 2.2; } if (f === 'radio') s.y = 1.8; if (f[0] === '>') { const q = f.slice(1).split(' ')[0]; Object.assign(s, { kind: 'exit door', verb: PLACES[p].out ? 'Go out' : q === 'hill' || q === 'house' ? 'Go up' : 'Go in', y: PLACES[p].out ? 2.0 : 2.3, z: -.6, r: 1.0, hot: !PLACES[p].out && (KEYS[q] || []).concat(q === 'hill' ? KEYS.chapel : []).some(z => acts(z).A.some(a => a[4])) }); } if (PERSON[f]) { const o = A[PERSON[f]]; if (o) Object.assign(s, { x: o.goal ? o.goal.x : o.x, who: PERSON[f], y: f === 'bok' ? 2.25 : f === 'ruth' ? 1.75 : /^kenji/.test(f) ? 1.72 : 2.05, z: o.z, n: S.names[PERSON[f]] || n, sx: { dado: 17.9, jepoy: 24.6, bok: 17.3, anton: 9.9, tantan: 8.0, ruth: 7.6, kenji: 4.4, kenjin: 1.2 }[f] }); else s.verb = 'Look'; if (f === 'dado' && !o) Object.assign(s, { n: 'The court', y: 1.6 }); } if (f === 'vespers' && A.ruth) Object.assign(s, { x: 35.4, n: 'Everybody' }); } return s; });
   const P0 = PLACES[p], nm_ = q => PLACES[q.split(' ')[0]].n; if (P0.l) L.push({ x: WS.lane[0] + .35, n: p === 'hill' ? 'Back down to the road' : p === 'house' ? 'Down into town' : nm_(P0.l), f: '>' + P0.l, kind: 'edge l', verb: 'Go', y: 1.35, z: 0, r: 1.0, dir: -1 }); if (P0.r) L.push({ x: WS.lane[1] - .35, n: nm_(P0.r), f: '>' + P0.r, kind: 'edge r', verb: 'Go', y: 1.35, z: 0, r: 1.0, dir: 1 }); if (!P0.l && !P0.out) L.push({ x: P0.in, n: 'Map', f: 'map', kind: 'exit', verb: 'Map', y: 2.12, z: 0, r: .9 }); return L;
 }
 async function onSpot(s) {
   const f = s.f; if (Array.isArray(f)) return tell(f, s.p + s.i); if (typeof f === 'function') { const t = f(); return tell(t, s.p + s.i + (typeof t[0] === 'string' ? t[0].length : 0)); } if (f[0] === '>') return go_(f, s.dir || 0); if (f === 'map') return mapOpen(); const { A: L, idle } = acts(f), me = R.run; if (f === 'pier') return shop(); if (!L.length) return tell(idle, s.p + s.i); if (L.length === 1 && L[0][3] && !idle) return doAct(L[0]);
-  if (s.who && A[s.who]) { if (/^(work|cook|wipe|pour|play|sing|up|drib|whist|clip|think)$/.test(A[s.who].an)) World.anim(s.who, 'idle', true); if (!s.who.match(/lola|ruth/)) World.face(s.who, 'hero'); } setLine('', idle); UI.box.classList.add('rdy'); const cost = a => a[3] ? a[1] || '' : (a[1] ? a[1] + ', ' : '') + 'takes the ' + SLOTS[S.slot].toLowerCase(); const i = await options([...L.map(a => [fmt(a[0]), a[4] ? 'hot' : 'n', cost(a)]), ['Not now', 'no', '']]); if (me !== R.run) return; hideBox(); if (s.who && A[s.who]) { World.anim(s.who, A[s.who].base); if (s.who === 'dado' || s.who === 'ruth' || s.who === 'anton') A[s.who].dir = 1; } if (i < L.length) return doAct(L[i]);
+  if (s.who && A[s.who]) { if (/^(work|cook|wipe|pour|play|sing|up|drib|whist|clip|think)$/.test(A[s.who].an)) World.anim(s.who, 'idle', true); if (!s.who.match(/lola|ruth|kenji/)) World.face(s.who, 'hero'); } setLine('', idle); UI.box.classList.add('rdy'); const cost = a => a[3] ? a[1] || '' : (a[1] ? a[1] + ', ' : '') + 'takes the ' + SLOTS[S.slot].toLowerCase(); const i = await options([...L.map(a => [fmt(a[0]), a[4] ? 'hot' : 'n', cost(a)]), ['Not now', 'no', '']]); if (me !== R.run) return; hideBox(); if (s.who && A[s.who]) { World.anim(s.who, A[s.who].base); if (s.who === 'dado' || s.who === 'ruth' || s.who === 'anton') A[s.who].dir = 1; } if (i < L.length) return doAct(L[i]);
 }
-async function doAct(x) { const l = x[2]; if (l === 'shop') return shop(); if (/^x_/.test(l)) { root.classList.remove('roam'); WS.mode = 'scene'; await call(l); WS.mode = 'roam'; return; } R.hub = false; walkOff(); if (l === 'bed') { return bedtime(); } goto(l); }
+async function doAct(x) { const l = x[2], me = R.run; if (l === 'shop') return shop(); if (l === 'ken_hint') { const [m, t] = kenHint(); for (const q of [[m, t], ['neutral', kenLeft()]]) { await say('kenji', q[1], 'kh' + q[1].length + q[1].charCodeAt(9), q[0]); if (me !== R.run) return; } return hideBox(); } if (/^x_/.test(l)) { root.classList.remove('roam'); WS.mode = 'scene'; await call(l); WS.mode = 'roam'; return; } R.hub = false; walkOff(); if (l === 'bed') { return bedtime(); } goto(l); }
 async function hub(x) {
-  R.run++; const me = R.run; R.hub = true; R.stack = []; tap = null; hideBox(); optOff(); vis.npc = null; if (S.day === 2 && !S.names.mon) { R.hub = false; return goto('mon1'); } if (S.day === 4 && S.slot === 2 && !S.mon2_done) { R.hub = false; return goto('mon2'); } R.lab = 'hub'; hud(); if (window.__trace) window.__trace('hub', S);
-  if (TEST) { cur = snap(); setTimeout(() => { const all = [], M = []; for (const p in KEYS) for (const k of KEYS[p]) for (const a of acts(k).A) if (k !== 'step') { all.push([k, a[2] === 'leave' ? 'leave_ask' : a[2]]); M.push(a); } const c = window.__hub(all, S), a = M[all.findIndex(q => q[1] === c)]; if (c === 'shop') { for (const k of ['plug', 'batteries', 'has_coffee', 'has_bibingka']) if (!owned(k) && S.money >= SHOP[k][1] && (!window.__buy || window.__buy(k, S))) effect(`money-${SHOP[k][1]} ${k}`); S.shopped = 1; return hub(); } if (/^x_/.test(a[2])) return call(a[2]).then(() => hub()); R.hub = false; if (a[2] === 'bed') return bedtime(); goto(a[2]); }, 0); return; }
+  R.run++; const me = R.run; R.hub = true; R.stack = []; tap = null; hideBox(); optOff(); vis.npc = null; if (S.day === 2 && !S.names.mon) { R.hub = false; return goto('mon1'); } if (S.day > 1 && S.day < 5 && S.slot < 2 && !S.met_kenji && (S.day > 2 || S.slot)) { R.hub = false; return goto('ken1'); } if (S.day === 4 && S.slot === 2 && !S.mon2_done) { R.hub = false; return goto('mon2'); } R.lab = 'hub'; hud(); if (window.__trace) window.__trace('hub', S);
+  if (TEST) { cur = snap(); setTimeout(() => { const all = [], M = []; for (const p in KEYS) for (const k of KEYS[p]) for (const a of acts(k).A) if (k !== 'step') { all.push([k, a[2] === 'leave' ? 'leave_ask' : a[2]]); M.push(a); } const c = window.__hub(all, S), a = M[all.findIndex(q => q[1] === c)]; if (c === 'shop') { for (const k of ['plug', 'batteries', 'has_coffee', 'has_bibingka']) if (!owned(k) && S.money >= SHOP[k][1] && (!window.__buy || window.__buy(k, S))) effect(`money-${SHOP[k][1]} ${k}`); S.shopped = 1; return hub(); } if (/^x_/.test(a[2])) return call(a[2]).then(() => hub()); if (a[2] === 'ken_hint') { kenHint(); return hub(); } R.hub = false; if (a[2] === 'bed') return bedtime(); goto(a[2]); }, 0); return; }
   await roam(S.loc || 'house', x ?? S.lx ?? (WS.place === S.loc && A.hero ? A.hero.x : null)); if (me === R.run && !S.x.map) { S.x.map = 1; if (S.day > 1) await tutorial('map'); }
 }
 async function roam(p, x, dir) {
@@ -4027,9 +5002,9 @@ async function roam(p, x, dir) {
   const night = S.slot > 1, m = S.day > 4 ? 'tense' : PL.mu ? PL.mu : night ? 'warm' : 'theme', am = S.day > 4 ? 'storm' : PL.amb[S.slot]; if (vis.music !== m) CMD.music(m); if (vis.amb !== am) CMD.amb(am); fetchAhead(); WS.lane = [World.C.D ? World.C.D.J.lane[0] : 0, World.C.D ? World.C.D.J.lane[1] : 10]; walkOn(spotList(p), onSpot, WS.lane, dir); keep(); if (!same) { const c = $('#place'); c.innerHTML = `<b>${PL.n}</b><span>${DAYS[S.day].split(',')[0]}, ${SLOTS[S.slot].toLowerCase()}</span>`; c.className = 'on'; clearTimeout(roam.t); roam.t = setTimeout(() => c.className = '', 2600); vis.black = 0; vis.set = 0; if (dir && !World.held.l && !World.held.r) { World.held.to = clamp(hx + dir * 1.7, ...WS.lane); } await World.fade(0, null, dir ? 3.4 : 2); if (me === R.run && FIRST[p] && !S.x['at_' + p]) { S.x['at_' + p] = 1; await sleep(dir ? 500 : 250); if (me !== R.run || WS.lock) return; WS.lock = 1; World.held.to = null; root.classList.add('busy'); World.anim('hero', 'idle'); await tell(FIRST[p], 'first_' + p); if (me !== R.run) return; WS.lock = 0; root.classList.remove('busy'); keep(); } nextDoor(p); }
 }
 let nd = 0; async function nextDoor(p) { // fetch the places next to this one, so that walking on is quick
-  const me = ++nd, q = [PLACES[p].r, PLACES[p].l, ...SPOTS[p].map(a => a[2]).filter(f => typeof f === 'string' && f[0] === '>')].filter(Boolean).map(a => a.replace('>', '').split(' ')[0]); await sleep(1500); for (const k of q) for (const e of ['.json', '_a.webp', '_m.webp', '_l.webp']) { if (me !== nd || TEST) return; await fetch(`g-8e1e56ed/${k}${e}`).then(r => r.blob()).catch(() => 0); }
+  const me = ++nd, q = [PLACES[p].r, PLACES[p].l, ...SPOTS[p].map(a => a[2]).filter(f => typeof f === 'string' && f[0] === '>')].filter(Boolean).map(a => a.replace('>', '').split(' ')[0]); await sleep(1500); for (const k of q) for (const e of ['.json', '_a.webp', '_m.webp', '_l.webp']) { if (me !== nd || TEST) return; await fetch(`g-0e1d1a24/${k}${e}`).then(r => r.blob()).catch(() => 0); }
 }
-let ahead = 0; async function fetchAhead() { if (ahead || TEST) return; ahead = 1; for (const k of ['isle', 'pier', 'hiway', 'plaza', 'court', 'hill', 'cafe', 'church', 'chapel', 'beach', 'shed', 'point', 'radio', 'dark', 'lens', 'boat']) for (const q of ['.json', '_a.webp', '_m.webp', '_l.webp']) { await sleep(700); await fetch(`g-8e1e56ed/${k}${q}`).then(r => r.blob()).catch(() => 0); } }
+let ahead = 0; async function fetchAhead() { if (ahead || TEST) return; ahead = 1; for (const k of ['isle', 'pier', 'hiway', 'plaza', 'court', 'hill', 'cafe', 'church', 'chapel', 'beach', 'shed', 'point', 'radio', 'dark', 'lens', 'boat']) for (const q of ['.json', '_a.webp', '_m.webp', '_l.webp']) { await sleep(700); await fetch(`g-0e1d1a24/${k}${q}`).then(r => r.blob()).catch(() => 0); } }
 const keep = () => { if (!S || !R.hub) return; S.rx = A.hero ? +A.hero.x.toFixed(1) : null; cur = snap(); store.set('auto', cur); };
 /* ---- the island seen from above ---- */
 const Pins = {
@@ -4039,7 +5014,7 @@ const mapOff = () => Pins.off();
 async function mapOpen() {
   if (!R.hub || Pins.on) return; const me = R.run, back = A.hero ? A.hero.x : null, from = S.loc; WS.lock = 1; keep(); root.classList.remove('roam', 'busy'); root.classList.add('scene'); $('#spots').innerHTML = ''; Snd.sfx('page'); await World.fade(1, [0, 0, 0], 4); await World.enter('isle', S.day > 4 ? 'storm' : ['day', 'dusk', 'night'][S.slot]); if (me !== R.run) return; World.clear(); WS.mode = 'map'; cam(0, 44, 33, 0); World.T.snap = 1; Object.assign(World.cam, { fov: 30 });
   const w = $('#map'); w.innerHTML = ''; const hot_ = q => q.keys.some(k => acts(k).A.some(a => a[4])), out = PLACES[from].out ? PLACES[from].out.split(' ') : [from, back], cand = PINS.filter(q => q.p === out[0]), here = cand.sort((a, b) => Math.abs((a.x ?? 0) - out[1]) - Math.abs((b.x ?? 0) - out[1]))[0];
-  Pins.el = PINS.map(p => { const hot = hot_(p), me_ = p === here, who = p.k === 'house' ? S.names.lola : p.k === 'beach' ? ((S.slot === 0 || (S.slot === 2 && val('met_isko') && !val('alibi'))) && (S.names.isko || 'Somebody mending a net')) : p.k === 'shed' ? S.slot < 2 && 'Tala' : ''; const b = el('button', `pin ${p.side}${hot ? ' hot' : ''}${me_ ? ' here' : ''}`, `<i></i><span><b>${p.n}</b><small>${me_ ? 'You are here' : p.s || who || ''}</small></span>`); b._p = p.at; if (p.dy) b.style.setProperty('--dy', p.dy + 'rem'); b.onclick = () => { if (Pins.drag > 9) return; Snd.start(); Snd.sfx('step'); me_ ? leaveMap(from, back) : leaveMap(p.p, p.x); }; w.append(b); return b; });
+  Pins.el = PINS.map(p => { const hot = hot_(p), me_ = p === here, who = p.k === 'house' ? S.names.lola : p.k === 'beach' ? ((S.slot === 0 || (S.slot === 2 && val('met_isko') && !val('alibi'))) && (S.names.isko || 'Somebody mending a net')) : p.k === 'shed' ? S.slot < 2 && 'Tala' : ''; const ken = val('met_kenji') && S.day < 5 && ((p.k === 'cafe' && S.slot < 2) || (p.k === 'house' && S.slot > 1)); const b = el('button', `pin ${p.side}${hot ? ' hot' : ''}${me_ ? ' here' : ''}`, `<i></i><span><b>${p.n}</b><small>${me_ ? 'You are here' : ken ? (p.k === 'house' ? who + ', Kenji' : 'Kenji, coffee, wifi') : p.s || who || ''}</small></span>`); b._p = p.at; if (p.dy) b.style.setProperty('--dy', p.dy + 'rem'); b.onclick = () => { if (Pins.drag > 9) return; Snd.start(); Snd.sfx('step'); me_ ? leaveMap(from, back) : leaveMap(p.p, p.x); }; w.append(b); return b; });
   const c = el('button', 'ib cx', svg('x')); c.setAttribute('aria-label', 'Close the map'); c.onclick = () => leaveMap(from, back); w.append(c); for (const [d, n] of [[-1, 'left'], [1, 'right']]) { const a = el('button', 'ib pan ' + n, svg(n)); a.setAttribute('aria-label', 'Look ' + n); a.onclick = () => { Snd.sfx('click'); Pins.look(World.T.x + d * 13); }; w.append(a); } w.className = 'on'; Pins.on = true; Pins.look(here ? here.at[0] : 0); World.T.snap = 1; await World.fade(0, null, 3);
 }
 Pins.span = () => { const h = Math.tan(World.cam.fov * Math.PI / 360) * (View.w / View.h) * Math.hypot(World.T.z, World.T.y); return Math.max(0, 41.5 - h); }; // how far the map can slide
@@ -4070,17 +5045,20 @@ for (const [b, k] of [['bPhone', 'phone'], ['bNote', 'note'], ['bMenu', 'menu'],
 function open(cls, html) { UI.layer.innerHTML = ''; UI.layer.className = 'on ' + cls; const p = el('div', 'panel', html); UI.layer.append(p); return p; }
 function closeAll() { UI.layer.className = ''; UI.layer.innerHTML = ''; if (S && WS.mode === 'roam' && A.hero && A.hero.an === 'phone') World.anim('hero', 'idle'); }
 const btn = (t, f, c = '') => { const b = el('button', 'b ' + c); b.innerHTML = t; b.onclick = e => { Snd.start(); Snd.sfx('click'); f(e); }; return b; };
-const pict = n => `g-8e1e56ed/${n}.webp`;
+const pict = n => `g-0e1d1a24/${n}.webp`;
 async function card(t, s, small) { const c = $('#card'); c.innerHTML = `<b>${fmt(t)}</b><span>${fmt(s || '')}</span>`; c.className = 'on' + (small ? ' sm' : ''); if (!TEST) await sleep(small ? 1100 : 2500); c.className = small ? 'sm' : ''; if (!TEST) await sleep(small ? 300 : 600); }
 function tutorial(k) {
   return new Promise(res => {
     const T = {
       mask: `<h2>Two ways to answer</h2><p>People here will take you for Elias. Some choices ask who is doing the talking.</p><div class="two"><div><div class="c me"><small>As yourself</small><span>“I’m not him.”</span></div><p>People learn to trust you. They might tell you less.</p></div><div><div class="c him"><small>As him</small><span>“Hello, Mon.”</span></div><p>He hears things you never would. Do it too often and you’ll fade into the old photograph.</p></div></div>`,
-      map: `<h2>Four days, one island</h2><p>Walk with the arrows, or touch the ground where you want to go. The button on the right does things. Walk off the end of a road and you’re in the next place.</p><div class="two"><p><b class="bang">!</b> means something new. The map at the top takes you around the island. Your notebook keeps the leads.</p><p>Each day has a morning, an afternoon and a night. Lola, Tala, Isko and Vee each take up one of them. Everybody else has time for you.</p></div>`
+      map: `<h2>Four days, one island</h2><p>Walk with the arrows, or touch the ground where you want to go. The button on the right does things. Walk off the end of a road and you’re in the next place.</p><div class="two"><p><b class="bang">!</b> means something new. The map at the top takes you around the island. Your notebook keeps the leads.</p><p>Each day has a morning, an afternoon and a night. Lola, Tala, Isko and Vee each take up one of them. Everybody else has time for you.</p></div>`,
+      kenji: `<h2>Your cousin, technical support</h2><div class="ken"><canvas width="198" height="196"></canvas><div><p><b class="bang">By day</b> he’s at Tantantan’s, at the table by the window. <b class="bang">At night</b> he’s on Lola Caring’s porch. It never uses up the day.</p><p>Bring him photos, tapes and numbers, and he’ll find what’s hiding in them. And whenever you don’t know where to go, open your phone and ask him.</p></div></div>`
     };
-    if (TEST) return res(); WS.lock = 1; const p = open('mid', T[k]); p.append(btn('Got it', () => { closeAll(); WS.lock = 0; res(); }, 'pri'));
+    if (TEST) return res(); WS.lock = 1; const p = open('mid', T[k]); if (k === 'kenji') faceOn(p.querySelector('canvas'), 'kenji', 'grin', 14); p.append(btn('Got it', () => { closeAll(); WS.lock = 0; res(); }, 'pri'));
   });
 }
+// somebody's drawn face, on any small canvas
+async function faceOn(c, n, mood = 'neutral', y = 24) { try { await Face.ports(); const im = await Face.load(n), t = el('canvas'); t.width = 198; t.height = 248; Face.paint({ cx: t.getContext('2d'), im, j: Face.J[n], n, mood, mt: 0, bl: 0 }); const x = c.getContext('2d'); x.imageSmoothingEnabled = false; x.clearRect(0, 0, c.width, c.height); x.drawImage(t, 0, y, 198, c.height, 0, 0, 198, c.height); } catch (e) { } }
 /* ---- phone ---- */
 function message(w, t, mine) { (S.th[w] = S.th[w] || []).push([mine ? 1 : 0, t]); if (!mine) { S.un[w] = (S.un[w] || 0) + 1; toast(`${WN(w)}: ${t}`, 'msg'); Snd.sfx('unlock'); } hud(); }
 const WN = w => w === 'ra' ? 'Unknown number' : S.names[w] || { dad: 'Pa', tala: 'Tala', vee: 'Vee' }[w] || w;
@@ -4096,8 +5074,14 @@ async function phoneChat(id) {
   await new Promise(r => { f.append(btn('Put the phone away', () => { closeAll(); r(); }, 'pri')); down(); if (TEST) setTimeout(() => f.children[0].click(), 0); });
 }
 function phoneOpen(w) {
-  if (WS.mode === 'roam' && A.hero && !WS.lock) World.anim('hero', 'phone', true); const ks = Object.keys(S.th); if (w) { S.un[w] = 0; hud(); const p = open('phone', phoneFrame(w, threadHTML(w))); p.querySelector('.msgs').scrollTop = 1e6; const h = p.querySelector('header'); const b = el('button', 'ib', svg('back')); b.setAttribute('aria-label', 'Back'); b.onclick = () => phoneOpen(); h.prepend(b); return closeX(p); }
+  if (WS.mode === 'roam' && A.hero && !WS.lock) World.anim('hero', 'phone', true); const ks = Object.keys(S.th); if (w) { S.un[w] = 0; hud(); const p = open('phone', phoneFrame(w, threadHTML(w))); p.querySelector('.msgs').scrollTop = 1e6; const h = p.querySelector('header'); const b = el('button', 'ib', svg('back')); b.setAttribute('aria-label', 'Back'); b.onclick = () => phoneOpen(); h.prepend(b); if (w === 'kenji') kenAsk(p); return closeX(p); }
   const p = open('phone', phoneFrame('', ks.length ? '<div class="list"></div>' : '<p class="seen">No messages yet.</p>')); const l = p.querySelector('.list'); ks.reverse().forEach(k => { const t = S.th[k], b = el('button', 'row' + (S.un[k] ? ' un' : ''), `<b>${fmt(WN(k))}</b><span>${fmt((t[t.length - 1] || [0, ''])[1].replace(/^~/, ''))}</span>`); b.onclick = () => { Snd.sfx('click'); phoneOpen(k); }; l.append(b); }); closeX(p);
+}
+// one button, for whenever I'm stuck: he answers with the most useful thing I could do now
+function kenAsk(p) {
+  const m = p.querySelector('.msgs'), f = p.querySelector('footer'), T = S.th.kenji = S.th.kenji || [], down = () => m.scrollTop = 1e6; if (S.day > 4 || !val('met_kenji')) return; const ask = () => f.append(btn('What should I do next?', async () => {
+    f.innerHTML = ''; const h = kenHint()[1], low = t => t.replace(/\.$/, '').replace(/([.!?] )([A-Z])/g, (a, b, c) => b + c.toLowerCase()).replace(/^[A-Z]/, c => c.toLowerCase()), same = S.x.kh === h + S.day + S.slot; S.x.kh = h + S.day + S.slot; const mine = same ? 'and now?' : 'what now', L = same ? ['same as before', 'i believe in you. go'] : [low(h), low(kenLeft())]; if (!same && kenNews().length && S.slot < 3) L.push(S.slot > 1 ? 'also i’ve got something for you. i’m on the porch' : 'also i’ve got something for you. i’m at the café');
+    const put = (t, me) => { T.push([me ? 1 : 0, t]); m.append(el('p', me ? 'mine' : '', fmt(t))); down(); }; put(mine, 1); Snd.sfx('key'); for (const t of L) { const d = el('p', 'typ', '<i></i><i></i><i></i>'); m.append(d); down(); await sleep(420 + t.length * 11); if (!p.isConnected) { T.push([0, t]); continue; } d.remove(); Snd.sfx('unlock'); put(t); await sleep(180); } if (T.length > 60) T.splice(0, T.length - 60); if (p.isConnected) ask(); down(); }, 'rep')); ask(); down();
 }
 function closeX(p, f) { const b = el('button', 'ib cx', svg('x')); b.setAttribute('aria-label', 'Close'); b.onclick = () => { Snd.sfx('click'); closeAll(); f && f(); }; (p.querySelector('header') || p).append(b); return p; }
 /* ---- notebook ---- */
@@ -4111,7 +5095,7 @@ function leads() {
   if (!n('read_letters') && (n('crossed') || n('daniel') || n('alibi'))) L.push('Lola Caring keeps her feet on a biscuit tin. Maybe at night she’d talk about it.'); if (!n('seen_stone')) L.push('There’s a stone on the cliff with the names on it.'); return L;
 }
 function leads2() { // the five stories away from the main road
-  const L = [], n = k => val(k), d = S.day, g = ['dado', 'bok', 'anton', 'ruth'].filter(q => n('sig_' + q)).length; if (d > 4) return L;
+  const L = [], n = k => val(k), d = S.day, g = ['dado', 'bok', 'anton', 'ruth'].filter(q => n('sig_' + q)).length; if (d > 4) return L; if (!n('met_kenji')) { if (n('ken0')) L.push('Kenji’s on the afternoon ferry. He says his defense is “online.”'); } else L.push(...kenNews().slice(0, 3).map(q => q[2]));
   L.push(!n('court1') ? 'There’s a ball bouncing under a big roof, past the end of town. An old man with a whistle, and a scoreboard that’s stuck.' : !n('court2') ? d > 2 ? 'Something’s wrong with Jepoy, at the covered court. He’s shooting with the wrong hand.' : 'Coach Dado’s final has been paused at twelve seconds since 1999. I’ll look in again tomorrow.' : !n('court3') && 'Friday night, at the covered court. Coach Dado wants to finish something.');
   L.push(!n('bok1') ? 'Bok’s Burger, on the national road. Buy one, take one. So who takes the other one?' : !n('bok2') ? d > 2 ? 'Kuya Bok keeps his mother’s order book under the counter.' : 'Every night Kuya Bok puts a second burger out. Every morning it’s gone.' : !n('bok3') && 'Friday is the twenty-second. Kuya Bok wants to stay up, and see who comes.');
   L.push(!n('anton1') ? 'The clock on San Telmo Church says four. It always says four.' : !n('anton2') ? d > 2 ? 'Father Anton is mopping. He says he thinks better with a mop.' : 'Father Anton rang the bell until four, once. There’s more to it than that.' : !n('anton3') && (d > 3 ? 'Father Anton has taken the tower clock apart. By accident.' : 'That tower clock needs somebody who grew up with clocks. Maybe on Friday.'));
@@ -4120,9 +5104,10 @@ function leads2() { // the five stories away from the main road
 }
 function notebook(tab = 'leads') {
   S.newClue = 0; hud(); const p = open('note', `<nav>${[['leads', 'Leads'], ['clues', 'Clues'], ['people', 'People'], ['photos', 'Photos']].map(([k, t]) => `<button data-k="${k}" class="${k === tab ? 'on' : ''}">${t}</button>`).join('')}</nav><div class="body scroll"></div>`), b = p.querySelector('.body');
-  if (tab === 'leads') { const l2 = leads2(); b.innerHTML = '<ul class="leads">' + leads().map(t => `<li>${t}</li>`).join('') + '</ul>' + (l2.length ? '<p class="lead">Around the island. These don’t use up the day.</p><ul class="leads side">' + l2.map(t => `<li>${t}</li>`).join('') + '</ul>' : ''); }
+  if (tab === 'leads') { const l2 = leads2(); b.innerHTML = '<ul class="leads">' + leads().map(t => `<li>${t}</li>`).join('') + '</ul>' + (val('met_kenji') && S.day < 5 && WS.mode === 'roam' && !WS.lock ? '<p class="kenq"></p>' : '') + (l2.length ? '<p class="lead">Around the island. These don’t use up the day.</p><ul class="leads side">' + l2.map(t => `<li>${t}</li>`).join('') + '</ul>' : ''); }
+  if (b.querySelector('.kenq')) b.querySelector('.kenq').append(btn('Ask Kenji what to do next', () => { phoneOpen('kenji'); const q = document.querySelector('#layer .rep'); q && q.click(); }));
   if (tab === 'clues') b.innerHTML = S.cl.length ? '<div class="cols">' + S.cl.slice().reverse().map(k => `<div class="clue"><b>${CLUES[k][0]}</b><p>${CLUES[k][1]}</p></div>`).join('') + '</div>' : '<p>Nothing yet. I should look around.</p>';
-  if (tab === 'people') { const bar = (v, m = 6) => `<span class="bar"><i style="width:${clamp(v / m) * 100}%"></i></span>`; const R_ = [['lola', S.lola, 'Says she was asleep.', 'asleep'], ['tala', S.tala, 'Says she doesn’t care about the lighthouse.', 'gen'], ['isko', S.isko, 'Never told anyone he rowed Elias across.', 'crossed'], ['vee', S.vee, 'Says the tapes were lost.', 'tapes'], ['mon', null, 'Says he saved fourteen people.', 'fourteen']].filter(r => S.names[r[0]]), T_ = [['dado', 'Counted fifteen blankets. Nobody asked him for the number.', 'blankets', 'He’s waiting for twelve seconds to finish.'], ['bok', 'His mother asked “what boat?” for years, until it turned into a joke.', 'orders', 'He makes two of everything.'], ['anton', 'Saw one pair of dry shoes. He was ten.', 'dryshoes', 'Nobody told him he could stop.'], ['ruth', 'Told the inspector everything. He wrote down “choir.”', 'darkboat', 'She read my face once, and handed me a hymnbook.'], ['tantan', 'Tells the short story about the name. The long one is better.', 'threetans', 'His third customer was me.']].filter(r => S.names[r[0]]), row = ([k, n, x, t]) => `<div class="who"><canvas width="130" height="130" data-f="${k}"></canvas><div><b>${esc(n)}</b>${x}<p>${t}</p></div></div>`; b.innerHTML = `<p class="lead">Everyone in this town has told one lie about that night.</p><div class="ppl">` + [...R_.map(([k, v, t, c]) => [k, S.names[k], v == null ? '' : bar(v), val(c) ? t : 'I haven’t caught it yet.']), ['me', S.name, `<span class="bar mask"><i style="width:${clamp(S.him / 9) * 100}%"></i></span>`, S.him > 7 ? 'I answer to his name before I answer to mine.' : S.him > 3 ? 'It gets easier every time I say it in his voice.' : 'Still me.']].map(row).join('') + '</div>' + (T_.length ? '<p class="lead">Some of them told the truth. Nobody wrote it down.</p><div class="ppl">' + T_.map(([k, t, c, u]) => row([k, S.names[k], '', val(c) ? t : u])).join('') + '</div>' : ''); b.querySelectorAll('[data-f]').forEach(async c => { const k = c.dataset.f, n = k === 'me' ? 'hero' : k === 'tala' && S.tala_seen ? 'talaf' : k; await Face.ports(); const im = await Face.load(n); c.getContext('2d').drawImage(im, 34, 34, 130, 130, 0, 0, 130, 130); }); }
+  if (tab === 'people') { const bar = (v, m = 6) => `<span class="bar"><i style="width:${clamp(v / m) * 100}%"></i></span>`; const R_ = [['lola', S.lola, 'Says she was asleep.', 'asleep'], ['tala', S.tala, 'Says she doesn’t care about the lighthouse.', 'gen'], ['isko', S.isko, 'Never told anyone he rowed Elias across.', 'crossed'], ['vee', S.vee, 'Says the tapes were lost.', 'tapes'], ['mon', null, 'Says he saved fourteen people.', 'fourteen']].filter(r => S.names[r[0]]), T_ = [['dado', 'Counted fifteen blankets. Nobody asked him for the number.', 'blankets', 'He’s waiting for twelve seconds to finish.'], ['bok', 'His mother asked “what boat?” for years, until it turned into a joke.', 'orders', 'He makes two of everything.'], ['anton', 'Saw one pair of dry shoes. He was ten.', 'dryshoes', 'Nobody told him he could stop.'], ['ruth', 'Told the inspector everything. He wrote down “choir.”', 'darkboat', 'She read my face once, and handed me a hymnbook.'], ['tantan', 'Tells the short story about the name. The long one is better.', 'threetans', 'His third customer was me.']].filter(r => S.names[r[0]]), row = ([k, n, x, t]) => `<div class="who"><canvas width="130" height="130" data-f="${k}"></canvas><div><b>${esc(n)}</b>${x}<p>${t}</p></div></div>`; b.innerHTML = `<p class="lead">Everyone in this town has told one lie about that night.</p><div class="ppl">` + [...R_.map(([k, v, t, c]) => [k, S.names[k], v == null ? '' : bar(v), val(c) ? t : 'I haven’t caught it yet.']), ['me', S.name, `<span class="bar mask"><i style="width:${clamp(S.him / 9) * 100}%"></i></span>`, S.him > 7 ? 'I answer to his name before I answer to mine.' : S.him > 3 ? 'It gets easier every time I say it in his voice.' : 'Still me.']].map(row).join('') + '</div>' + (T_.length ? '<p class="lead">Some of them told the truth. Nobody wrote it down.</p><div class="ppl">' + T_.map(([k, t, c, u]) => row([k, S.names[k], '', val(c) ? t : u])).join('') + '</div>' : '') + (S.names.kenji ? '<p class="lead">And one of them wasn’t even born yet.</p><div class="ppl">' + row(['kenji', S.names.kenji, '', val('ken_true') ? 'He said it was online. It was in Room 304. He came anyway.' : 'He looks to the left whenever he isn’t telling me something.']) + '</div>' : ''); b.querySelectorAll('[data-f]').forEach(async c => { const k = c.dataset.f, n = k === 'me' ? 'hero' : k === 'tala' && S.tala_seen ? 'talaf' : k; await Face.ports(); const im = await Face.load(n); c.getContext('2d').drawImage(im, 34, 34, 130, 130, 0, 0, 130, 130); }); }
   if (tab === 'photos') { b.innerHTML = S.ph.length ? '<div class="album">' + S.ph.map((k, i) => `<button data-p="${k}" style="--r:${[-2, 1.5, -1, 2.2][i % 4]}deg"><img src="${pict(pic_(k))}" alt="${cap_(k)}" loading="lazy"></button>`).join('') + '</div>' : '<p>No photos yet.</p>'; b.querySelectorAll('[data-p]').forEach(q => q.onclick = () => { const k = q.dataset.p; Snd.sfx('page'); b.innerHTML = `<figure><img src="${pict(pic_(k))}" alt=""><figcaption>${cap_(k)}</figcaption></figure>`; b.querySelector('figcaption').append(btn('Back to photos', () => notebook('photos'))); }); }
   p.querySelectorAll('[data-k]').forEach(q => q.onclick = () => { Snd.sfx('page'); notebook(q.dataset.k); }); closeX(p);
 }
@@ -4147,12 +5132,12 @@ function shop() {
 }
 /* ---- endings and title ---- */
 async function ending(id) {
-  R.run++; hideBox(); const got = store.get('ends', {}); got[id] = 1; store.set('ends', got); if (window.__trace) window.__trace('END:' + id, S); if (TEST) { window.__done && window.__done(id, S); return; } await World.fade(1, [0, 0, 0], .8); vis.black = 1; vis.set = 0; await sleep(900); const n = Object.keys(got).length, E = ENDINGS[id]; const B = BGS[E[2]]; vis.bg = E[2]; await World.enter(B.p, id === 'light' ? 'dawn' : id === 'price' ? 'day' : typeof B.t === 'function' ? B.t() : B.t); World.clear(); Stage.st.beamTo = id === 'light' ? 1 : 0; WS.mode = 'scene'; WS.talkers = []; cam(E[3] ?? 10, 11, 2.2); World.T.snap = 1; await World.fade(0, null, 1); WS.fadeTo = .45;
-  const p = open('end', `<div><small>Ending ${n} of 5</small><h1>${E[0]}</h1><p>${E[1]}</p><dl><div><dt>Clues</dt><dd>${S.cl.length}/${Object.keys(CLUES).length}</dd></div><div><dt>Photos</dt><dd>${S.ph.length}/${Object.keys(PHOTOS).length}</dd></div><div><dt>Side stories</dt><dd>${['court3', 'bok3', 'anton3', 'tan3', 'ruth3'].filter(k => val(k)).length}/5</dd></div><div><dt>Endings</dt><dd>${n}/5</dd></div></dl></div><div class="r"><p class="hint">${n < 5 ? HINTS[Object.keys(ENDINGS).find(k => !got[k])] : 'That’s all of them. Go and call your father.'}</p></div>`), r = p.querySelector('.r');
+  R.run++; hideBox(); Face.call(''); const got = store.get('ends', {}); got[id] = 1; store.set('ends', got); if (window.__trace) window.__trace('END:' + id, S); if (TEST) { window.__done && window.__done(id, S); return; } await World.fade(1, [0, 0, 0], .8); vis.black = 1; vis.set = 0; await sleep(900); const n = Object.keys(got).length, E = ENDINGS[id]; const B = BGS[E[2]]; vis.bg = E[2]; await World.enter(B.p, id === 'light' ? 'dawn' : id === 'price' ? 'day' : typeof B.t === 'function' ? B.t() : B.t); World.clear(); Stage.st.beamTo = id === 'light' ? 1 : 0; WS.mode = 'scene'; WS.talkers = []; cam(E[3] ?? 10, 11, 2.2); World.T.snap = 1; await World.fade(0, null, 1); WS.fadeTo = .45;
+  const p = open('end', `<div><small>Ending ${n} of 5</small><h1>${E[0]}</h1><p>${E[1]}</p><dl><div><dt>Clues</dt><dd>${S.cl.length}/${Object.keys(CLUES).length}</dd></div><div><dt>Photos</dt><dd>${S.ph.length}/${Object.keys(PHOTOS).length}</dd></div><div><dt>Side stories</dt><dd>${['court3', 'bok3', 'anton3', 'tan3', 'ruth3', 'ken_true'].filter(k => val(k)).length}/6</dd></div><div><dt>Endings</dt><dd>${n}/5</dd></div></dl></div><div class="r"><p class="hint">${n < 5 ? HINTS[Object.keys(ENDINGS).find(k => !got[k])] : 'That’s all of them. Go and call your father.'}</p></div>`), r = p.querySelector('.r');
   const back = [2, 3, 4, 5].filter(d => chk[d]); if (back.length) { r.append(el('h3', '', 'Go back to the morning of')); const g = el('div', 'rowb'); back.forEach(d => g.append(btn(DAYS[d].split(',')[0], () => restore(chk[d])))); r.append(g); } r.append(btn('Title screen', () => { closeAll(); title(); }, 'pri'));
 }
 async function title() {
-  R.run++; const me = R.run; R.hub = false; tap = null; setSkip(false); setAuto(false); hideBox(); optOff(); artOff(); mapOff(); gameOff(); vis.g = 0; $('#hint').className = ''; root.classList.remove('roam', 'play', 'scene', 'ingame', 'stroll'); if (!WS.fadeTo) await World.fade(1, [0, 0, 0], 3); Snd.ambience('sea'); Snd.music('theme'); Stage.st.beamTo = 0; await World.enter('pier', 'dusk'); if (me !== R.run) return; World.clear(); WS.mode = 'title'; WS.talkers = []; cam(9.2, 10.4, 2.0, 2.0); World.T.snap = 1; World.T.sp = .25; for (const [i, f] of [['f5', 'idle', 14.8, -1, -.9], ['f3', 'idle', 13.2, -1, -1.3]].entries()) World.put('folk' + i, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4] });
+  R.run++; const me = R.run; R.hub = false; tap = null; setSkip(false); setAuto(false); hideBox(); Face.call(''); optOff(); artOff(); mapOff(); gameOff(); vis.g = 0; $('#hint').className = ''; root.classList.remove('roam', 'play', 'scene', 'ingame', 'stroll'); if (!WS.fadeTo) await World.fade(1, [0, 0, 0], 3); Snd.ambience('sea'); Snd.music('theme'); Stage.st.beamTo = 0; await World.enter('pier', 'dusk'); if (me !== R.run) return; World.clear(); WS.mode = 'title'; WS.talkers = []; cam(9.2, 10.4, 2.0, 2.0); World.T.snap = 1; World.T.sp = .25; for (const [i, f] of [['f5', 'idle', 14.8, -1, -.9], ['f3', 'idle', 13.2, -1, -1.3]].entries()) World.put('folk' + i, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4] });
   await Face.on('t', 'hero', 'neutral', $('#ft')); root.classList.add('title'); const a = store.get('auto', null), n = Object.keys(store.get('ends', {})).length, r = $('#tb'); r.innerHTML = ''; const go = f => { root.classList.remove('title'); Face.Q.t = null; f(); };
   if (a && a.S) r.append(btn(`Continue<small>${DAYS[a.S.day].split(',')[0]}, ${SLOTS[a.S.slot].toLowerCase()}</small>`, () => go(() => restore(a)), 'pri')); const fresh_ = () => go(begin); r.append(btn('New game', () => { if (!(a && a.S)) return fresh_(); const p = open('mid', '<h2>Start again from the beginning?</h2><p>This replaces the game under Continue. Anything in your three save slots stays.</p>'), b = el('div', 'rowb'); b.append(btn('Back', closeAll), btn('Start again', () => { closeAll(); fresh_(); }, 'pri')); p.append(b); }, a && a.S ? '' : 'pri'));
   const l = el('div', 'rowb'); l.append(btn(`Endings ${n}/5`, () => { const got = store.get('ends', {}); const p = open('menu one', `<header><b>Endings</b></header><div class="body cols scroll">${Object.keys(ENDINGS).map(k => got[k] ? `<div class="clue"><b>${ENDINGS[k][0]}</b><p>${ENDINGS[k][1]}</p></div>` : `<div class="clue no"><b>Not found yet</b><p>${HINTS[k]}</p></div>`).join('')}</div>`); closeX(p); }, 'gh'), btn(opt.sound ? 'Sound on' : 'Sound off', e => { opt.sound = opt.music = !opt.sound; saveOpt(); e.target.textContent = opt.sound ? 'Sound on' : 'Sound off'; }, 'gh')); if (canFull()) l.append(btn('Full screen', full, 'gh')); r.append(l); if (window.SITE) window.SITE.title(l, { btn, open, close: closeAll, toast }); World.fade(0, null, 1.2); if (View.rot && !store.get('turned', 0)) { store.set('turned', 1); const t = $('#turn'); t.className = 'on'; setTimeout(() => t.className = '', 4200); }
@@ -4161,10 +5146,10 @@ function begin() { S = fresh(); log = []; R.stack = []; vis = { black: 1, set: 0
 /* ---- boot ---- */
 async function boot(d) {
   saveOpt(); if (window.__dbg) window.__G = { PLACES, PINS, SPOTS, get S() { return S; }, set S(v) { S = v; }, get vis() { return vis; }, R, World, Gfx, Stage, goto, hub, restore, snap, fresh, title, ending, begin, notebook, phoneOpen, menu, shop, Games, opt, message, UI, Snd, Face, CMD, roam, mapOpen, acts, Walk, interact, tutorial, View, hud, call, run, get cur() { return cur; } };
-  if (TEST) { $('#load').className = 'off'; window.__begin = begin; window.__G = { get S() { return S; }, goto, hub, restore, snap }; return; } if (!Gfx.ok) { $('#load').innerHTML = '<p>This game draws its world with WebGL 2, and this browser doesn’t have it turned on. Try it in an up-to-date Chrome, Safari or Firefox.</p>'; return; }
+  if (TEST) { $('#load').className = 'off'; window.__begin = begin; window.__G = { get S() { return S; }, goto, hub, restore, snap, kenHint, acts }; return; } if (!Gfx.ok) { $('#load').innerHTML = '<p>This game draws its world with WebGL 2, and this browser doesn’t have it turned on. Try it in an up-to-date Chrome, Safari or Firefox.</p>'; return; }
   const bar = $('#load i'), want = [Gfx.place('pier'), Gfx.sky('dusk'), World.chars(), Gfx.sheet('c_hero'), Face.ports(), Face.load('hero'), document.fonts ? document.fonts.load('20px Px').catch(() => 0) : 0]; let n = 0; want.forEach(p => Promise.resolve(p).then(() => { bar.style.width = ++n / want.length * 100 + '%'; }, () => 0)); await Promise.race([Promise.all(want).catch(e => console.error('load', e)), sleep(20000)]);
   const ok = d && d.S && d.play; if (ok) { root.classList.add('play'); await restore(d); } else await title(); $('#load').className = 'off';
-  for (const k of ['home', 'town', 'house']) for (const s of ['_a.webp', '_m.webp', '_l.webp', '.json']) { await sleep(400); fetch(`g-8e1e56ed/${k}${s}`).catch(() => 0); } for (const k of ['tala', 'crew', 'lola', 'mon', 'isko', 'vee']) { await sleep(300); Promise.resolve(Face.load(k)).catch(() => 0); }
+  for (const k of ['home', 'town', 'house']) for (const s of ['_a.webp', '_m.webp', '_l.webp', '.json']) { await sleep(400); fetch(`g-0e1d1a24/${k}${s}`).catch(() => 0); } for (const k of ['tala', 'crew', 'lola', 'mon', 'isko', 'vee']) { await sleep(300); Promise.resolve(Face.load(k)).catch(() => 0); }
 }
 { let nap_ = 0; const l = $('#load'); $('#gl').addEventListener('webglcontextlost', e => { e.preventDefault(); if (R.hub) keep(); clearTimeout(nap_); nap_ = setTimeout(() => { l.className = ''; l.innerHTML = '<p>The picture went to sleep while you were away.</p>'; l.append(btn('Wake it up', () => location.reload(), 'pri')); }, 2500); }); $('#gl').addEventListener('webglcontextrestored', () => { clearTimeout(nap_); l.className = 'off'; }); } // normally it wakes up by itself
 const HOT = window.claude && window.claude.hot; if (HOT && HOT.snapshot) HOT.snapshot(() => cur && root.classList.contains('play') ? Object.assign({ play: 1 }, cur) : {}); addEventListener('pagehide', () => { if (R.hub) keep(); else if (cur) store.set('auto', cur); store.set('seen', [...seen]); }); document.addEventListener('visibilitychange', () => { if (document.hidden && S) { if (R.hub) keep(); store.set('seen', [...seen]); } });
