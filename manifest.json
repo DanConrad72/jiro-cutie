@@ -1,0 +1,100 @@
+{
+ "name": "Jiro Cutie",
+ "short_name": "Jiro Cutie",
+ "description": "Everyone in this town knows your face. You’ve never been here before. A pixel art mystery adventure: walk, talk, play small games, and find out why.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#05060a",
+ "theme_color": "#05060a",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app/icon-mask-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "app/icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "app/shot-1.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Walk around the town of Santelmo"
+  },
+  {
+   "src": "app/shot-2.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Talk to people who think they know you"
+  },
+  {
+   "src": "app/shot-3.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Tantantan’s coffee shop"
+  },
+  {
+   "src": "app/shot-4.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Basketball on the covered court"
+  },
+  {
+   "src": "app/shot-1.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Walk around the town of Santelmo",
+   "form_factor": "wide"
+  },
+  {
+   "src": "app/shot-2.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Talk to people who think they know you",
+   "form_factor": "wide"
+  },
+  {
+   "src": "app/shot-3.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Tantantan’s coffee shop",
+   "form_factor": "wide"
+  },
+  {
+   "src": "app/shot-4.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Basketball on the covered court",
+   "form_factor": "wide"
+  }
+ ]
+}
