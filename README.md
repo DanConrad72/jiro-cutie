@@ -8,4 +8,4 @@ Everyone in this town knows your face. You’ve never been here before. A pixel 
 
 On a phone, hold it sideways. In Chrome, tap **Install app** on the title screen to get the game as an app that also works offline.
 
-Text font: DM Sans, under the SIL Open Font License (`g-d04c5c52/OFL.txt`).
+Text font: DM Sans, under the SIL Open Font License (`g-3edc4ebe/OFL.txt`).
