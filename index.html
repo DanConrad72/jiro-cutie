@@ -75,7 +75,17 @@ html.fl.fr #box{left:calc(194px*var(--ps,1) + var(--sl));right:calc(194px*var(--
 .end .panel{background:none;box-shadow:none;clip-path:none;width:46rem;display:grid;grid-template-columns:1.25fr 1fr;gap:2.2rem;align-items:center;text-shadow:0 .12rem 0 #05060a}.end small{font:400 1rem var(--px);color:var(--amber)}.end h1{font:400 2.5rem/1.05 var(--px);margin:.4rem 0 .6rem}.end dl{display:flex;gap:1.6rem;margin-top:1.1rem}.end dt{font-size:.85rem;color:var(--dim)}.end dd{font:400 1.4rem/1.1 var(--px)}.end .r{display:grid;gap:.6rem;justify-items:start;background:#10131dd0;padding:1.1rem 1.2rem;clip-path:var(--cut)}.hint{color:#e9e2d8;font-weight:500}
 .mid .rowb{justify-content:flex-end}
 /* title */
-#title{position:absolute;inset:0;z-index:15;opacity:0;pointer-events:none;transition:opacity .6s;background:linear-gradient(90deg,#05060ab8,#05060a40 46%,#0000 70%)}.title #title{opacity:1;pointer-events:auto}#title .in{position:absolute;left:calc(5% + var(--sl));top:0;bottom:0;width:51%;display:grid;align-content:center;gap:.8rem}#title h1{line-height:0}#title h1 img{width:min(100%,27rem)}#title p{font:500 1.1rem/1.4 var(--ui);max-width:23rem;text-shadow:0 .1rem .3rem #05060a}#tb{display:grid;gap:.45rem;justify-items:start}#tb>.b{min-width:14.5rem;justify-content:space-between;font-size:1.12rem;min-height:3rem}#tb small{font-size:.8rem;opacity:.75}#ft{--ps:var(--pt,1.4);right:calc(4% + var(--sr));transition:none}.title #ft{opacity:1;animation:br 3.4s infinite steps(2)}
+#title{position:absolute;inset:0;z-index:15;opacity:0;pointer-events:none;transition:opacity .6s;background:linear-gradient(90deg,#05060ab8,#05060a40 46%,#0000 70%)}.title #title{opacity:1;pointer-events:auto}#title .in{position:absolute;left:calc(5% + var(--sl));top:0;bottom:0;width:51%;display:grid;align-content:center;gap:.8rem}#title h1{line-height:0}#title h1 img{width:min(100%,27rem)}#title p{font:500 1.1rem/1.4 var(--ui);max-width:23rem;text-shadow:0 .1rem .3rem #05060a}#tb{display:grid;gap:.45rem;justify-items:start}#tb>.b{min-width:14.5rem;justify-content:space-between;font-size:1.12rem;min-height:3rem}#tb small{font-size:.8rem;opacity:.75}
+#tb>.get{grid-column:2;min-width:0;justify-content:center;gap:.55rem;font-size:1rem;white-space:nowrap;background:#0c0f18d8;color:#ffd98f;box-shadow:inset 0 0 0 var(--n) var(--amber);text-decoration:none}
+#tb>.get svg{width:1.15rem;height:1.15rem;flex:none}
+#ver{position:absolute;right:calc(1rem + var(--sr));top:calc(.9rem + var(--st));font:500 .75rem/1 var(--ui);color:#fff;opacity:.6}
+.inst ol{list-style:none;display:grid;gap:.65rem;margin:.2rem 0;padding:0}
+.inst li{display:grid;grid-template-columns:3rem 1fr;align-items:center;gap:1rem;font:500 1.15rem/1.3 var(--ui)}
+.inst li i{width:3rem;height:3rem;display:grid;place-items:center;background:var(--amber);color:#23130a;clip-path:var(--cut)}
+.inst li svg{width:1.6rem;height:1.6rem}
+.inst strong{color:#ffd98f;font-weight:700}
+.inst .nt{font-size:.98rem;opacity:.85}
+.inst a.b{text-decoration:none}#ft{--ps:var(--pt,1.4);right:calc(4% + var(--sr));transition:none}.title #ft{opacity:1;animation:br 3.4s infinite steps(2)}
 #load{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:1rem;background:#05060a;z-index:60;transition:opacity .7s;text-align:center}#load.off{opacity:0;pointer-events:none}#load>b{font:400 2.4rem/1 var(--px)}#load span{display:block;width:12rem;height:.5rem;background:#232940}#load span i{display:block;height:100%;width:4%;background:var(--amber);transition:width .3s}#load p{max-width:26rem;font-weight:500}
 #turn{position:absolute;inset:0;z-index:50;display:grid;place-content:center;background:#05060af2;opacity:0;pointer-events:none;transition:opacity .4s}#turn.on{opacity:1}#turn div{transform:rotate(-90deg);display:grid;justify-items:center;gap:2.2rem;text-align:center}#turn b{font:400 1.5rem/1.25 var(--px)}#turn i{width:3.2rem;height:5.4rem;background:#232940;clip-path:var(--cut);box-shadow:inset 0 0 0 .3rem var(--cream);animation:turn 2.4s infinite}@keyframes turn{0%,22%{transform:none}58%,100%{transform:rotate(-90deg)}}html:not(.rot) #turn{display:none}
 /* small games */
@@ -254,7 +264,7 @@ html:not(.touch) #pad{display:none}
   <div id="eyes"><i class="p"></i><i class="h"></i></div>
   <div id="card"></div>
   <div id="busy"><i></i><i></i><i></i></div>
-  <section id="title"><canvas class="face" id="ft" width="198" height="248" aria-hidden="true"></canvas><div class="in"><h1><img src="g-6cd3a460/logo.webp" alt="Jiro Cutie"></h1><p>Everyone in this town knows your face. You’ve never been here before.</p><div id="tb"></div></div></section>
+  <section id="title"><canvas class="face" id="ft" width="198" height="248" aria-hidden="true"></canvas><div class="in"><h1><img src="g-6cd3a460/logo.webp" alt="Jiro Cutie"></h1><p>Everyone in this town knows your face. You’ve never been here before.</p><div id="tb"></div></div><small id="ver">Version 9.2</small></section>
   <div id="layer"></div><div id="toasts"></div>
   <div id="turn"><div><i></i><b>Turn your phone<br>sideways</b></div></div>
   <div id="load"><b>JIRO CUTIE</b><span><i></i></span></div>
@@ -4616,22 +4626,42 @@ kenji: And they pay. Eleven pesos for every picture.
 @hub
 </script>
 <script>
-/* The website version: it can be installed like an app, and an installed game also plays without a connection. */
+/* The website version: it can be installed like an app, and an installed game also plays without a connection.
+   The Install button is on the title screen in EVERY version and in EVERY browser; only the installed app itself doesn't show it.
+   Some browsers offer the installation by themselves (then it's one tap), the others don't (then the button shows the two steps).
+   test/install.py checks all of this before every upload. */
 window.SITE = (() => {
-  const is = m => matchMedia('(display-mode: ' + m + ')').matches, app = is('standalone') || is('fullscreen') || navigator.standalone === true, root = document.documentElement, $ = q => document.querySelector(q);
-  const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  let ask = null, row = null, ui = null, but = null, on = 0;
-  const hide = () => { if (but) but.remove(); but = null; };
-  const show = () => { // beside the lowest big button
-    if (app || but || !row || !(ask || ios)) return; but = ui.btn('Install app', install, 'gh'); const t = row.parentNode, last = row.previousElementSibling;
-    for (const b of t.children) b.style.gridColumn = '1/3'; last.style.gridColumn = 1; but.style.cssText = 'grid-column:2;min-width:0;font-size:1rem;white-space:nowrap'; t.style.gridTemplateColumns = 'auto 1fr'; row.before(but);
-  };
-  async function install() {
-    if (ask) { const a = ask; ask = null; hide(); try { await a.prompt(); await a.userChoice; } catch (e) { } return; } // if they say no, the browser offers it again later by itself
-    const p = ui.open('mid', '<h2>Put Jiro Cutie on your phone</h2><p>In Safari, tap the Share button, then “Add to Home Screen”. The game gets its own icon.</p>'), b = document.createElement('div'); b.className = 'rowb'; b.append(ui.btn('OK', ui.close, 'pri')); p.append(b);
+  const UA = navigator.userAgent, ios = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), droid = /Android/i.test(UA), sam = /SamsungBrowser/i.test(UA);
+  const inside = /; wv\)|FBA[NV]|FB_IAB|Instagram|Line\/|MicroMessenger|musical_ly|Bytedance|TikTok|Snapchat|GSA\//i.test(UA); // the page is open inside another app
+  const is = m => matchMedia('(display-mode: ' + m + ')').matches, app = !inside && (is('standalone') || is('fullscreen') || navigator.standalone === true), root = document.documentElement, $ = q => document.querySelector(q), here = location.origin + location.pathname;
+  let ask = null, ui = null, but = null, on = 0, have = false, pan = null;
+  const face = () => { if (but) but.innerHTML = ui.svg(have ? 'yes' : 'down') + (have ? 'App installed' : 'Install app'); };
+  const got = () => { have = true; ask = null; face(); };
+  const sheet = (t, h, ...b) => { const p = ui.open('mid inst', `<h2>${t}</h2>${h}`), r = document.createElement('div'); r.className = 'rowb'; r.append(...b); p.append(r); return pan = p; };
+  const ok = () => ui.btn('OK', ui.close, 'pri');
+  async function now() { // the browser's own question; if they say no, it can be asked again later
+    const a = ask; if (!a) return install(); ask = null; ui.close(); try { a.prompt(); if ((await a.userChoice).outcome === 'accepted') got(); } catch (e) { }
   }
-  addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; show(); });
-  addEventListener('appinstalled', () => { ask = null; hide(); keep(); });
+  const ready = () => sheet('Install Jiro Cutie', '<p>One tap, and it’s on your home screen. It also plays without internet.</p>', ui.btn('Not now', ui.close), ui.btn('Install', now, 'pri'));
+  function install() {
+    if (ask) return now();
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); // the browser's menu has to be in sight
+    const step = (i, t) => `<li><i>${ui.svg(i)}</i><span>${t}</span></li>`, q = t => `<strong>“${t}”</strong>`, T = 'Install Jiro Cutie';
+    if (have) return sheet('Jiro Cutie is already installed', '<p>Open it from your home screen. It gets every update by itself.</p>', ok());
+    if (inside) {
+      const w = ios ? 'Safari' : 'Chrome', b = [ui.btn('Back', ui.close), ui.btn('Copy link', async e => { const x = e.currentTarget; try { await navigator.clipboard.writeText(here); x.textContent = 'Copied'; } catch (_) { x.textContent = here.replace('https://', ''); } }, ios ? 'pri' : '')];
+      if (!ios) { const a = document.createElement('a'); a.className = 'b pri'; a.textContent = 'Open in Chrome'; a.href = `intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(here)};end`; b.push(a); }
+      return sheet(T, `<p>This page is open inside another app. Open it in ${w}, then tap <strong>Install app</strong> again.</p>`, ...b);
+    }
+    if (ios) return sheet(T, `<ol>${step('share', 'Tap the Share button. On newer iPhones, tap <strong>•••</strong> first.')}${step('plus', `Tap ${q('Add to Home Screen')}.`)}</ol>`, ok());
+    if (sam) return sheet(T, `<ol>${step('menu', 'Tap the three lines in the corner of your browser.')}${step('plus', `Tap ${q('Add page to')}, then ${q('Home screen')}.`)}</ol>`, ok());
+    if (droid) return sheet(T, `<ol>${step('dots', 'Tap the three dots next to the web address.')}${step('plus', `Tap ${q('Install app')} or ${q('Add to Home screen')}.`)}</ol><p class="nt">Not in the menu? Tap ${q('Open in Chrome')} there first.</p>`, ok());
+    return sheet(T, `<p>In Chrome or Edge, click the install icon at the right end of the address bar. In Safari, choose File, then ${q('Add to Dock')}.</p>`, ok());
+  }
+  const show = () => { if (app || !ui) return; but = ui.btn('', install); face(); ui.put(but); };
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; have = false; face(); if (pan && pan.isConnected) ready(); });
+  addEventListener('appinstalled', () => { got(); if (ui) ui.toast('Installed. Open Jiro Cutie from your home screen.'); keep(); });
+  if (!app && navigator.getInstalledRelatedApps) navigator.getInstalledRelatedApps().then(l => { if (l.length && !ask) got(); }).catch(() => { }); // already on this phone?
   /* offline play */
   const sw = 'serviceWorker' in navigator && window.top === window && isSecureContext;
   const keep = () => { if (sw) navigator.serviceWorker.ready.then(r => setTimeout(() => r.active && r.active.postMessage('keep'), 4000)).catch(() => { }); }; // fetch the rest of the game quietly
@@ -4648,7 +4678,7 @@ window.SITE = (() => {
     });
   }
   if (location.protocol === 'file:') { $('#load span').style.display = 'none'; const p = document.createElement('p'); p.style.cssText = 'max-width:30rem;font:500 1.05rem/1.5 var(--ui)'; p.textContent = 'This is the game’s website folder, so it only runs on a website. Upload the whole folder, or the ZIP file, to a web host and open the address it gives you.'; $('#load').append(p); }
-  return { app, full: is('fullscreen'), title(l, u) { row = l; ui = u; but = null; show(); if (!on) { on = 1; begin(); } } };
+  return { app, full: !inside && is('fullscreen'), title(u) { ui = u; show(); if (!on) { on = 1; begin(); } } };
 })();
 </script>
 <script>
@@ -6843,6 +6873,7 @@ const roaming = () => WS.mode === 'roam' && !WS.lock && !UI.layer.className;
 
 /* ---------- screens ---------- */
 const IC = {
+  down: '....##....|....##....|....##....|.########.|..######..|...####...|....##....|..........|##......##|##......##|##########', dots: '..##..|..##..|......|..##..|..##..|......|..##..|..##..', share: '....##....|...####...|..##..##..|....##....|....##....|##..##..##|##..##..##|##......##|##......##|##########', plus: '##########|#........#|#...##...#|#...##...#|#.######.#|#.######.#|#...##...#|#...##...#|#........#|##########', yes: '........##|.......###|......###.|##...###..|###.###...|.#####....|..###.....|...#......',
   phone: '..########..|..#......#..|..#.####.#..|..#.####.#..|..#.####.#..|..#.####.#..|..#.####.#..|..#......#..|..#..##..#..|..########..', note: '.##########.|.#.#......#.|##.#.####.#.|.#.#......#.|##.#.####.#.|.#.#......#.|##.#.##...#.|.#.#......#.|.##########.', map: '..######..|.########.|.###..###.|.##....##.|.###..###.|.########.|..######..|...####...|...####...|....##....', menu: '.##########.|.##########.|............|.##########.|.##########.|............|.##########.|.##########.', x: '##....##|###..###|.######.|..####..|..####..|.######.|###..###|##....##', back: '....##....|...##.....|..##......|.##.......|##########|##########|.##.......|..##......|...##.....|....##....', left: '......##|....####|..######|########|########|..######|....####|......##', right: '##......|####....|######..|########|########|######..|####....|##......', turn: '..######......|..#....#......|..#....#......|..#....#..#...|..#....#..##..|..#....#.####.|..#....#..##..|..######..#...', eye: '...######...|..##....##..|.##..##..##.|##..####..##|.##..##..##.|..##....##..|...######...'
 };
 const svg = k => { const R = IC[k].split('|'), w = R[0].length; let d = ''; R.forEach((r, y) => { let x = 0; while (x < w) { if (r[x] !== '#') { x++; continue; } let e = x; while (r[e] === '#') e++; d += `M${x} ${y}h${e - x}v1h${x - e}z`; x = e; } }); const s = Math.max(w, R.length), ox = (w - s) / 2, oy = (R.length - s) / 2; return `<svg viewBox="${ox} ${oy} ${s} ${s}" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="${d}"/></svg>`; };
@@ -6951,7 +6982,7 @@ async function title() {
   R.run++; const me = R.run; R.hub = false; tap = null; setSkip(false); setAuto(false); hideBox(); Face.call(''); optOff(); artOff(); mapOff(); gameOff(); vis.g = 0; $('#hint').className = ''; root.classList.remove('roam', 'play', 'scene', 'ingame', 'stroll'); if (!WS.fadeTo) await World.fade(1, [0, 0, 0], 3); Snd.ambience('sea'); Snd.music('theme'); Stage.st.beamTo = 0; await World.enter('pier', 'dusk'); if (me !== R.run) return; World.clear(); WS.mode = 'title'; WS.talkers = []; cam(9.2, 10.4, 2.0, 2.0); World.T.snap = 1; World.T.sp = .25; for (const [i, f] of [['f5', 'idle', 14.8, -1, -.9], ['f3', 'idle', 13.2, -1, -1.3]].entries()) World.put('folk' + i, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4] });
   await Face.on('t', 'hero', 'neutral', $('#ft')); root.classList.add('title'); const a = store.get('auto', null), n = Object.keys(store.get('ends', {})).length, r = $('#tb'); r.innerHTML = ''; const go = f => { root.classList.remove('title'); Face.Q.t = null; f(); };
   if (a && a.S) r.append(btn(`Continue<small>${DAYS[a.S.day].split(',')[0]}, ${SLOTS[a.S.slot].toLowerCase()}</small>`, () => go(() => restore(a)), 'pri')); const fresh_ = () => go(begin); r.append(btn('New game', () => { if (!(a && a.S)) return fresh_(); const p = open('mid', '<h2>Start again from the beginning?</h2><p>This replaces the game under Continue. Anything in your three save slots stays.</p>'), b = el('div', 'rowb'); b.append(btn('Back', closeAll), btn('Start again', () => { closeAll(); fresh_(); }, 'pri')); p.append(b); }, a && a.S ? '' : 'pri'));
-  const l = el('div', 'rowb'); l.append(btn(`Endings ${n}/5`, () => { const got = store.get('ends', {}); const p = open('menu one', `<header><b>Endings</b></header><div class="body cols scroll">${Object.keys(ENDINGS).map(k => got[k] ? `<div class="clue"><b>${ENDINGS[k][0]}</b><p>${ENDINGS[k][1]}</p></div>` : `<div class="clue no"><b>Not found yet</b><p>${HINTS[k]}</p></div>`).join('')}</div>`); closeX(p); }, 'gh'), btn(opt.sound ? 'Sound on' : 'Sound off', e => { opt.sound = opt.music = !opt.sound; saveOpt(); e.target.textContent = opt.sound ? 'Sound on' : 'Sound off'; }, 'gh')); if (canFull()) l.append(btn('Full screen', full, 'gh')); r.append(l); if (window.SITE) window.SITE.title(l, { btn, open, close: closeAll, toast }); World.fade(0, null, 1.2); if (View.rot && !store.get('turned', 0)) { store.set('turned', 1); const t = $('#turn'); t.className = 'on'; setTimeout(() => t.className = '', 4200); }
+  const l = el('div', 'rowb'); l.append(btn(`Endings ${n}/5`, () => { const got = store.get('ends', {}); const p = open('menu one', `<header><b>Endings</b></header><div class="body cols scroll">${Object.keys(ENDINGS).map(k => got[k] ? `<div class="clue"><b>${ENDINGS[k][0]}</b><p>${ENDINGS[k][1]}</p></div>` : `<div class="clue no"><b>Not found yet</b><p>${HINTS[k]}</p></div>`).join('')}</div>`); closeX(p); }, 'gh'), btn(opt.sound ? 'Sound on' : 'Sound off', e => { opt.sound = opt.music = !opt.sound; saveOpt(); e.target.textContent = opt.sound ? 'Sound on' : 'Sound off'; }, 'gh')); if (canFull()) l.append(btn('Full screen', full, 'gh')); r.append(l); if (window.SITE) window.SITE.title({ btn, svg, open, close: closeAll, toast, put(b) { const t = l.parentNode, last = l.previousElementSibling; for (const x of t.children) x.style.gridColumn = '1/3'; last.style.gridColumn = 1; t.style.gridTemplateColumns = 'auto 1fr'; b.classList.add('get'); l.before(b); } }); /* the Install button: beside the lowest big button */ World.fade(0, null, 1.2); if (View.rot && !store.get('turned', 0)) { store.set('turned', 1); const t = $('#turn'); t.className = 'on'; setTimeout(() => t.className = '', 4200); }
 }
 function begin() { S = fresh(); log = []; R.stack = []; vis = { black: 1, set: 0 }; root.classList.add('play'); hud(); World.fade(1, [0, 0, 0], 2.4).then(() => goto('prologue')); }
 /* ---- boot ---- */

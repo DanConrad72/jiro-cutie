@@ -17,6 +17,14 @@
   "games",
   "entertainment"
  ],
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://danconrad72.github.io/jiro-cutie/manifest.json",
+   "id": "https://danconrad72.github.io/jiro-cutie/"
+  }
+ ],
+ "prefer_related_applications": false,
  "icons": [
   {
    "src": "app/icon-192.png",
