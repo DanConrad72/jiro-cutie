@@ -10,7 +10,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <style>
-@font-face{font-family:"DM Sans";src:url(g-aebd3f16/sans.woff) format("woff");font-weight:500 700;font-display:swap}@font-face{font-family:"DM Sans";src:url(g-aebd3f16/sans-i.woff) format("woff");font-style:italic;font-weight:600;font-display:swap}@font-face{font-family:Px;src:url(g-aebd3f16/pixel.woff) format("woff");font-display:block}
+@font-face{font-family:"DM Sans";src:url(g-d04c5c52/sans.woff) format("woff");font-weight:500 700;font-display:swap}@font-face{font-family:"DM Sans";src:url(g-d04c5c52/sans-i.woff) format("woff");font-style:italic;font-weight:600;font-display:swap}@font-face{font-family:Px;src:url(g-d04c5c52/pixel.woff) format("woff");font-display:block}
 :root{color-scheme:dark;--ink:#10131d;--pan:#171b29;--pan2:#232940;--line:#3d4668;--cream:#ffe9c4;--dim:#a8a9bd;--amber:#ffb84d;--amber2:#c9782a;--teal:#6fd3c4;--red:#ff6b57;--sep:#d3ad78;--px:Px,"DM Sans",monospace;--ui:"DM Sans",system-ui,sans-serif;--fs:1.06rem;
 --n:.19rem;--cut:polygon(0 var(--n),var(--n) var(--n),var(--n) 0,calc(100% - var(--n)) 0,calc(100% - var(--n)) var(--n),100% var(--n),100% calc(100% - var(--n)),calc(100% - var(--n)) calc(100% - var(--n)),calc(100% - var(--n)) 100%,var(--n) 100%,var(--n) calc(100% - var(--n)),0 calc(100% - var(--n)));
 --sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
@@ -62,7 +62,7 @@ html.fl.fr #box{left:calc(194px*var(--ps,1) + var(--sl));right:calc(194px*var(--
 #art{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0;transition:opacity .35s;background:#05060a99}#art.on{opacity:1}#art img{position:absolute;left:0;right:0;top:calc(1.1rem + var(--st));margin:auto;height:calc(100% - 7.9rem - var(--st) - var(--sb));max-width:70%;object-fit:contain;transform:rotate(-2deg);filter:drop-shadow(.4rem .5rem 0 #0008)}.a-letter img,.a-log img{transform:rotate(1.5deg)!important}
 #toasts{position:absolute;top:calc(4rem + var(--st));left:calc(.8rem + var(--sl));display:grid;justify-items:start;gap:.35rem;pointer-events:none;z-index:30;max-width:60%}html:not(.roam) #toasts{top:calc(1.1rem + var(--st))}.t{font:400 .92rem/1.2 var(--px);background:#10131dee;clip-path:var(--cut);padding:.45rem .8rem .4rem;animation:pop .25s steps(4)}.t.go{opacity:0;transition:opacity .4s}.t.up{color:#9fe3a8}.t.dn{color:#ff9e8c}.t.cash{color:var(--amber)}.t.clue{background:var(--cream);color:#1d1a22}
 #card{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:.5rem;z-index:20;opacity:0;pointer-events:none;transition:opacity .5s}#card.on{opacity:1}#card b{font:400 3rem/1 var(--px)}#card span{font:400 1.15rem/1.2 var(--px);color:var(--amber)}#card.sm{transition-duration:.25s}#card.sm b{font-size:2rem}
-#eyes{position:absolute;inset:0;background:#05060a;z-index:12;display:none}#eyes.on{display:block}#eyes i{position:absolute;left:50%;width:calc(198px*var(--es,3));margin-left:calc(-99px*var(--es,3));height:calc(46px*var(--es,3));background:url(g-aebd3f16/p_hero.webp) no-repeat #2a3350;background-size:calc(834px*var(--es,3)) auto;background-position:0 calc(-84px*var(--es,3));image-rendering:pixelated;opacity:0}#eyes i.p{top:7%;background-color:#d9c79c;animation:e1 2.5s steps(12);filter:sepia(1) saturate(1.3) contrast(1.35) brightness(.86)}#eyes i.h{bottom:7%;animation:e2 2.5s steps(12)}@keyframes e1{0%{opacity:0;transform:translateX(4%)}14%,88%{opacity:1}100%{opacity:0;transform:translateX(-3%)}}@keyframes e2{0%,32%{opacity:0;transform:translateX(-4%)}44%,88%{opacity:1}100%{opacity:0;transform:translateX(3%)}}
+#eyes{position:absolute;inset:0;background:#05060a;z-index:12;display:none}#eyes.on{display:block}#eyes i{position:absolute;left:50%;width:calc(198px*var(--es,3));margin-left:calc(-99px*var(--es,3));height:calc(46px*var(--es,3));background:url(g-d04c5c52/p_hero.webp) no-repeat #2a3350;background-size:calc(834px*var(--es,3)) auto;background-position:0 calc(-84px*var(--es,3));image-rendering:pixelated;opacity:0}#eyes i.p{top:7%;background-color:#d9c79c;animation:e1 2.5s steps(12);filter:sepia(1) saturate(1.3) contrast(1.35) brightness(.86)}#eyes i.h{bottom:7%;animation:e2 2.5s steps(12)}@keyframes e1{0%{opacity:0;transform:translateX(4%)}14%,88%{opacity:1}100%{opacity:0;transform:translateX(-3%)}}@keyframes e2{0%,32%{opacity:0;transform:translateX(-4%)}44%,88%{opacity:1}100%{opacity:0;transform:translateX(3%)}}
 /* the island */
 #map{position:absolute;inset:0;z-index:8;display:none}#map.on{display:block}#map.go{display:block;pointer-events:none}.pin{position:absolute;left:0;top:0;width:0;height:0}.pin i{position:absolute;left:-.55rem;top:-.55rem;width:1.1rem;height:1.1rem;background:var(--cream);clip-path:var(--cut);box-shadow:inset 0 0 0 .2rem #10131d}.pin.hot i{width:1.5rem;height:1.75rem;left:-.75rem;top:-.9rem;background:var(--amber);box-shadow:none;animation:bob 1.2s infinite steps(4)}.pin.hot i::after{content:"!";font:400 1.25rem/1.85rem var(--px);color:#23130a;display:block;text-align:center;padding-left:.1rem}.pin.here i{background:var(--teal)}.pin span{position:absolute;top:var(--dy,0);width:max-content;transform:translateY(-50%);white-space:nowrap;text-align:left;background:#10131de0;clip-path:var(--cut);padding:.5rem .8rem .42rem;min-height:2.6rem;display:grid;align-content:center}.pin.r span{left:.95rem}.pin.l span{right:.95rem}.pin.up span{left:0;top:auto;bottom:.95rem;transform:translateX(-50%);text-align:center}.pin.hot.up span,.pin.here.hot.up span{bottom:1.15rem}.pin.dn span{left:0;top:.95rem;transform:translateX(-50%);text-align:center}.pin b{font:400 1.05rem/1.1 var(--px)}.pin small{font:500 .8rem/1.2 var(--ui);color:var(--dim)}.pin small:empty{display:none}.pin.hot small{color:var(--amber)}.pin.here small{color:var(--teal)}#map{cursor:grab;touch-action:none}#map .pan{position:absolute;bottom:calc(5.2% + .7rem + var(--sb));height:3.2rem;width:4rem;transition:opacity .25s}#map .pan.left{left:calc(.5rem + var(--sl))}#map .pan.right{right:calc(.5rem + var(--sr))}#map.atl .pan.left,#map.atr .pan.right{opacity:0;pointer-events:none}#map .cx{position:absolute;right:calc(.8rem + var(--sr));top:calc(.6rem + var(--st))}
 /* panels */
@@ -159,6 +159,21 @@ html:not(.touch) #pad{display:none}
 .ecar .hints{position:absolute;inset:0;pointer-events:none;font:400 .95rem/1.25 var(--px)}.ecar .hints .l{position:absolute;left:calc(1rem + var(--sl));bottom:calc(1rem + var(--sb));background:#10131dc4;clip-path:var(--cut);padding:.55rem .8rem .45rem;color:var(--cream)}.ecar .hints .r{position:absolute;right:calc(1.1rem + var(--sr));bottom:calc(1rem + var(--sb));width:6.2rem;height:6.2rem;background:#10131dc4;clip-path:var(--cut);display:grid;place-content:center;justify-items:center;gap:.5rem;box-shadow:inset 0 0 0 .2rem var(--cream)}.ecar .hints .r b{font-weight:400}.ecar .hints u{width:2.1rem;height:2.7rem;background:repeating-linear-gradient(var(--cream) 0 .3rem,#0000 .3rem .5rem);transform-origin:50% 100%;transform:perspective(6rem) rotateX(18deg)}.ecar .hints .dn{background:#8a4c12dd;box-shadow:inset 0 0 0 .2rem var(--amber)}.ecar .hints .dn u{transform:perspective(6rem) rotateX(46deg)}.ecar .hints .up{background:#14573adb;box-shadow:inset 0 0 0 .2rem #58f29a;color:#a9ffd0}.ecar .hints .off{opacity:0}.ecar .hints .push{animation:chev 1s infinite steps(2)}.ecar.pushing .hints .l{display:none}
 #game.ecar .assist{left:50%;transform:translateX(-50%);bottom:calc(.7rem + var(--sb));z-index:5}
 .ecar.saying .tip{opacity:0}
+
+/* the gym: a slate for the count, a thumb for each arm */
+.gymbar .slate{position:absolute;left:calc(.7rem + var(--sl));top:calc(.6rem + var(--st));display:grid;grid-template-columns:auto auto;align-items:end;column-gap:.4rem;background:#1d3a31e8;box-shadow:inset 0 0 0 .18rem #8a5a36;clip-path:var(--cut);padding:.62rem .85rem .5rem;color:var(--cream);font:400 1.9rem/1 var(--px)}
+.gymbar .slate small{font:400 .82rem/1.5 var(--px);opacity:.8}.gymbar .slate canvas{grid-column:1/3;width:8.25rem;height:1.9rem;margin-top:.35rem}
+.gymbar .say,.mitt .say{position:absolute;left:0;top:0;z-index:3;background:#fff3d8;color:#2b2433;clip-path:var(--cut);padding:.42rem .85rem .42rem;font:600 1.05rem/1.25 var(--ui);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}.gymbar .say.on,.mitt .say.on{opacity:1}
+.gymbar .th{position:absolute;bottom:calc(1rem + var(--sb));width:6.1rem;height:6.1rem;border-radius:50%;pointer-events:none;display:grid;place-items:center;opacity:.35;transition:opacity .2s;background:conic-gradient(#8fe0b0 var(--e,100%),#10131d99 0)}
+.gymbar .th.l{left:calc(1.2rem + var(--sl))}.gymbar .th.r{right:calc(1.2rem + var(--sr))}.gymbar .th.on{opacity:.96}
+.gymbar .th i{position:absolute;inset:.55rem;border-radius:50%;background:#10131dea;box-shadow:inset 0 -.35rem 0 #0006}.gymbar .th b{position:relative;font:400 1.05rem/1 var(--px);color:var(--cream)}
+.gymbar .th.dn i{inset:.8rem;background:#f4b860}.gymbar .th.dn b{color:#2b2433}.gymbar .th.low{background:conic-gradient(#ff7b5a var(--e,100%),#10131d99 0)}.gymbar .th.rest i{background:#24405f}
+.gymbar .th.wait i{background:#d9493a}.gymbar .th.wait b{color:#fff3d8;animation:barw .34s steps(2) infinite}@keyframes barw{50%{opacity:.45}}
+#game.gymbar .top{top:calc(.7rem + var(--st))}.gymbar .tip{max-width:52%}#game.gymbar .assist{left:50%;right:auto;transform:translateX(-50%);bottom:calc(.8rem + var(--sb));z-index:5}
+.mitt .slate{position:absolute;left:calc(.7rem + var(--sl));top:calc(.6rem + var(--st));display:flex;align-items:baseline;gap:.5rem;background:#1d3a31e8;box-shadow:inset 0 0 0 .18rem #8a5a36;clip-path:var(--cut);padding:.62rem .85rem .5rem;color:var(--cream);font:400 1.9rem/1 var(--px)}.mitt .slate small{font:400 .82rem/1 var(--px);opacity:.8}.mitt .slate b.up{animation:mup .16s}@keyframes mup{40%{transform:translateY(-.3rem)}}
+#game.mitt .top{top:calc(.6rem + var(--st))}.mitt .tip{max-width:46%}.mitt .tip:empty{display:none}#game.mitt .assist{left:50%;right:auto;transform:translateX(-50%);bottom:calc(.8rem + var(--sb));z-index:5}
+.mitt .duck{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);opacity:0;pointer-events:none;text-align:center;color:#fff3d8;font:400 3.1rem/1 var(--px);text-shadow:0 .18rem 0 #14101a,.18rem 0 0 #14101a,-.18rem 0 0 #14101a,0 -.18rem 0 #14101a}.mitt .duck.on{opacity:1}.mitt .duck i{display:block;height:.55rem;margin:.55rem auto 0;background:#ffd36a;box-shadow:0 0 0 .16rem #14101a;max-width:11rem;width:100%}
+.mitt .hint{position:absolute;bottom:calc(1.1rem + var(--sb));font:400 1.15rem/1 var(--px);color:var(--cream);background:#10131dc8;clip-path:var(--cut);padding:.65rem .9rem .5rem;opacity:0;transition:opacity .3s;pointer-events:none}.mitt .hint.l{left:calc(1rem + var(--sl))}.mitt .hint.r{right:calc(1rem + var(--sr))}.mitt .hint.on{opacity:.9}.mitt .hint.on.now{background:#8fe0b0;color:#1a2430}
 </style>
 </head>
 <body>
@@ -182,7 +197,7 @@ html:not(.touch) #pad{display:none}
   <div id="eyes"><i class="p"></i><i class="h"></i></div>
   <div id="card"></div>
   <div id="busy"><i></i><i></i><i></i></div>
-  <section id="title"><canvas class="face" id="ft" width="198" height="248" aria-hidden="true"></canvas><div class="in"><h1><img src="g-aebd3f16/logo.webp" alt="Jiro Cutie"></h1><p>Everyone in this town knows your face. You’ve never been here before.</p><div id="tb"></div></div></section>
+  <section id="title"><canvas class="face" id="ft" width="198" height="248" aria-hidden="true"></canvas><div class="in"><h1><img src="g-d04c5c52/logo.webp" alt="Jiro Cutie"></h1><p>Everyone in this town knows your face. You’ve never been here before.</p><div id="tb"></div></div></section>
   <div id="layer"></div><div id="toasts"></div>
   <div id="turn"><div><i></i><b>Turn your phone<br>sideways</b></div></div>
   <div id="load"><b>JIRO CUTIE</b><span><i></i></span></div>
@@ -1712,10 +1727,25 @@ One by one, the bars on my phone go out. Three. Two. One.
 The car takes it as far as the fence. Kuya Imak asks us where the elevator is, and we tell him, and I've never seen anybody look so sorry for a building.
 ?end
 We carry the generator up between us, one step at a time. It weighs about as much as a decision.
+?if met_marlou
+Tala's got the front. I've got the middle. Marlou's got the bottom end, where all the weight is. He hasn't mentioned it.
+?end
 @show tala
 tala: Two hundred and nine. Two hundred and ten. If you drop this I'll kill you and then there'll be two of you.
+?if met_marlou
+@npc marlou -3.2 1 idle -.4
+At the top he puts his end down, and it doesn't make a sound. Tala looks at him for the first time.
+tala: Who's _that?_
+me: That's Marlou.
+tala: How long's he been there?
+@show marlou
+marlou: Since Monday.
+And he goes back down, to see if there's anything else.
+@out marlou
+@show tala
+?end
 @npc tala -2.0 1 back -.9
-At the top she wipes one pane of the glass with her sleeve, and looks out at the Teeth.
+She wipes one pane of the glass with her sleeve, and looks out at the Teeth.
 @npc tala -1.8 1 idle -.3
 tala: So. You found out who.
 ?if truth
@@ -1778,6 +1808,10 @@ There's a white car at the fence, with its lights on. Nobody heard it come. Peop
 And then there's somebody right behind us. He smells of sawdust and fishballs.
 "One. Two," says Bibo, very quietly. He hardly moves his lips.
 ?end
+?if met_marlou
+@npc marlou 10.35 1 idle -.75
+There's nobody on my other side. That's what I think, for a moment. Then I feel two fingers under my elbow. They aren't holding me up. They're only there.
+?end
 @cam
 @npc mon 8.5 1 proud -.5
 @show mon
@@ -1814,6 +1848,16 @@ bibo/worry: ...Where's two?
 It takes me a while. It's a long way up from the bottom.
 me/sad: ...Here.
 bibo/cry: Two.
+@set him=5
+@colorback
+?elif met_marlou & mar2
+@show marlou
+marlou: Nine.
+I don't know what that means. It's dark in here.
+marlou: That's nine. Isa pa.
+It's what he says when I've put it down, and I've still got one left. He's always right. I've never found out how he knows.
+me/sad: ...Ten.
+marlou: Okay.
 @set him=5
 @colorback
 ?end
@@ -2095,6 +2139,9 @@ He's told everybody. I've never seen anybody look so proud of a zero.
 @car tow imak folk0 folk1
 @car go 17.4 .55
 Half the pier's helping to push it down to the ferry. He tried to pay them. Somebody gave him a burger. Two.
+?if met_marlou
+Marlou's at the back. He's the only one who's bending his knees.
+?end
 @wait 1200
 @cam
 ?end
@@ -2213,6 +2260,9 @@ The list is Tantan's. Four hundred and twelve names. The policeman signs it too.
 ?end
 @pose shrug
 They cheer. They carry me a little. It's nice, for about a hundred steps.
+?if met_marlou
+It's mostly Marlou. Nobody's noticed that yet.
+?end
 @bg tower1
 @amb night
 @music off
@@ -2277,7 +2327,11 @@ But she says it from the back, in a normal voice, and there are two thousand peo
 @npc bibo 2.0 -1 sit -.5
 ?end
 @pose sad
+?if met_marlou
+Isko rows. Marlou's got the other oar. Nobody asked him to. Nobody sings.
+?else
 Isko rows. He doesn't sing.
+?end
 isko: He sat right there.
 me: Where the ice box goes.
 isko: He didn't say anything either.
@@ -2335,6 +2389,9 @@ He's heard that all his life. I don't think that he's ever minded before.
 @amb sea
 @music off
 On Sunday morning I'm on the first ferry, with a heavy bag. That's when they bring down the tower.
+?if met_marlou
+Marlou puts his hand out for the bag. I don't let him have it. He keeps his hand there for a long time.
+?end
 ?if met_kenji
 Daniel's at the other end of the boat, with a light one. He hasn't said anything since last night. He says there's no signal.
 ?end
@@ -2401,6 +2458,9 @@ Daniel's behind me, with his whole bag packed. There's a cable still hanging out
 kenji/side: It's fine. We can always come back.
 He's looking to the left.
 @hide
+?end
+?if met_marlou
+Marlou's on the boat already. He's kept two seats for us. He's standing.
 ?end
 ?if met_bibo
 @npc bibo 9.0 -1 idle -.5
@@ -3846,6 +3906,9 @@ For once this week, I'm the right person to ask. Everybody on this island has a 
 @game mesh
 @bg ken0
 @show kenji
+?if met_marlou
+We've been up on every roof on the list. Marlou's held the ladder at all of them. He never asked what was in the lunchboxes.
+?end
 ?if boxes<8
 On his screen, a row of green dots holds hands across the island. He's got a lunchbox left over. He puts it back in his bag, very quietly, as if somebody might ask for it.
 ?else
@@ -4023,7 +4086,7 @@ kenji/grin: ...No.
 @npc kenji 41.2 1 idle -.45
 @npc bibo 47.4 1 clip -.6
 @go 44.4
-There's a man under the wheel, with a yellow hard hat on his back. He's looking at a bolt the way a teacher looks at the back row.
+There's a man under the wheel, with a yellow hard hat on his back. He's looking at a bolt the way a teacher looks at the back row. He's got one end of a tape measure in his hand. The other end goes off into the dark, and it's perfectly straight.
 @npc kenji 43.1 1 cheer -.45
 kenji/shock: _BIBO!_
 @name bibo Bibo
@@ -4050,7 +4113,7 @@ Bibo. My other cousin. He's a year older than us, and he's been responsible for 
 It says "Bienvenido" on his diploma, and nobody's called him that since he was four. There was a fair like this one, and he got on the tsubibo, and he wouldn't get off. Eleven rides. They had to wait until he fell asleep.
 He's a civil engineer. He got his license in November. There's a tarpaulin of his face outside his mother's store, as big as a jeepney.
 me: What are you _doing_ here?
-bibo/think: Working. What are you doing here?
+bibo/think: We're working. What are you doing here?
 Daniel and I both look to the left.
 bibo/think: Show me.
 I show him the poster. He doesn't look at it for very long. He looks at _me_ for very long.
@@ -4136,7 +4199,7 @@ bibo/smile: Within tolerance.
 ?else
 bibo/worry: One of those bags is going to write to its mother.
 ?end
-He writes it down. He uses a ruler to do it.
+He writes it down. He uses a ruler to do it. When I look around, the sandbags are back in their pile, smallest on top. I didn't see anybody do that.
 bibo/think: The wheel's old, but she's honest. It's _this_ that I don't understand.
 @npc bibo 49.6 1 crouch -7.9
 @wait 900
@@ -4275,6 +4338,9 @@ He looks at the wheel. The wheel goes on looking at the sea.
 kenji/grin: _Rule One!_
 bibo/worry: It's a seat for two, Daniel.
 kenji/proud: It's a seat for two _adults_.
+?if met_marlou
+Marlou's holding our slippers. He's always held our slippers. I'd thought that they just waited for us.
+?end
 @hide
 @ride on
 bibo/shut: Don't swing it.
@@ -4363,8 +4429,14 @@ He takes two steps, and stops, and comes back for me.
 bibo/side: Rule One.
 @fade black
 He counts out loud. He counts every one of them, and he puts his whole foot down on each. It's like going up the stairs behind a very polite clock.
+?if met_marlou
+Marlou's behind me, with the bag. Whenever I look around, he's got one hand out. He isn't touching anybody. It's in case.
+?end
 @bg lens0
 @npc bibo -2.4 1 up .1
+?if met_marlou
+@npc marlou -3.3 1 idle -.5
+?end
 @wait 700
 @show bibo
 bibo/shock: Oh.
@@ -4881,6 +4953,10 @@ kenji/grin: Somebody's got to be the engine.
 | imak/worry: I'm so sorry.
 @hide
 Kuya Imak holds the door open for all of us. Then he says thank you to it.
+?if met_marlou
+bibo/shut: One. Two. Three. Good.
+It's a very nice car. It's got four seats. Something about that number bothers me, all the way down the pier.
+?end
 @game ecar
 @bg bok2
 @amb crickets
@@ -4891,12 +4967,25 @@ Kuya Imak holds the door open for all of us. Then he says thank you to it.
 @npc imak 22.6 -1 idle -.6
 @npc kenji 24.0 -1 idle -.45
 @npc bibo 25.5 -1 arms -.55
+?if met_marlou
+@npc marlou 19.9 1 arms -.7
+?end
 ?if ecar_score>2
 We roll up to Kuya Bok's, and there's still something left in it. Kuya Imak takes a picture of the number.
 ?elif ecar_score>1
 We get there on the very last bit. Kuya Imak lets go of the wheel one finger at a time, like somebody who's just landed a plane.
 ?else
 We push it the last part. It's the quietest thing that's ever hurt my back.
+?end
+?if met_marlou
+Marlou's sitting at the counter. He's halfway through a burger.
+@show marlou
+me/shock: You _WALKED?_
+marlou: There's a path.
+@show kenji
+kenji/worry: It says here that it's two point one _kilometers_.
+@show marlou
+marlou: By road.
 ?end
 ?if bok1
 Kuya Bok looks at the car. He looks at the four of us. He's got a spatula in each hand.
@@ -4920,6 +5009,10 @@ Bibo pulls everything out. Then he puts it all back in, one plug at a time, in t
 From there to the car it's eight and a half meters.
 Nobody moves. Then Daniel puts his hand in his bag, very slowly, and he looks at every one of us.
 kenji/proud: _Nine._
+?if met_marlou
+@npc marlou 23.3 1 reach -1.15
+Marlou's already standing at the car, with his hand out for the other end.
+?end
 @car plug
 A small light comes on next to the wheel. It's green.
 @show imak
@@ -4930,12 +5023,28 @@ imak: At home? Half an hour. But that one's got its own building.
 kenji/think: From _this_ one... Saturday.
 imak/smile: Then I'm here until Saturday.
 kenji/grin: This one's for Ate. Everybody look _alive_.
+?if met_marlou
+@npc marlou 21.95 1 phone .35
+He's holding his arm out as far as it goes. Then somebody takes the phone out of his hand, very politely, and steps back.
+@set two_m
+?end
 @photo two
+?if two_m
+@art ph_twom
+?else
 @art ph_two
+?end
 Nobody's pale in it. Nobody's lying. One of us is counting.
+?if met_marlou
+And there's a thumb in the corner.
+?end
 @art off
 @name ate Ate
+?if met_marlou
+@text ate I can see all four of you and one thumb. Hello Marlou. GOOD. Has he eaten
+?else
 @text ate I can see all four of you. GOOD. Has he eaten
+?end
 bok/worry: That's a lot of electricity, sir.
 @pose imak cards
 He's already got his wallet out. There are eleven cards in it. He holds them out in a fan, like a magician.
@@ -4951,6 +5060,9 @@ He takes off his gold watch, and he folds it up in a napkin. He rolls up two sle
 @hide
 @npc imak 20.9 1 wash -1.9 imaka
 @at 22.4 -1 idle -.6
+?if met_marlou
+@npc marlou 19.5 1 idle -.8
+?end
 @sfx splash
 Half an hour later he's got foam up to his elbows, and he's humming.
 @show imak
@@ -5168,6 +5280,428 @@ lola: Leave your lights on, young man. They're no good to me. But it's the twent
 imak/smile: They're on, ma'am.
 @hide
 -> finale2
+
+# mar1
+@bg porch0
+@amb birds
+@music off
+@wait 500
+@pose phone
+@sfx unlock
+@name marlou Marlou
+?if day>3
+@phone marlou gym4
+?else
+@phone marlou gym
+?end
+@pose idle
+I've told you that there are three of us. I'm sorry. There are four of us. It happens to everybody.
+There's Daniel, and there's Bibo, and there's me. And then there's Marlou. He's Bibo's brother. The second one.
+He's got a normal job, and a normal phone, and he goes to bed at ten. Everybody else in my family comes with a story. Marlou comes with a towel.
+Every Sunday, at four in the afternoon, he and I go to the gym. We've done it for three years. I don't think that we've said forty words to each other in there.
+It's the best hour of my week.
+@fade black
+@bg court6
+@amb court
+@music court
+He's sent me a pin. It's behind the covered court.
+@go 45.7
+@turn hero 1
+me/shock: ...No.
+At home I go to the BUHAT GYM. It's on the second floor, over a laundry, and it says BRANCH 2 on the door. In three years I've never once asked where the first one was.
+_Buhat_ means "lift." It also means "carry." We've only got the one word for it.
+@bg gym0
+@amb gym
+@music gym
+@npc marlou 11.5 -1 curl -1.0 marloug
+@cam 6.6 9.4 1.6
+@wait 1400
+It's the same gym. It's got the same paint cans, full of the same cement. It's got a fan that only blows on the wall. It's even got the same crack in the mirror. I don't know how they did that.
+@cam
+@go 9.7
+@show marlou
+marlou: Hey.
+me/smile: Hey.
+That's two already. We're ahead of schedule.
+@pose marlou idle
+me/shock: You've been here since _MONDAY?_
+marlou: Yes.
+me/worry: Why didn't you say anything?
+He thinks about it. He gives it all the time that it needs.
+marlou/think: You looked busy.
+me: Bibo told us that he was working here by himself!
+marlou: He said "we."
+I go through it again, from the beginning. _We're working,_ he said. I'd thought that it was just how engineers talk.
+@heart
+And there was a tape measure. Bibo had one end of it in his hand. The other end went off into the dark, behind the wheel, and it was perfectly straight.
+A tape measure has two ends. I never even asked.
+me/shock: That was _YOU?_
+marlou/smile: I waved.
+me/angry: It was _dark!_
+marlou: Yes.
+?if trio
+I get out my phone, and I find the picture with the three holes in it. The mermaid, the astronaut, and the carabao.
+@art ph_trio
+There's something in the corner. It's pink, and it's a little out of focus.
+me/worry: ...Who took this?
+It's a thumb.
+@art off
+marlou/worry: Sorry.
+?end
+He hands me a towel. He's brought two.
+Everybody on this island looks at my face. Then they cross themselves, or they give me a fish. Marlou's looking at my elbows.
+marlou: Elbows in.
+* [me] "Have you seen the posters?" ; self+1
+| me/worry: Have you seen the posters?
+| marlou: Yes.
+| me: And?
+| marlou/think: Good posture.
+* "I'm going to miss Sunday."
+| me: I'm going to miss Sunday, you know. I'll be on a boat.
+| He looks at the clock on the wall. It stopped a long time ago. It says four.
+| marlou: It's four.
+| me/side: It isn't Sunday.
+| marlou: It's four.
+* [him] "This won't be heavy." ; him+1
+| me: This won't be heavy. I took two cans of oil up there every night, before the light went on.
+| It's out before I can stop it. It isn't my voice. It's got the sea in it.
+| Anybody else would've taken a step back. Marlou gets another paint can, and he puts it on the bar.
+| marlou: Then we'll start here.
+There are two coins in the can by the door. He's already paid for me.
+This is how it works. I lift it, and he stands there. He keeps two fingers under the bar, about a centimeter away, and he looks at something else, so that you don't feel watched.
+I asked him about it once. "In case," he said. That was one of our longer talks.
+@hide
+@game bar first=1
+@bg gymx
+@npc marlou 10.1 -1 idle -.75 marloug
+@show marlou
+?if bar_score>2
+marlou/smile: Good.
+I've known him for my whole life. That's the most excited I've ever seen him.
+?elif bar_score>1
+marlou: Isa pa?
+It means "one more." It's always one more. I've never once heard him say "last one."
+?else
+marlou: Isa pa. Next time.
+He's holding the bar with two fingers, the way you'd hold a cup of tea.
+?end
+He puts his phone up in front of the mirror. We've got one of these from every Sunday. That's about a hundred and fifty pictures, and we're making the same face in all of them.
+@photo gym
+@art ph_gym
+There's half of me on each side of the crack. We've never moved over. I don't know why not.
+@art off
+@hide
+@at 4.58 1 sit -2.12
+@npc marlou 5.42 -1 sit -2.12 marloug
+@cam 4.9 5.0 1.35 1.15
+We sit down on the bench. He peels a small orange, and he gives me half of it.
+@show marlou
+me: So what are you doing here?
+marlou: Carrying his bag.
+me/smile: You could come with us, you know. We're sort of in the middle of something.
+marlou: What is it?
+me: We're going to turn on a lighthouse.
+He chews. He gives it his full attention.
+marlou/think: Is it heavy?
+I think about that. I think about it for longer than I'd thought I would.
+me/sad: ...Yes.
+marlou: Okay.
+And he folds up his towel.
+@set met_marlou self+1
+@hide
+@cam
+@text marlou Drink water
+@hub
+
+# mar2
+@bg gymx
+@amb gym
+@music off
+@npc marlou 10.1 -1 idle -.75 marloug
+@show marlou
+me/angry: I'm fine.
+He hasn't asked me anything.
+He looks at my hands. Then he goes to the wall, and he takes down two round pads for him, and a pair of gloves for me.
+They're both for the left hand. Somewhere on this island there's somebody with two right ones.
+me/worry: I've never hit anything in my life.
+marlou: It doesn't mind.
+He holds them up, one on each side of his face.
+marlou: Left.
+@hide
+@game mitt first=1
+@bg gymx
+@npc marlou 10.1 -1 idle -.75 marloug
+@show marlou
+?if mitt_score>2
+marlou/smile: Good.
+My arms are shaking. Nothing else is.
+?elif mitt_score>1
+marlou: Okay.
+That's what he says about rain, and weddings.
+?else
+marlou/worry: ...That one was my ear.
+me/shock: _Sorry!_
+marlou: It's okay. I've got two.
+?end
+@hide
+@at 7.78 1 gsit -.5
+@npc marlou 9.22 -1 gsit -.7 marloug
+@cam 8.6 5.0 1.15 .95
+@music theme
+I sit down on the floor. He sits down next to me, and he doesn't say anything. He's better at that than anybody I know.
+@show marlou
+me/sad: What if somebody gives you something really heavy. And you can't put it down. And you can't tell anybody that you've got it.
+He doesn't ask me what it is. He asks me what he always asks.
+marlou/think: How heavy?
+?if truth | left | instead | knows_dad
+me/sad: Twenty-seven years.
+?else
+me/sad: I don't know yet. It keeps getting heavier.
+?end
+He looks at the bar, and he thinks about it.
+marlou: Then it isn't a one-man lift.
+He says it the way you'd say it about a sofa.
+@wait 700
+I can see us both in the mirror, with the crack down the middle. He's known me since I was born. He's never once looked at me as if there might be somebody else in there.
+me/worry: Which half's mine?
+marlou: The one that's lifting.
+* [me] "Will you be there? On Saturday?" ; self+1
+| me: Will you be there? On Saturday?
+| He looks at me as if I'd asked him whether he'd be wearing shoes.
+| marlou: I've got the bottom end.
+* [him] "He carried it by himself." ; him+1
+| me/sad: He carried it by himself. All of it.
+| I don't say who. He looks up at the old board on the wall. _TWO CANS. 212 STEPS. NO REST._
+| marlou: I saw. Bad form.
+* "Thanks."
+| me: Thanks.
+| He looks worried. We don't usually do that.
+| marlou/worry: ...Okay.
+@set mar2 him-1
+He gets up, and he gives me a hand. It's just the one. It's enough.
+@hide
+@cam
+@hub
+
+# play_bar
+@bg gymx
+@game bar
+@bg gymx
+@amb gym
+@music gym
+@npc marlou 10.1 -1 idle -.75 marloug
+@show marlou
+?if bar_score>2
+marlou/smile: Good.
+?elif bar_score>1
+marlou: Isa pa?
+?else
+marlou: Drink water.
+?end
+-> gym_calm
+
+# play_mitt
+@bg gymx
+@game mitt
+@bg gymx
+@amb gym
+@music gym
+@npc marlou 10.1 -1 idle -.75 marloug
+@show marlou
+?if mitt_score>2
+marlou/smile: Good.
+?elif mitt_score>1
+marlou: Okay.
+?else
+marlou/worry: ...Ear.
+me/shock: Sorry!
+?end
+-> gym_calm
+
+# gym_calm
+?if him>2 & !gym_calm
+I notice something, on the way to the door. I haven't thought about my face for twenty minutes.
+@set gym_calm him-1
+?end
+@hide
+@hub
+
+# sunday
+@fade black
+@bg gymc
+@amb gym
+@music gym
+@npc marlou 10.1 -1 idle -.75 marloug
+@wait 900
+?if e_light
+-> sun_light
+?end
+It's Sunday. It's four o'clock. We're on the second floor, over the laundry, and the fan's blowing on the wall.
+Everybody's asked me how it was. Then they look at their shoes. Marlou hasn't asked.
+@go 8.6
+@show marlou
+marlou: Hey.
+me: Hey.
+There are two coins in the can. He's put out the bar.
+?if e_twenty
+-> sun_twenty
+?elif e_boat
+-> sun_boat
+?elif e_price
+-> sun_price
+?end
+-> sun_leave
+
+# sun_light
+It's Sunday. It's four o'clock.
+I know. I've been up all night. There was a lighthouse, and two thousand people, and my father. But it's Sunday.
+@go 8.2
+@show marlou
+marlou: Hey.
+me/smile: Hey.
+It isn't very quiet in here today. I don't know who told them.
+@hide
+@npc bibo 5.6 -1 crouch -1.2
+@npc kenji 14.3 -1 sit -2.0
+?if met_imak
+@npc imak 2.9 -1 idle -1.6
+?end
+@cam 5.2 6.4 1.45 1.3
+_"This bench,"_ says somebody underneath it, _"is FOUR MILLIMETERS off."_
+?if met_imak
+Kuya Imak's standing in front of the can. He's holding a card.
+imak/worry: Excuse me. Where does it go in?
+He's talking to the can.
+@hide
+?end
+@cam 13.4 5.4 1.5 1.3
+Daniel's come to train. He says that he's warming up. He's been warming up since three, with his eyes closed.
+@cam
+@npc bibo 6.2 1 idle -1.5
+@show bibo
+bibo/think: One. Two. Three.
+He stops. He's looking at the mirror. He turns around.
+bibo/shock: ...Four.
+@show marlou
+Nobody's ever counted him before. He looks at the floor. I don't think that a floor's ever made anybody so happy.
+@hide
+@wait 500
+@sfx knock
+@wait 1100
+Somebody's knocking. There isn't any door. He's knocking on the wall next to it.
+@npc pa 1.3 1 idle 0
+@walk pa 4.4
+@cam 5.4 8.0 1.6
+@wait 1500
+He looks at the paint cans. He looks at the fan. He puts out one hand, and he lets it blow on that, for a while.
+Then he sees the old board on the wall. _TWO CANS. 212 STEPS. NO REST. E.C., 1998._
+@walk pa 6.9
+@wait 1300
+@show pa
+pa: ...They kept it.
+@show marlou
+marlou/think: Bad form.
+It gets very quiet. Even the fan's listening.
+marlou: You should have rested.
+@music theme
+My father looks at him for a long time. In twenty-seven years, I don't think that anybody's ever told him that.
+@show pa
+pa: Yes. I should have.
+He takes off his watch. He puts it in his pocket. And then he goes and stands at one end of the bar.
+@turn hero -1
+me/smile: It isn't a one-man lift, Pa.
+pa: No.
+@hide
+@lift on
+Two cans. That's one each.
+Marlou's in the middle, with two fingers under it. He's looking at the wall.
+@show marlou
+marlou/smile: Isa pa.
+@hide
+@lift up
+@wait 900
+@sfx cheer
+@wait 2200
+-> sun_end
+
+# sun_twenty
+@hide
+We do three sets of ten. The tower's still standing. There's a man in jail, and a lot of people have shaken my hand.
+@show marlou
+me/worry: I don't think that we got all of it.
+He wipes down the bar. He thinks about it.
+marlou/think: You did nine.
+me/side: I did ten. I counted.
+marlou: There's one left.
+He isn't looking at the bar. He's looking at me.
+I think about an old woman at a window, with her feet on a biscuit tin. She said "yes" so quickly.
+me/sad: ...What time's the boat?
+marlou: Six.
+He's got the tickets in his sock.
+-> sun_end
+
+# sun_boat
+@hide
+I lift it. I put it down. I lift it. I don't get tired. I don't get anything.
+There's a man on each side of the crack in the mirror. I can't tell which one of them came up the stairs.
+@show marlou
+marlou: {name}.
+He never uses my name. He's never had to. There's only ever been the two of us in here.
+marlou/worry: Elbows in, {name}.
+I look at my elbows. I'd forgotten that I had any.
+He goes up to the glass, and he looks at one half of me, and then he looks at the other half. He takes his time, like somebody who's buying a melon.
+Then he puts two fingers on the left side.
+marlou: That one.
+@colorback
+I don't know how he knows. But I lean that way, a little. And it holds.
+-> sun_end
+
+# sun_price
+@hide
+I lift it. I lift it again. I lift it until I can't read the number anymore. There's still ink on my finger.
+@show marlou
+marlou: Okay.
+I don't stop.
+marlou/worry: That's enough.
+I've known him for my whole life. He's never said that before. He takes the bar out of my hands, and he uses all ten fingers.
+me/sad: I signed it, Marlou.
+He sits down on the floor. He thinks about that for longer than he's ever thought about anything.
+marlou/think: Is it heavy?
+me/sad: ...Yes.
+marlou: Then we'll need more people.
+He's already got his phone out.
+-> sun_end
+
+# sun_leave
+@hide
+We do three sets. I do ten, and ten, and nine. I put it down.
+@show marlou
+marlou: Isa pa.
+me/tired: I'm done.
+marlou/think: You left one.
+I look at the bar. I look at him. He isn't talking about the bar.
+me/sad: It isn't my town, Marlou.
+He nods. He folds up his towel. Then he puts his hand in his bag, and he takes out some tickets.
+me/worry: Why are there four?
+marlou/smile: Bibo counted.
+-> sun_end
+
+# sun_end
+@wait 900
+@hide
+@set sunday_done
+@fade black
+@lift off
+?if e_light
+@end light
+?elif e_twenty
+@end twenty
+?elif e_boat
+@end boat
+?elif e_price
+@end price
+?end
+@end leave
 </script>
 <script>
 /* The website version: it can be installed like an app, and an installed game also plays without a connection. */
@@ -5316,14 +5850,14 @@ c+=texture(tD,p).rgb*uBloom;c=pow(max(c*uGainC+uLift*(1.-c),0.),uGamma);float l=
   async function place(n) {
     if (PL[n]) { lru = lru.filter(a => a !== n).concat(n); return PL[n]; }
     const pr = (async () => {
-      const [J, a, m, l] = await Promise.all([again(() => fetch(`g-aebd3f16/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); })), img(`g-aebd3f16/${n}_a.webp`), img(`g-aebd3f16/${n}_m.webp`), img(`g-aebd3f16/${n}_l.webp`)]); const q = await gunzip(unb(J.q)); const D = { n, J, A: tex(a), M: tex(m), L: tex(l), pb: unb(J.p), vb: gl.createBuffer(), va: gl.createVertexArray(), ch: [] };
+      const [J, a, m, l] = await Promise.all([again(() => fetch(`g-d04c5c52/${n}.json`).then(r => { if (!r.ok) throw new Error(n); return r.json(); })), img(`g-d04c5c52/${n}_a.webp`), img(`g-d04c5c52/${n}_m.webp`), img(`g-d04c5c52/${n}_l.webp`)]); const q = await gunzip(unb(J.q)); const D = { n, J, A: tex(a), M: tex(m), L: tex(l), pb: unb(J.p), vb: gl.createBuffer(), va: gl.createVertexArray(), ch: [] };
       gl.bindVertexArray(D.va); gl.bindBuffer(gl.ARRAY_BUFFER, D.vb); gl.bufferData(gl.ARRAY_BUFFER, q, gl.STATIC_DRAW); D.dv = new DataView(q.buffer, q.byteOffset, q.byteLength); // records are sorted by x: cut into chunks for culling
       let i0 = 0, lo = 1e9, hi = -1e9; for (let i = 0; i < J.n; i++) { const o = i * 38, x = D.dv.getInt16(o, true) / 250, u = D.dv.getInt16(o + 6, true) / 250, v = D.dv.getInt16(o + 12, true) / 250, z = D.dv.getInt16(o + 4, true) / 250; const a0 = Math.min(x, x + u, x + v, x + u + v), a1 = Math.max(x, x + u, x + v, x + u + v); lo = Math.min(lo, a0); hi = Math.max(hi, a1); if (i - i0 > 420 || i === J.n - 1) { D.ch.push([i0, i - i0 + 1, lo, hi]); i0 = i + 1; lo = 1e9; hi = -1e9; } }
       D.water = false; for (let i = 0; i < J.n; i++) if (D.dv.getUint16(i * 38 + 34, true) & 512) { D.water = true; break; } gl.bindVertexArray(null); return D;
     })(); PL[n] = pr; pr.catch(() => delete PL[n]); const D = PL[n] = await pr; lru.push(n); while (lru.length > 4) { const k = lru.shift(), d = PL[k]; if (k === cur.n || !d.A) { lru.push(k); break; } gl.deleteTexture(d.A); gl.deleteTexture(d.M); gl.deleteTexture(d.L); gl.deleteBuffer(d.vb); gl.deleteVertexArray(d.va); delete PL[k]; } return D;
   }
-  const SKY = {}; const sky = n => SKY[n] || (SKY[n] = img(`g-aebd3f16/sky_${n}.webp`).then(i => ({ t: tex(i), w: i.naturalWidth, h: i.naturalHeight })));
-  const SHE = {}; const sheet = n => { const s = SHE[n]; if (s) { s.at = time; return s; } return SHE[n] = Promise.all([img(`g-aebd3f16/${n}.webp`), img(`g-aebd3f16/${n}_n.webp`)]).then(([a, b]) => { SHE[n] = { a: tex(a, 'a'), n: tex(b), w: a.naturalWidth, h: a.naturalHeight, at: time }; tidy(); return SHE[n]; }, () => { delete SHE[n]; return {}; }); };
+  const SKY = {}; const sky = n => SKY[n] || (SKY[n] = img(`g-d04c5c52/sky_${n}.webp`).then(i => ({ t: tex(i), w: i.naturalWidth, h: i.naturalHeight })));
+  const SHE = {}; const sheet = n => { const s = SHE[n]; if (s) { s.at = time; return s; } return SHE[n] = Promise.all([img(`g-d04c5c52/${n}.webp`), img(`g-d04c5c52/${n}_n.webp`)]).then(([a, b]) => { SHE[n] = { a: tex(a, 'a'), n: tex(b), w: a.naturalWidth, h: a.naturalHeight, at: time }; tidy(); return SHE[n]; }, () => { delete SHE[n]; return {}; }); };
   function tidy() { const L = Object.keys(SHE).filter(k => SHE[k].a && SHE[k].w * SHE[k].h > 4e5 && k !== 'c_hero').sort((a, b) => SHE[a].at - SHE[b].at); while (L.length > 22) { const k = L.shift(), s = SHE[k]; if (time - s.at < 6) break; gl.deleteTexture(s.a); gl.deleteTexture(s.n); delete SHE[k]; } } // people nobody has seen for a while give their memory back
   /* ----- frame targets ----- */
   let W = 2, H = 2, q = 1, T = {}; const mk = (w, h, z, ms) => { const f = gl.createFramebuffer(), t = { f, w, h }; gl.bindFramebuffer(gl.FRAMEBUFFER, f); if (ms) { t.c = gl.createRenderbuffer(); gl.bindRenderbuffer(gl.RENDERBUFFER, t.c); gl.renderbufferStorageMultisample(gl.RENDERBUFFER, ms, gl.RGBA8, w, h); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.RENDERBUFFER, t.c); } else { t.t = tex(null, 0, w, h); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t.t, 0); } if (z) { t.z = gl.createRenderbuffer(); gl.bindRenderbuffer(gl.RENDERBUFFER, t.z); ms ? gl.renderbufferStorageMultisample(gl.RENDERBUFFER, ms, gl.DEPTH_COMPONENT24, w, h) : gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, w, h); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, t.z); } return t; };
@@ -5398,9 +5932,9 @@ const World = (() => {
   const G = Gfx, C = G.cur, cam = G.cam, A = {}, S = { place: '', set: '', mode: 'off', lane: [0, 10], beam: 0, rain: 0, fade: 1, fadeTo: 1, fadeV: 2, fadeC: [0, 0, 0], shake: 0, k: 1, glass: -1, t: 0, talkers: [], old: 0, oldTo: 0, white: 0, lampK: 1, lampTo: 1, dawnK: 0 };
   let CH = null; const T = { x: 0, z: 9.7, y: 1.9, ty: 1.9, dx: 0, auto: true, sp: 2.2 }, held = { l: 0, r: 0, to: null, run: 0 };
   const PL = { // how each place is framed, and where the light comes in
-    daan1: { z: 6, y: 2.1 }, lagim: { z: 7.4, y: 1.5, ty: 1.55, edge: [-1, 38], in: 1 }, tsu: { z: 7.7, y: 1.75, ty: 1.8, in: 1 }, perya: { z: 12.6, y: 2.45, ty: 3.05, wide: [[48.5, 9.5, 17.6, 3.0, 4.35], [61, 7.5, 14.6, 2.7, 3.7], [36.6, 5.5, 12.9, 2.45, 3.1], [3.5, 6, 13.2, 2.5, 3.35], [75.6, 4.6, 13.8, 2.6, 3.6]] }, home: { z: 7.4, y: 1.38, edge: [-.3, 14.4] }, pier: { z: 11.0, y: 2.2, ty: 2.3 }, town: { z: 11.2, y: 2.35 }, hiway: { z: 11.2, y: 2.35 }, plaza: { z: 12.2, y: 2.4, ty: 2.95 }, court: { z: 11.8, y: 2.4, ty: 2.7, wet: .55, roof: 1, near: [2.6, .9, 1] }, hill: { z: 11.6, y: 2.5, ty: 2.75 }, house: { z: 8.4, y: 1.52, edge: [-5.6, 20.1], sh: { day: [[6.75, 8.35, 2.4, .95, -2.5, -.44, -.66], [17.1, 18.3, 2.2, 1.0, -2.5, -.44, -.66]] } }, shed: { z: 9.0, y: 1.75 }, dark: { z: 7.4, y: 1.45, edge: [0, 8.2] }, cafe: { z: 8.4, y: 1.55, edge: [0, 14], in: 1, wet: .30, sh: { day: [[2.6, 6.2, 2.4, .95, -3.5, -.36, -.52]] } }, church: { z: 9.2, y: 2.0, ty: 2.35, edge: [0, 26], in: 1, wet: .5, sh: { day: [[6.4, 7.8, 5.3, 2.5, -7.1, -.30, -.60, [1, .62, .42]], [10.6, 12.0, 5.3, 2.5, -7.1, -.30, -.60, [.62, .80, 1]], [14.8, 16.2, 5.3, 2.5, -7.1, -.30, -.60, [1, .86, .5]]] } }, chapel: { z: 8.4, y: 1.8, edge: [0, 15], in: 1, sh: { day: [[1.75, 2.85, 3.4, 1.1, -4.3, -.34, -.62], [4.35, 5.45, 3.4, 1.1, -4.3, -.34, -.62], [6.95, 8.05, 3.4, 1.1, -4.3, -.34, -.62]], dusk: [[1.75, 2.85, 3.4, 1.1, -4.3, -.5, -.22], [4.35, 5.45, 3.4, 1.1, -4.3, -.5, -.22], [6.95, 8.05, 3.4, 1.1, -4.3, -.5, -.22]] } }, radio: { z: 7.6, y: 1.45, edge: [-.2, 9.2] }, lens: { z: 8.4, y: 1.62, edge: [-3.6, 4], sh: { dusk: [[-3.0, -1.9, 3.0, .8, -2.4, -.2, -.28], [1.3, 2.2, 3.0, .8, -2.4, -.2, -.28]] } }, beach: { z: 11.2, y: 2.3 }, point: { z: 11.4, y: 2.35, ty: 2.5 }, boat: { z: 8.2, y: 1.1, pad: 3 }, isle: { z: 44, y: 33, map: 1 }
+    daan1: { z: 6, y: 2.1 }, lagim: { z: 7.4, y: 1.5, ty: 1.55, edge: [-1, 38], in: 1 }, tsu: { z: 7.7, y: 1.75, ty: 1.8, in: 1 }, perya: { z: 12.6, y: 2.45, ty: 3.05, wide: [[48.5, 9.5, 17.6, 3.0, 4.35], [61, 7.5, 14.6, 2.7, 3.7], [36.6, 5.5, 12.9, 2.45, 3.1], [3.5, 6, 13.2, 2.5, 3.35], [75.6, 4.6, 13.8, 2.6, 3.6]] }, home: { z: 7.4, y: 1.38, edge: [-.3, 14.4] }, pier: { z: 11.0, y: 2.2, ty: 2.3 }, town: { z: 11.2, y: 2.35 }, hiway: { z: 11.2, y: 2.35 }, plaza: { z: 12.2, y: 2.4, ty: 2.95 }, court: { z: 11.8, y: 2.4, ty: 2.7, wet: .55, roof: 1, near: [2.6, .9, 1] }, hill: { z: 11.6, y: 2.5, ty: 2.75 }, house: { z: 8.4, y: 1.52, edge: [-5.6, 20.1], sh: { day: [[6.75, 8.35, 2.4, .95, -2.5, -.44, -.66], [17.1, 18.3, 2.2, 1.0, -2.5, -.44, -.66]] } }, shed: { z: 9.0, y: 1.75 }, dark: { z: 7.4, y: 1.45, edge: [0, 8.2] }, cafe: { z: 8.4, y: 1.55, edge: [0, 14], in: 1, wet: .30, sh: { day: [[2.6, 6.2, 2.4, .95, -3.5, -.36, -.52]] } }, gym: { z: 8.4, y: 1.55, edge: [0, 15], in: 1, sh: { day: [[3.3, 5.7, 2.68, 1.55, -3.5, -.30, -.52], [13.3, 14.55, 2.68, 1.55, -3.5, -.30, -.52]], gold: [[3.3, 5.7, 2.68, 1.55, -3.5, -.42, -.40, [1, .62, .30]], [13.3, 14.55, 2.68, 1.55, -3.5, -.42, -.40, [1, .62, .30]]] } }, church: { z: 9.2, y: 2.0, ty: 2.35, edge: [0, 26], in: 1, wet: .5, sh: { day: [[6.4, 7.8, 5.3, 2.5, -7.1, -.30, -.60, [1, .62, .42]], [10.6, 12.0, 5.3, 2.5, -7.1, -.30, -.60, [.62, .80, 1]], [14.8, 16.2, 5.3, 2.5, -7.1, -.30, -.60, [1, .86, .5]]] } }, chapel: { z: 8.4, y: 1.8, edge: [0, 15], in: 1, sh: { day: [[1.75, 2.85, 3.4, 1.1, -4.3, -.34, -.62], [4.35, 5.45, 3.4, 1.1, -4.3, -.34, -.62], [6.95, 8.05, 3.4, 1.1, -4.3, -.34, -.62]], dusk: [[1.75, 2.85, 3.4, 1.1, -4.3, -.5, -.22], [4.35, 5.45, 3.4, 1.1, -4.3, -.5, -.22], [6.95, 8.05, 3.4, 1.1, -4.3, -.5, -.22]] } }, radio: { z: 7.6, y: 1.45, edge: [-.2, 9.2] }, lens: { z: 8.4, y: 1.62, edge: [-3.6, 4], sh: { dusk: [[-3.0, -1.9, 3.0, .8, -2.4, -.2, -.28], [1.3, 2.2, 3.0, .8, -2.4, -.2, -.28]] } }, beach: { z: 11.2, y: 2.3 }, point: { z: 11.4, y: 2.35, ty: 2.5 }, boat: { z: 8.2, y: 1.1, pad: 3 }, isle: { z: 44, y: 33, map: 1 }
   };
-  async function chars() { for (let k = 0; !CH; k++) try { CH = await fetch('g-aebd3f16/chars.json').then(r => r.json()); } catch (e) { if (k > 6) throw e; await sleep(600 * (k + 1)); } return CH; }
+  async function chars() { for (let k = 0; !CH; k++) try { CH = await fetch('g-d04c5c52/chars.json').then(r => r.json()); } catch (e) { if (k > 6) throw e; await sleep(600 * (k + 1)); } return CH; }
   const sheetOf = id => A[id].sheet;
   function put(id, o = {}) { const a = A[id] || (A[id] = { id, x: 0, y: 0, z: 0, dir: 1, an: 'idle', t0: S.t, mood: 'neutral', talk: 0, al: 1, bl: 2 + Math.random() * 3, base: 'idle' }); a.sheet = o.sheet || a.sheet || id; Object.assign(a, o); if (o.an) { a.base = o.an; a.t0 = S.t - Math.random(); } if (!TEST) G.sheet('c_' + a.sheet); return a; }
   const drop = id => { delete A[id]; }, clear = (keep = []) => { for (const k in A) if (!keep.includes(k)) delete A[k]; Car.off(); };
@@ -5409,10 +5943,10 @@ const World = (() => {
   function look(t, X, keepSky) { const L = LOOK[t]; for (const k in L) if (k !== 'sky') C[k] = L[k]; C.wet = L.wet || 0; C.wind = L.wind || 1; C.amp = L.amp || 1; C.cloud = 0; if (X) { C.ex = L.ex * X[0]; C.lamp = X[1]; } S.lampBase = C.lamp; return L; }
   async function enter(p, t, o = {}) { // put a place on stage in a given light
     if (TEST) { S.place = p; S.set = t; S.lane = [-9, 70]; S.pl = PL[p]; return; }
-    const base = t === 'gold' ? 'day' : t, slow = setTimeout(() => $('#busy').className = 'on', 700); await chars(); const D = await G.place(p), J = D.J, i = Math.max(0, J.sets.indexOf(base)), id = J.sets[i], L = LOOK[t] || LOOK[id]; const sky = L.sky ? await G.sky(L.sky) : null; clearTimeout(slow); $('#busy').className = ''; S.place = p; S.set = t; cam.fov = 30; S.focZ = 0; S.play = null; C.D = D; C.n = p; C.w = [0, 0, 0, 0]; C.w[i] = 1; look(LOOK[t] ? t : id, (J.ex || {})[id]); if (t === 'gold' && J.ex) C.ex *= 1.4; C.skyA = sky; C.skyR = 1; C.skyV = [o.sky ?? .5, .25, 1.05, 1.26]; C.mirY = J.mir === undefined ? (p === 'pier' ? -1.1 : p === 'court' ? .02 : 0) : J.mir; if (p === 'isle') { C.mirY = 0; C.skyV[2] = 0; C.fog = [...C.fog.slice(0, 3), .0009]; C.amp = .16; C.ws = 3; C.sunC = [0, 0, 0]; C.dof = 0; C.vig = .18; } else { C.dof = 1; C.ws = 1; C.vig = .30; }
+    const base = t === 'gold' ? 'day' : t, slow = setTimeout(() => $('#busy').className = 'on', 700); await chars(); const D = await G.place(p), J = D.J, own = t === 'gold' && J.sets.includes('gold'), i = Math.max(0, J.sets.indexOf(own ? 'gold' : base)), id = J.sets[i], L = LOOK[t] || LOOK[id]; const sky = L.sky ? await G.sky(L.sky) : null; clearTimeout(slow); $('#busy').className = ''; S.place = p; S.set = t; cam.fov = 30; S.focZ = 0; S.play = null; C.D = D; C.n = p; C.w = [0, 0, 0, 0]; C.w[i] = 1; look(LOOK[t] ? t : id, (J.ex || {})[id]); if (t === 'gold' && J.ex && !own) C.ex *= 1.4; C.skyA = sky; C.skyR = 1; C.skyV = [o.sky ?? .5, .25, 1.05, 1.26]; C.mirY = J.mir === undefined ? (p === 'pier' ? -1.1 : p === 'court' ? .02 : 0) : J.mir; if (p === 'isle') { C.mirY = 0; C.skyV[2] = 0; C.fog = [...C.fog.slice(0, 3), .0009]; C.amp = .16; C.ws = 3; C.sunC = [0, 0, 0]; C.dof = 0; C.vig = .18; } else { C.dof = 1; C.ws = 1; C.vig = .30; }
     S.lane = [J.lane[0], J.lane[1]]; const pl = S.pl = PL[p], indoor = pl.in || INSIDE.includes(p); if (pl.wet) C.wet = Math.max(C.wet && !indoor ? C.wet : 0, pl.wet); C.near = pl.near || (indoor || pl.map ? [99, 0, 1] : [2.6, .22, .42]); C.cloud = !indoor && !pl.roof && (t === 'day' || t === 'gold') ? (pl.map ? .16 : .24) : 0; T.auto = true; S.at = S.t; S.rain = Stage.st.rainTo = t === 'storm' || t === 'stormn' ? 1 : 0; S.glass = -1; S.motes = [...Array(p === 'isle' ? 0 : 46)].map(() => [Math.random(), Math.random(), Math.random(), Math.random()]); life(p, t); T.snap = 1;
   }
-  const INSIDE = ['home', 'house', 'dark', 'radio', 'lens', 'cafe', 'church', 'chapel'];
+  const INSIDE = ['home', 'house', 'dark', 'radio', 'lens', 'cafe', 'gym', 'church', 'chapel'];
   /* ----- small life: dogs, cats, hens, birds, butterflies, falling leaves ----- */
   let CR = []; const rnd = (a = 1, b = 0) => b + Math.random() * (a - b);
   function sprite(n, an, x, y, z, dir, t, o) { const J = CH && CH[n]; if (!J) return; const sh = G.sheet('c_' + n); if (!sh.a) return; const q = J.an[an] || J.an.idle, f = J.fr[q[2][Math.floor(Math.max(0, t) * q[1]) % q[2].length]], a = { sh, ppm: J.k || 50, x, y, z, r: f, ox: dir < 0 ? 1 - f[4] / f[2] : f[4] / f[2], oy: f[5], dir, shad: 0 }; G.actors.push(o ? Object.assign(a, o) : a); return a; }
@@ -5479,6 +6013,8 @@ const World = (() => {
       if (f.length > 8 && a.an === 'plight') { const lx = a.x + f[8] * d, ly = a.y + f[9], lz = a.z + .1; G.glow(lx, ly, lz, .9, [.55, .75, 1], .55); G.glow(lx, ly, lz + .01, .20, [.95, .98, 1], 1); if (G.dl.length < 4) G.dl.push({ x: lx - .5, y: ly, z: lz + .6, r: 4, c: [.7, .85, 1], i: .8 }); } else if (f.length > 8) { const lx = a.x + f[8] * d, ly = a.y + f[9], lz = a.z + .2; G.glow(lx, ly + .06, lz, a.an === 'candle' ? .55 : .7, [1, .58, .22], .85 * fl); G.glow(lx, ly + .06, lz + .01, .12, [1, .95, .7], fl); if (G.dl.length < 4 && (id === 'hero' || a.an === 'lantern')) G.dl.push({ x: lx + .35 * d, y: ly, z: lz + .5, r: 5, c: [1, .62, .30], i: (S.place === 'shed' ? .55 : 1.15) + .12 * Math.sin(S.t * 11) }); }
     }
   }
+  const MIRROR = { gym: -3.6 }; // where the glass is
+  function reflections() { const m = MIRROR[S.place]; if (m === undefined || !CH) return; for (const id in A) { const a = A[id]; if (a.al < .02 || a.x < 3 || a.x > 14.6) continue; const J = CH[a.sheet], b = J && J.an[a.an + '_b'] ? a.an + '_b' : J && J.an.back ? 'back' : ''; if (!b) continue; const mv = a.an === 'walk' || a.an === 'run', y = a.y + (mv ? Math.abs(Math.sin((S.t - a.t0) * 7.2)) * .022 : 0); person(a.sheet, b, a.x, y, 2 * m - a.z, a.dir, S.t - a.t0, { al: a.al, lit: a.lit, rot: mv ? Math.sin((S.t - a.t0) * 7.2) * .012 : 0 }); } }
   // moonlight on the faces, so nobody is lost in the dark
   const fill = () => { const ins = (S.place === 'house' && A.hero && A.hero.x > 4.2) || S.pl.in, n = S.pl.in ? (S.set === 'night' ? .35 : .55) : ins ? (S.set === 'night' ? 0 : S.set === 'storm' ? .5 : .95) : S.set === 'night' ? .55 : S.set === 'stormn' ? .45 : 0, h = A.hero; if (!n || !h || S.pl.map || ['home', 'radio', 'dark', 'lens'].includes(S.place)) return; const o = S.talkers.map(i => A[i]).filter(Boolean), x = o.length ? o.reduce((a, q) => a + q.x, 0) / o.length : h.x; if (S.place === 'boat') G.dl.push({ x: 1.7, y: 1.15, z: .7, r: 5, c: [1, .62, .3], i: 1.5 + .12 * Math.sin(S.t * 9) }); if (G.dl.length < 4) G.dl.push({ x, y: 2.1, z: 2.4, r: 5.5, c: ins ? [1, .86, .7] : [.55, .68, 1], i: n }); };
   const extra = () => { if (S.place === 'town' && val0('day') > 1 && cam.x > 52) { const n = clamp((C.lamp - .2) * 1.6); sprite('psign', 'idle', 65.0, 0, -1.25, 1, 0, { shad: 1, bw: 1.2, bd: .25, lit: [.34 * n, .27 * n, .18 * n] }); if (n > .2) for (let i = 0; i < 12; i++) G.glow(65.0 + (-40 + i * 7) / 50, 2.07 + Math.abs(i - 5.5) * .007, -1.2, .34, [[1, .74, .36], [.4, .95, .86], [1, .52, .62], [1, .93, .78]][i % 4], (i + Math.floor(S.t * 4)) % 3 ? .9 : .35); } if (S.place === 'point' && A.crowd0 && S.set === 'stormn') for (const [o, z] of [[-3.4, .9], [-1, -.9], [1.5, .9], [3.9, -.8]]) if (G.dl.length < 4) G.dl.push({ x: cam.x + o, y: 1.05, z, r: 4.6, c: [1, .56, .22], i: 1.15 + .1 * Math.sin(S.t * 8 + o) }); if (S.place === 'lens' && S.set === 'stormn' && A.hero) G.dl.push({ x: A.hero.x - .4, y: 1.5, z: 1.9, r: 4.2, c: [1, .68, .38], i: .62 }); if (S.place === 'lens' && S.beam > .02) { const b = S.beam * (.94 + .06 * Math.sin(S.t * 17)); G.glow(.1, 1.62, -.1, 2.6, [1, .78, .42], b); G.glow(.1, 1.62, .1, .9, [1, .98, .86], b); G.dl.push({ x: .1, y: 1.6, z: 1.1, r: 9, c: [1, .78, .45], i: 3.4 * b }); } };
@@ -5489,7 +6025,7 @@ const World = (() => {
     const day = S.set === 'day' || S.set === 'gold', inside = INSIDE.includes(S.place); // dust, fireflies, rain, birds
     if (!CALM) for (const m of S.motes || []) { const w = 13, x = cam.x + ((m[0] * w * 2 + t * (.05 + m[3] * .12) * (inside ? 1 : 3)) % (w * 2)) - w; if (S.rain) break; if (inside) G.dot(x, .3 + m[1] * 2.4 + Math.sin(t * .4 + m[2] * 9) * .12, -2 + m[2] * 3.6, .006 + .005 * m[3], [1, .86, .62], .12 * Math.max(0, Math.sin(t * .5 + m[3] * 20)), 2); else if (!day && S.set !== 'dawn' && ['point', 'beach', 'house', 'hiway', 'hill'].includes(S.place)) { if (m[3] < .45) { const a = Math.max(0, Math.sin(t * 1.3 + m[3] * 40)); G.glow(x, .4 + m[1] * 1.6 + Math.sin(t + m[2] * 9) * .2, -3 + m[2] * 3, .11, [.75, 1, .35], a * .8); } } else if (m[3] < .55) G.dot(x, .4 + m[1] * 3.4, -3 + m[2] * 5, .008, [1, .9, .7], .16 * m[2], 2); }
     if (S.rain && !inside && !map) { const n = CALM ? 40 : 150; for (let i = 0; i < n; i++) { const a = (i * .6180339) % 1, z = -5 + ((i * .37) % 1) * 11, x = cam.x + (a - .5) * 24 + ((t * -2.2 + i) % 2), y = 7.5 - ((t * (11 + (i % 5)) + i * 3.7) % 8.4); G.shaft([x, y, z], [x + .012, y, z], [x - .12, y - .55, z], [x - .108, y - .55, z], [.55, .68, .82], .02, .30 * (S.set === 'stormn' ? .7 : 1)); } for (let i = 0; i < 26; i++) { const q = (t * 3 + i * .37) % 1, x = cam.x + ((i * 7.31) % 16) - 8 + Math.floor(t * 3 + i * .37) % 5 * .7, z = -2 + (i * 1.7) % 4.4; G.dot(x, .02 + q * .05, z, .012 + q * .02, [.5, .6, .7], .5 * (1 - q), 2); } }
-    const sh = p.sh && p.sh[S.set === 'gold' ? 'day' : S.set]; if (sh) for (const [x0, x1, y1, y0, z, dx, dy, cl] of sh) for (let i = 0; i < 4; i++) { const w = (x1 - x0) / 4, a = x0 + w * i, k = 3.4; G.shaft([a, y1, z], [a + w * .92, y1, z], [a + dx * k, y1 + dy * k, z + k], [a + w * .92 + dx * k, y1 + dy * k, z + k], cl || (S.set === 'dusk' ? [1, .5, .25] : [1, .88, .66]), cl ? .10 : .075, 0); G.shaft([a, y0, z], [a + w * .92, y0, z], [a + dx * k * .7, y0 + dy * k * .4, z + k * .7], [a + w * .92 + dx * k * .7, y0 + dy * k * .4, z + k * .7], cl || [1, .8, .55], .05, 0); }
+    const sh = p.sh && (p.sh[S.set] || (S.set === 'gold' && p.sh.day)); if (sh) for (const [x0, x1, y1, y0, z, dx, dy, cl] of sh) for (let i = 0; i < 4; i++) { const w = (x1 - x0) / 4, a = x0 + w * i, k = 3.4; G.shaft([a, y1, z], [a + w * .92, y1, z], [a + dx * k, y1 + dy * k, z + k], [a + w * .92 + dx * k, y1 + dy * k, z + k], cl || (S.set === 'dusk' ? [1, .5, .25] : [1, .88, .66]), cl ? .10 : .075, 0); G.shaft([a, y0, z], [a + w * .92, y0, z], [a + dx * k * .7, y0 + dy * k * .4, z + k * .7], [a + w * .92 + dx * k * .7, y0 + dy * k * .4, z + k * .7], cl || [1, .8, .55], .05, 0); }
     S.beam = lerp(S.beam, Math.max(Stage.st.beamTo, Stage.st.lampHold), 1 - Math.exp(-dt * (Stage.st.lampHold ? 30 : 5))); const B = J.beam; if (B && S.beam > .02) { const sig = S.sig ? Math.max(.06, S.sig(t)) : 1, a = t * .9, b = S.beam * sig, L = map ? 26 : 70; G.glow(B[0], B[1], B[2] + (map ? .4 : 1.4), map ? 1.6 : 4.2, [1, .80, .46], b * (map ? 1 : .8)); G.glow(B[0], B[1], B[2] + (map ? .5 : 1.5), map ? .7 : 1.5, [1, .98, .86], b); for (const o of [0, Math.PI]) { const q = a + o, c = Math.cos(q), s = Math.sin(q) * .55, w = map ? 1.5 : 3.2, x = B[0] + c * L, z = B[2] + s * L, y = B[1] + (map ? .4 : 1.5); G.shaft([B[0], B[1] + .12, B[2]], [B[0], B[1] - .12, B[2]], [x, y + w, z], [x, y - w, z], [1, .82, .5], (map ? .62 : 1.15) * b, 0); if (!map) G.shaft([B[0], B[1] + .22, B[2]], [B[0], B[1] - .22, B[2]], [x, y + w * 2.1, z], [x, y - w * 2.1, z], [1, .74, .42], .34 * b, 0); } }
     if (S.place === 'point' && S.sea > 0 && val0('shore')) { S.lowK = Math.min(1, (S.lowK || 0) + dt / 7); for (let i = 0; i < 27; i++) { const q = Math.abs(i - 13) / 13; if (S.lowK < q * .92) continue; const xx = 31 + (i - 13) * 3.1 + Math.sin(i * 2.4) * .7, zz = -33 - 5 * Math.cos((i - 13) * .2) - (i % 2) * 1.4, w = .82 + .18 * Math.sin(t * 5 + i * 1.9); if (Math.abs(xx - 31) < 5.2) continue; G.glow(xx, .75, zz, 4.2, [1, .56, .18], .62 * w); G.glow(xx, .75, zz, 1.25, [1, .90, .62], w); for (let q = 1; q < 4; q++) G.glow(xx, .75 - q * .62, zz + .6 * q, 1.5 - q * .25, [1, .55, .2], (.42 - q * .1) * w); } } else S.lowK = 0;
     if (S.sea > 0 && S.place === 'point') { S.seaK = Math.min(1, (S.seaK || 0) + dt / 9); const sg = [[0, .16], [.34, .5], [.68, 1.3]]; for (let i = 0; i < 26; i++) { if (S.seaK * 26 < i) break; const a = (i * .6180339 + .13) % 1, b2 = (i * .414 + .3) % 1, u = (t * .62 + i * .37) % 1 * 2.4, on = sg.some(([p0, p1]) => u >= p0 && u < p1) ? 1 : .12; const zz = -62 - b2 * b2 * 170, xx = 31 + (a - .5) * (44 - zz) * 1.12, rr = (44 - zz) / 40; if (Math.abs(xx - 31) < 3.2 * rr) continue; G.glow(xx, .6, zz, 1.7 * rr, [1, .62, .26], on); G.glow(xx, .6, zz, .55 * rr, [1, .95, .78], on); G.glow(xx, -.5 * rr, zz + 2, .5 * rr, [1, .55, .22], on * .35); } } else S.seaK = 0;
@@ -5499,7 +6035,7 @@ const World = (() => {
   let last = 0; function frame(now) {
     if (!G.ok) return; requestAnimationFrame(frame); if (document.hidden) return; const ms = now - last; if (ms < 7) return; last = now; const dt = Math.min(.05, ms / 1000) * (window.__fast || 1); if (!C.D) return; if (S.hold) return; quality(Math.min(80, ms));
     S.play && S.play.step && S.play.step(dt); step(dt); camera(dt); S.fade = Math.abs(S.fadeTo - S.fade) < dt * S.fadeV ? S.fadeTo : S.fade + Math.sign(S.fadeTo - S.fade) * dt * S.fadeV; S.old = lerp(S.old, S.oldTo, 1 - Math.exp(-dt * 1.4)); Stage.st.white *= Math.exp(-dt * 3.2); Stage.st.pulse *= Math.exp(-dt * 3); C.old = S.old; S.lampK = lerp(S.lampK, S.lampTo, 1 - Math.exp(-dt * 2.4)); C.lamp = (S.lampBase ?? 1) * S.lampK; const w = Stage.st.white; C.fade = w > .02 ? [1, 1, 1, Math.min(1, w)] : [...S.fadeC, ease(S.fade)]; C.vig = (S.pl.map ? .18 : .30) + Stage.st.pulse * .5 + S.old * .25; C.warp = Stage.st.pulse > .1 && !CALM ? Stage.st.pulse * 2 : 0;
-    people(); critters(dt); Car.draw(dt); (S.place === 'perya' || S.place === 'isle') && Fair.draw(dt); S.play && S.play.draw && S.play.draw(dt); extra(); fill(); air(dt); if (!kq) { const q = store.get('kq', 0); [kq, top] = q && q[0] > .3 ? q : [.78, 1]; if (top < 1) top = Math.min(1, top * 1.05); } const dpr = Math.min(3, devicePixelRatio || 1), k0 = clamp(1010 / View.h, 1, dpr); G.size(View.w, View.h, Math.max(.72, k0 * kq)); G.draw(S.t, View.w, View.h); S.after && S.after(dt);
+    people(); reflections(); critters(dt); Car.draw(dt); (S.place === 'perya' || S.place === 'isle') && Fair.draw(dt); S.place === 'gym' && Gym.draw(dt); S.play && S.play.draw && S.play.draw(dt); extra(); fill(); air(dt); if (!kq) { const q = store.get('kq', 0); [kq, top] = q && q[0] > .3 ? q : [.78, 1]; if (top < 1) top = Math.min(1, top * 1.05); } const dpr = Math.min(3, devicePixelRatio || 1), k0 = clamp(1010 / View.h, 1, dpr); G.size(View.w, View.h, Math.max(.72, k0 * kq)); G.draw(S.t, View.w, View.h); S.after && S.after(dt);
   }
   requestAnimationFrame(frame); G.back = async () => { glassS = null; if (!S.place) return; const L = LOOK[S.set] || LOOK.day, D = await G.place(S.place), sky = L.sky ? await G.sky(L.sky) : null; C.skyA = sky; C.skyB = null; C.D = D; };
   const fromScreen = px => cam.x + S.cdx + (px / View.w * 2 - 1) * Math.tan(cam.fov * Math.PI / 360) * (View.w / View.h) * cam.z;
@@ -5552,7 +6088,11 @@ const Fair = (() => {
   }
   function shelf() { // what stands in the booths when nobody's playing
     if (S.play || !vis(23, 12)) return; const n = night(), lit = [.10 + .30 * n, .09 + .24 * n, .07 + .15 * n], C = ['red', 'blue', 'green', 'must']; for (const x of [19.2, 20.4, 21.6]) spr('ftoy', 'gun', x, 1.04, -3.12, { ppm: 200, soft: 1, shad: 0, lit }); for (let i = 0; i < 5; i++) spr('toss', ['red', 'must', 'blue'][i % 3], 24.1 + i * .17, 1.03, -3.1, { shad: 0, lit }); for (const x of [24.8, 26.2]) for (let j = 0; j < 3; j++) for (let k = 0; k < 3 - j; k++) spr('can', C[(j + k + (x > 25 ? 1 : 0)) % 4], x + (k - (2 - j) / 2) * .29, 1.02 + .18 + j * .36, -4.7, { shad: 0, lit }); for (let i = 0; i < 9; i++) { const j = i % 3, u = ((i * .37 + S.t * [.05, -.07, .04][j]) % 1 + 1) % 1; spr('tgt', [['duck', 'duck', 'gold'], ['boat', 'fish', 'boat'], ['star', 'star', 'star']][j][i / 3 | 0], 18.4 + u * 3.8, .68 + j * .34, -4.66 - j * .28, { dir: [1, -1, 1][j], ppm: 150, shad: 0, lit, soft: 1, rot: Math.sin(S.t * 2 + i) * .05, sy: clamp(Math.min(u, 1 - u) * 14) }); } }
-  function draw(dt) { if (S.place === 'isle') return tiny(dt); if (S.place !== 'perya') return; step(dt); wheel(); tsub(); ship(); shelf(); rims(); near(); }
+  function tape() { // Bibo's got one end of it. Nobody asks who's got the other one
+    const b = A.bibo, m = A.marlou; if (!b || b.an !== 'clip' || b.al < .5 || S.play) return; const g = m && m.an === 'spot' ? [m.x + .45 * m.dir, 1.19, m.z + .05, .9] : val('met_marlou') ? null : [b.x + 3.4, 1.06, -7.4, .10]; if (!g) return; const x = b.x + .27 * b.dir, y = 1.20, z = b.z + .07, h = .014, c = [1, .76, .12];
+    G.shaft([x, y + h, z], [x, y - h, z], [g[0], g[1] + h, g[2]], [g[0], g[1] - h, g[2]], c, .9, g[3]);
+  }
+  function draw(dt) { if (S.place === 'isle') return tiny(dt); if (S.place !== 'perya') return; step(dt); wheel(); tape(); tsub(); ship(); shelf(); rims(); near(); }
   return Object.assign(F, { draw, step, hang, aboard, bob, night, HC, CC, spr, N, HO, reset() { Object.assign(F, { wt: .2, tt: .5, st: .5, half: 0, seats: null, hide: {}, mine: null, crew: null, a: undefined, still: 0, lt: 1, man: 0 }); }, open() { if (safe(() => fairOpen(), 1)) Object.assign(F, { lt: 1, crew: null, hide: {}, wt: .2, tt: .5, st: .5 }); else Object.assign(F, { wt: 0, wv: 0, tt: 0, tv: 0, st: 0, sa: 0, lt: 0, lit: 0, crew: [], hide: { riders: 1 } }); } });
 })();
 
@@ -5588,6 +6128,7 @@ const Snd = (() => {
     darkroom: (o, n, tm) => { n.push(O('sine', 60, G(.05, o))); n.push(O('sine', 120, G(.02, o))); tm.push([2300, () => burst({ f: 900 + Math.random() * 500, f2: 1700, d: .07, v: .05, to: o })]); },
     storm: (o, n, tm) => { const g = G(.20, o); n.push(N(F('bandpass', 1900, .4, F('lowpass', 4600, .5, g)))); const b = G(.30, o); n.push(N(F('lowpass', 380, .5, b))); lfo(b.gain, .08, .14, n); tm.push([9000, () => { if (Math.random() < .75) thunder(o); }]); },
     road: (o, n, tm) => { AMB.birds(G(.8, o), n, tm); for (const [f, r, v] of [[5200, 17, .010], [4700, 11, .008]]) { const g = G(0, o), s = G(v, g); n.push(O('sine', f, s)); lfo(g.gain, r, .5, n); } tm.push([8600, () => { if (Math.random() < .55) { const t = ctx.currentTime, g = G(0, o); g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(.34, t + 1.7); g.gain.linearRampToValueAtTime(.0001, t + 4); const b = F('lowpass', 420, .8, g), z = N(b, .7), e = ctx.createOscillator(); b.frequency.linearRampToValueAtTime(240, t + 4); e.type = 'sawtooth'; e.frequency.setValueAtTime(74, t); e.frequency.linearRampToValueAtTime(58, t + 4); e.connect(G(.22, b)); e.start(t); e.stop(t + 4.1); z.stop(t + 4.1); } }]); },
+    gym: (o, n, tm) => { const g = G(.030, o); n.push(N(F('bandpass', 420, .7, g))); lfo(g.gain, 5.3, .010, n); n.push(O('sine', 100, G(.006, o))); tm.push([4300, () => { const q = Math.random(); if (q < .30) { const f = 700 + Math.random() * 500; for (const [r, v] of [[1, .018], [1.51, .012], [2.4, .007]]) burst({ f: f * r, d: .22, v, type: 'triangle', to: o }); burst({ f: 84, f2: 52, d: .14, v: .06, to: o }); } else if (q < .45) burst({ ff: 900, q: 3, d: .10, v: .05, to: o }); }]); },
     court: (o, n, tm) => { const g = G(.05, o); n.push(N(F('bandpass', 520, .8, g))); AMB.birds(G(.35, o), n, tm); let k = 0; tm.push([620, () => { if (k > 0) { k--; burst({ f: 118, f2: 70, d: .12, v: .10, to: o }); burst({ ff: 420, q: 2, d: .05, v: .05, to: o }); } else if (Math.random() < .16) k = 3 + Math.random() * 6 | 0; if (Math.random() < .05) burst({ f: 2100 + Math.random() * 600, f2: 2700, d: .07, v: .018, type: 'triangle', to: o }); }]); },
     cafe: (o, n, tm) => { for (const [f, r] of [[380, 2.3], [640, 3.1]]) { const g = G(.022, o); n.push(N(F('bandpass', f, 4, g))); lfo(g.gain, r, .016, n); } n.push(O('sine', 100, G(.010, o))); tm.push([5200, () => { const q = Math.random(); if (q < .34) burst({ ft: 'highpass', ff: 3600, a: .15, d: 1.3, v: .05, to: o }); else if (q < .8) { burst({ f: 2300 + Math.random() * 900, d: .22, v: .028, type: 'triangle', to: o }); burst({ f: 3100, d: .16, v: .018, type: 'triangle', at: .09, to: o }); } }]); },
     church: (o, n, tm) => { const g = G(.05, o); n.push(N(F('lowpass', 240, .5, g), .6)); lfo(g.gain, .06, .02, n); tm.push([7400, () => { if (Math.random() < .5) burst({ ff: 300 + Math.random() * 200, q: 8, d: .22, v: .05, to: o }); else if (Math.random() < .5) for (let i = 0; i < 5; i++) burst({ ff: 900, q: 1, d: .05, v: .03, at: i * .07, to: o }); }]); },
@@ -5607,7 +6148,7 @@ const Snd = (() => {
     warm: { bpm: 78, ch: [[41, 53, 57, 60], [45, 52, 57, 60], [46, 53, 58, 62], [48, 55, 58, 64]], mel: [[72, 72, 69], [69, 69, 64], [70, 70, 65], [67, 67, 72]], pad: .010, v: .19 },
     tense: { bpm: 58, ch: [[38, 45, 50, 53], [38, 45, 50, 53], [39, 46, 51, 55], [38, 45, 50, 53]], mel: [[62, 62, 65], null, [63, 63, 58], null], pad: .018, v: .13, sparse: 1 },
     finale: { bpm: 84, ch: [[50, 57, 62, 66], [49, 57, 61, 64], [47, 54, 59, 62], [43, 55, 59, 62]], mel: [[78, 78, 81], [76, 76, 73], [74, 74, 78], [71, 71, 74]], pad: .020, v: .22 },
-    court: { bpm: 104, ch: [[45, 57, 60, 64], [45, 57, 60, 67], [41, 53, 57, 60], [43, 55, 59, 62]], mel: [[76, 76, 72], [74, 74, 72], [72, 72, 69], [71, 71, 67]], pat: [0, 3, 0, 2, 1, 3], pad: .006, v: .19 },
+    gym: { groove: 1, v: .10 }, court: { bpm: 104, ch: [[45, 57, 60, 64], [45, 57, 60, 67], [41, 53, 57, 60], [43, 55, 59, 62]], mel: [[76, 76, 72], [74, 74, 72], [72, 72, 69], [71, 71, 67]], pat: [0, 3, 0, 2, 1, 3], pad: .006, v: .19 },
     cafe: { bpm: 92, ch: [[48, 55, 59, 64], [45, 55, 60, 64], [50, 57, 60, 65], [43, 53, 59, 62]], mel: [[79, 79, 76], [76, 76, 72], [77, 77, 74], [74, 74, 71]], pat: [0, 2, 3, 1, 3, 2], pad: .010, v: .18 },
     nave: { bpm: 60, ch: [[41, 53, 57, 60], [46, 53, 58, 62], [48, 52, 55, 60], [41, 53, 57, 60]], mel: [[65, 65, 72], [70, 70, 74], [67, 67, 72], null], pat: [0, null, 2, null, 3, null], pad: .026, v: .14 },
     hymn: { hymn: 1, v: .17 }, perya: { waltz: 1, v: .034 }
@@ -5616,7 +6157,11 @@ const Snd = (() => {
   const WZ = { b: .40, ch: [[48, 60, 64, 67], [41, 60, 65, 69], [48, 60, 64, 67], [43, 59, 62, 65], [43, 59, 62, 65], [43, 59, 62, 67], [43, 59, 62, 65], [48, 60, 64, 67], [41, 60, 65, 69], [48, 60, 64, 67], [43, 59, 62, 65], [48, 60, 64, 67], [41, 60, 65, 69], [43, 59, 62, 67], [48, 60, 64, 67], [48, 60, 64, 67]], m: [[76, 77, 79], [76, 77, 81], [79, 77, 76], [74, 76, 74], [74, 76, 77], [74, 76, 79], [77, 76, 74], [72, 74, 72], [84, 83, 81], [81, 79, 76], [79, 77, 74], [77, 76, 72], [81, 83, 84], [79, 81, 83], [84, 79, 76], [74, 71, 72]] };
   function organ(m, len, v, at = 0, to = mus) { if (!ctx) return; const t = ctx.currentTime + at, f = M(m), g = G(0, to), b = F('lowpass', Math.min(5200, f * 5), .6, g); g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + .018); g.gain.setValueAtTime(v * .86, t + Math.max(.03, len - .05)); g.gain.linearRampToValueAtTime(.0001, t + len + .05); for (const [ty, k, a] of [['square', 1, .5], ['triangle', 2, .7], ['sine', 4, .16]]) { const o = ctx.createOscillator(); o.type = ty; o.frequency.value = f * k; o.detune.value = (Math.random() - .5) * 9; const vb = ctx.createOscillator(), vg = ctx.createGain(); vb.frequency.value = 5.6; vg.gain.value = 5; vb.connect(vg); vg.connect(o.detune); o.connect(G(a, b)); vb.start(t); o.start(t); o.stop(t + len + .1); vb.stop(t + len + .1); } g.connect(rev); setTimeout(() => g.disconnect(), (at + len + 1) * 1000); }
   function oom(bar, v = .034, at = 0, mel = 1) { if (!ctx) return; const c = WZ.ch[bar % 16], q = WZ.m[bar % 16], b = WZ.b; organ(c[0], b * .7, v * 1.25, at); organ(c[0] + 12, b * .5, v * .4, at); for (const i of [1, 2]) for (const k of [1, 2, 3]) organ(c[k], b * .32, v * .42, at + b * i); burst({ f: 92, f2: 60, d: .10, v: v * 3.4, at, to: mus }); for (const i of [1, 2]) burst({ ft: 'highpass', ff: 5200, d: .035, v: v * 1.1, at: at + b * i, to: mus }); if (mel) { organ(q[0], b * .42, v, at); organ(q[1], b * .42, v, at + b * .5); organ(q[2], b * 1.75, v * 1.06, at + b); if (bar % 16 > 7) organ(q[2] + 12, b * 1.6, v * .30, at + b); } }
-  function music(name) { Snd.wantSong = name === 'off' ? null : name; if (song) { clearInterval(song.t); song = null; } if (!ctx || !SONGS[name]) return; const S = SONGS[name]; if (S.hymn) { const L = hymnNotes(), b = 60 / 72; let k = 0; const bar1 = () => { if (!document.hidden && on.music) { const a = k * 3 + (k ? 1 : 0) - (k ? 0 : 0), c = HY.ch[k]; for (const q of L) { const t0 = q.b - (1 + k * 3); if (t0 >= 0 && t0 < 3) pluck(M(HY.m[q.n]), S.v * (q.d >= 1 ? 1.1 : .85), t0 * b, .5); } pad([c[1], c[2], c[1] - 12].map(M), b * 3, .016, 0); pluck(M(c[0]), S.v * .8, 0, .4); } k = (k + 1) % 16; }; bar1(); song = { t: setInterval(bar1, b * 3000) }; return; } if (S.waltz) { let k = 0; const go = () => { if (!document.hidden && on.music) oom(k, S.v); k++; }; go(); song = { t: setInterval(go, WZ.b * 3000) }; return; } const b = 60 / S.bpm; let bar = 0; const play = () => { if (document.hidden || !on.music) { bar++; return; } const c = S.ch[bar % 4], w = bar % 4; const pat = S.pat ? S.pat : S.sparse ? [0, null, null, 2, null, null] : [0, 2, 1, 3, 2, 1]; pat.forEach((q, i) => { if (q != null) pluck(M(c[q]), S.v * (i ? .62 : 1) * (.85 + Math.random() * .3), i * b * .5 + Math.random() * .012, .45); }); if (S.pad) pad(c.slice(1).map(M), b * 3, S.pad, 0); const ml = S.mel[w]; if (ml && (bar % 8 > 1 || name === 'finale')) { pluck(M(ml[0]), S.v * .85, b * .5, .6); pluck(M(ml[1]), S.v * .8, b * 1, .6); pluck(M(ml[2]), S.v * 1.0, b * 1.5, .6); } bar++; }; play(); song = { t: setInterval(play, b * 3000) }; }
+  // the gym's radio: drums, a rubber bass, two short and one long. One bar of four beats, starting 'at' seconds from now
+  const GB = { b: 60 / 112, bs: [[33, 33, 40], [33, 33, 45], [29, 29, 36], [31, 31, 38]], st: [[69, 72], [69, 76], [65, 72], [67, 74]] };
+  function groove(bar, v = .10, at = 0, full = 1) { if (!ctx) return; const b = GB.b, w = bar % 4, q = GB.bs[w], dr = (f, f2, d, vv, t) => burst({ f, f2, d, v: vv, at: at + t, to: mus }), hs = (ff, d, vv, t) => burst({ ft: 'highpass', ff, d, v: vv, at: at + t, to: mus }); for (let i = 0; i < 4; i++) { dr(118, 46, .13, v * (i ? 2.3 : 2.9), i * b); if (i % 2) { burst({ ff: 1500, q: .9, d: .10, v: v * 2.2, at: at + i * b, to: mus }); hs(3200, .07, v * .7, i * b); } hs(7200, .025, v * .55, i * b + b / 2); if (full > 1) hs(8200, .018, v * .3, i * b + b * .25), hs(8200, .018, v * .3, i * b + b * .75); }
+    [[0, .42, 0], [.5, .42, 1], [1, 1.6, 2]].forEach(([t, d, k]) => { const f = M(q[k]); burst({ f, d: d * b * 1.15, a: .008, v: v * 1.35, type: 'triangle', at: at + t * b, to: mus }); burst({ f: f * 2, d: d * b * .6, a: .006, v: v * .34, type: 'square', at: at + t * b, to: mus }); }); if (full && bar % 2) pluck(M(GB.st[w][0]), v * .9, at + b * 2.5, .7), pluck(M(GB.st[w][1]), v * .9, at + b * 3, .7); }
+  function music(name) { Snd.wantSong = name === 'off' ? null : name; if (song) { clearInterval(song.t); song = null; } if (!ctx || !SONGS[name]) return; const S = SONGS[name]; if (S.hymn) { const L = hymnNotes(), b = 60 / 72; let k = 0; const bar1 = () => { if (!document.hidden && on.music) { const a = k * 3 + (k ? 1 : 0) - (k ? 0 : 0), c = HY.ch[k]; for (const q of L) { const t0 = q.b - (1 + k * 3); if (t0 >= 0 && t0 < 3) pluck(M(HY.m[q.n]), S.v * (q.d >= 1 ? 1.1 : .85), t0 * b, .5); } pad([c[1], c[2], c[1] - 12].map(M), b * 3, .016, 0); pluck(M(c[0]), S.v * .8, 0, .4); } k = (k + 1) % 16; }; bar1(); song = { t: setInterval(bar1, b * 3000) }; return; } if (S.groove) { let k = 0; const go = () => { if (!document.hidden && on.music) groove(k, S.v, 0, k % 8 > 3 ? 1 : 0); k++; }; go(); song = { t: setInterval(go, GB.b * 4000) }; return; } if (S.waltz) { let k = 0; const go = () => { if (!document.hidden && on.music) oom(k, S.v); k++; }; go(); song = { t: setInterval(go, WZ.b * 3000) }; return; } const b = 60 / S.bpm; let bar = 0; const play = () => { if (document.hidden || !on.music) { bar++; return; } const c = S.ch[bar % 4], w = bar % 4; const pat = S.pat ? S.pat : S.sparse ? [0, null, null, 2, null, null] : [0, 2, 1, 3, 2, 1]; pat.forEach((q, i) => { if (q != null) pluck(M(c[q]), S.v * (i ? .62 : 1) * (.85 + Math.random() * .3), i * b * .5 + Math.random() * .012, .45); }); if (S.pad) pad(c.slice(1).map(M), b * 3, S.pad, 0); const ml = S.mel[w]; if (ml && (bar % 8 > 1 || name === 'finale')) { pluck(M(ml[0]), S.v * .85, b * .5, .6); pluck(M(ml[1]), S.v * .8, b * 1, .6); pluck(M(ml[2]), S.v * 1.0, b * 1.5, .6); } bar++; }; play(); song = { t: setInterval(play, b * 3000) }; }
   const PW = () => PW.w || (PW.w = ctx.createPeriodicWave(new Float32Array([0, 0, 0, 0, 0, 0, 0, 0]), new Float32Array([0, 1, .52, .30, .16, .10, .05, .03]))); // a small upright piano
   function note(m, len, v, at = 0) { if (!ctx || !on.sound) return; const t = ctx.currentTime + at, g = ctx.createGain(), f = M(m), o = ctx.createOscillator(), o2 = ctx.createOscillator(), b = F('lowpass', Math.min(6000, f * 7), .4, g); g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + .006); g.gain.exponentialRampToValueAtTime(v * .42, t + .22); g.gain.exponentialRampToValueAtTime(v * .12, t + Math.max(.3, len)); g.gain.exponentialRampToValueAtTime(.0001, t + Math.max(.3, len) + .35); for (const [q, d] of [[o, -2], [o2, 3]]) { q.setPeriodicWave(PW()); q.frequency.value = f; q.detune.value = d; q.connect(b); q.start(t); q.stop(t + Math.max(.3, len) + .4); } g.connect(fx); const r = G(.5, rev); g.connect(r); burst({ ff: 2400, q: .8, d: .02, v: v * .25, at }); }
   function bell(v = 1) { if (!ctx) return; const f = 174; for (const [r, d, a] of [[.5, 5.5, .30], [1, 4.4, .42], [1.19, 3.0, .26], [1.5, 2.2, .16], [2, 2.6, .22], [2.66, 1.3, .12], [3.01, 1.0, .09], [4.2, .6, .07]]) burst({ f: f * r, f2: f * r * .998, a: .004, d: d * (.6 + v * .4), v: a * .42 * v }); burst({ ff: 1700, q: .7, d: .07, v: .35 * v }); }
@@ -5627,6 +6172,7 @@ const Snd = (() => {
   const SFX = {
     broom: () => broom(), beep2: () => { for (const q of [0, .13]) burst({ f: 1760, d: .07, a: .004, v: .10, type: 'triangle', at: q }); }, low: () => { [988, 784].forEach((f, i) => burst({ f, d: .22, v: .07, at: i * .16 })); }, plugin: () => { burst({ ff: 1700, q: 3, d: .05, v: .7 }); [392, 523, 659].forEach((f, i) => burst({ f, a: .03, d: .7, v: .06, at: .22 + i * .15 })); }, moo: () => { burst({ f: 128, f2: 92, a: .12, d: 1.0, v: .13, type: 'sawtooth' }); burst({ ff: 420, q: 5, a: .12, d: .9, v: .10 }); }, cluck: () => { for (let i = 0; i < 6; i++) { const f = 720 + Math.random() * 420; burst({ f, f2: f * 1.5, d: .06, v: .07, type: 'triangle', at: i * .075 + Math.random() * .03 }); } burst({ f: 900, f2: 1700, a: .02, d: .24, v: .06, type: 'triangle', at: .46 }); SFX.flap(); }, woof: () => { for (const q of [0, .24]) { burst({ f: 330, f2: 170, d: .11, v: .20, type: 'sawtooth', at: q }); burst({ ff: 900, q: 1, d: .07, v: .22, at: q }); } }, honk: () => { for (const q of [0, .2]) for (const f of [415, 523]) burst({ f, d: .13, a: .006, v: .05, type: 'square', at: q }); }, skid: () => { burst({ ff: 1500, q: 1.2, a: .01, d: .34, v: .20 }); burst({ f: 1050, f2: 760, a: .02, d: .3, v: .02, type: 'sawtooth' }); },
     box: () => { for (let b = 0; b < 4; b++) WZ.m[b].forEach((m, k) => { const at = (b * 3 + [0, .5, 1][k]) * .27, f = M(m + 12) * (b === 0 && k === 2 ? .972 : 1); burst({ f, d: 1.1, a: .001, v: .075, type: 'triangle', at }); burst({ f: f * 2.76, d: .16, v: .02, at }); burst({ ff: 5200, q: 2, d: .012, v: .22, at }); }); },
+    clank: (v = 1) => { const f = 520 + Math.random() * 160; for (const [r, d, a] of [[1, .55, .11], [1.48, .40, .08], [2.27, .30, .06], [3.6, .18, .04]]) burst({ f: f * r, f2: f * r * .995, d: d * (.6 + v * .4), v: a * v, type: 'triangle' }); burst({ ff: 2700, q: 1.5, d: .03, v: .5 * v }); burst({ f: 78, f2: 48, d: .16, v: .5 * v }); }, clink: (v = 1) => { const f = 1250 + Math.random() * 500; burst({ f, d: .10, v: .05 * v, type: 'triangle' }); burst({ f: f * 1.62, d: .07, v: .03 * v, type: 'triangle' }); burst({ ff: 3600, q: 2, d: .02, v: .22 * v }); }, mitt: (v = 1) => { burst({ f: 190, f2: 74, d: .09, v: .75 * v }); burst({ ff: 1500, q: .8, d: .045, v: .85 * v }); burst({ ff: 460, q: 1.2, d: .07, v: .5 * v }); }, puff: () => burst({ ff: 1700, q: .5, a: .03, d: .30, v: .16 }), chalk: () => { burst({ ff: 4200, q: 3, a: .01, d: .09, v: .30 }); burst({ ff: 2900, q: 5, d: .03, v: .3, at: .01 }); },
     cork: () => { burst({ f: 520, f2: 180, d: .07, v: .42 }); burst({ ff: 1900, q: .9, d: .035, v: .5 }); }, duck: () => { burst({ f: 1480 + Math.random() * 200, d: .30, v: .10, type: 'triangle' }); burst({ f: 2960, d: .16, v: .05 }); burst({ ff: 2600, q: 3, d: .03, v: .4 }); }, can: () => { const f = 640 + Math.random() * 360; for (const [r, v] of [[1, .10], [1.52, .08], [2.31, .06], [3.4, .03]]) burst({ f: f * r, f2: f * r * .97, d: .10 + Math.random() * .12, v, type: 'triangle' }); burst({ ff: 2200 + Math.random() * 1500, q: 2, d: .04, v: .45 }); }, thud: () => { burst({ f: 96, f2: 58, d: .16, v: .7 }); burst({ ff: 420, q: 1.4, d: .06, v: .4 }); }, creak: () => { burst({ f: 210, f2: 290, a: .12, d: .34, v: .035, type: 'sawtooth' }); burst({ ff: 760, q: 9, a: .1, d: .3, v: .25 }); }, whee: () => { for (let i = 0; i < 7; i++) { const f = 560 + Math.random() * 520; burst({ f, f2: f * (1.35 + Math.random() * .4), a: .10 + Math.random() * .1, d: .5 + Math.random() * .5, v: .030, type: 'triangle', at: Math.random() * .25 }); } burst({ ff: 1500, q: .7, a: .2, d: .7, v: .10 }); }, boo: () => { burst({ f: 180, f2: 92, a: .02, d: .7, v: .28, type: 'sawtooth' }); burst({ f: 271, f2: 120, a: .02, d: .6, v: .16, type: 'square' }); burst({ ff: 700, q: .7, d: .5, v: .5 }); }, poof: () => { burst({ ff: 1200, q: .5, a: .01, d: .35, v: .5 }); burst({ f: 420, f2: 880, d: .16, v: .09, type: 'triangle' }); }, sizz: () => burst({ ft: 'highpass', ff: 4200, a: .02, d: .5, v: .16 }), poke: () => { burst({ ff: 1500, q: 1.4, d: .04, v: .34 }); burst({ f: 520, f2: 760, d: .06, v: .10, type: 'triangle' }); }, tix: () => { for (let i = 0; i < 4; i++) burst({ ff: 2400, q: 3, d: .02, v: .7, at: i * .055 }); burst({ f: 988, d: .12, v: .08, at: .22 }); burst({ f: 1318, d: .25, v: .08, at: .30 }); }, meow: () => { burst({ f: 620, f2: 880, a: .05, d: .16, v: .09, type: 'sawtooth' }); burst({ f: 880, f2: 520, a: .02, d: .34, v: .09, type: 'sawtooth', at: .16 }); }, horn: () => { for (const f of [330, 415]) burst({ f, a: .01, d: .5, v: .10, type: 'sawtooth' }); },
     bell: v => bell(v === undefined ? 1 : v), ding: () => { burst({ f: 1760, d: .7, v: .09 }); burst({ f: 2637, d: .5, v: .05 }); burst({ f: 3520, d: .3, v: .03 }); }, door: () => { burst({ ff: 900, q: 3, d: .05, v: .4 }); burst({ f: 340, f2: 250, a: .05, d: .28, v: .05, type: 'sawtooth', at: .05 }); burst({ f: 120, f2: 70, d: .12, v: .4, at: .34 }); }, flap: () => { for (let i = 0; i < 9; i++) burst({ ff: 1300 + Math.random() * 700, q: .8, d: .035, v: .16 * (1 - i / 11), at: i * .055 }); },
     whistle: () => { for (let i = 0; i < 26; i++) burst({ f: 2350 + (i % 2) * 170, d: .05, v: .085, at: i * .03, type: 'triangle' }); burst({ ft: 'highpass', ff: 4000, a: .02, d: .8, v: .05 }); }, buzz: () => { for (const f of [196, 247, 294]) burst({ f, d: .75, a: .01, v: .07, type: 'sawtooth' }); }, cheer: () => { for (let i = 0; i < 16; i++) burst({ ff: 600 + Math.random() * 1500, q: 1.6, a: .08, d: .5 + Math.random() * .7, v: .10, at: Math.random() * .7 }); for (let i = 0; i < 18; i++) burst({ ff: 1900 + Math.random() * 900, q: 1.2, d: .025, v: .16, at: .1 + Math.random() * 1.3 }); },
@@ -5640,18 +6186,18 @@ const Snd = (() => {
     static: () => burst({ ft: 'highpass', ff: 1800, d: .7, v: .10 }), chime: () => { [784, 988, 1175].forEach((f, i) => burst({ f, d: .5, v: .09, at: i * .10 })); }, click: () => burst({ ff: 2600, q: 3, d: .018, v: 1.1 }), page: () => burst({ ft: 'highpass', ff: 2600, a: .03, d: .14, v: .07 }), thump: () => { burst({ f: 62, f2: 40, d: .18, v: .9 }); burst({ f: 56, f2: 38, d: .2, v: .7, at: .26 }); }, good: () => { burst({ f: 660, d: .14, v: .10 }); burst({ f: 990, d: .22, v: .10, at: .08 }); }, bad: () => burst({ f: 196, f2: 150, d: .25, v: .14, type: 'triangle' }), splash: () => burst({ ff: 900, q: .6, d: .3, v: .28 }), clue: () => { burst({ f: 520, d: .25, v: .06 }); burst({ f: 780, d: .5, v: .06, at: .10 }); }
   };
   // feet: wood on the pier and indoors, sand, grass, wet stone
-  let foot = 0; const GROUND = { pier: 'wood', shed: 'wood', house: 'wood', home: 'tile', lens: 'metal', dark: 'tile', radio: 'tile', town: 'stone', beach: 'sand', point: 'grass', hiway: 'stone', plaza: 'stone', court: 'stone', church: 'tile', cafe: 'tile', chapel: 'wood', hill: 'grass', perya: 'sand', lagim: 'wood' };
+  let foot = 0; const GROUND = { pier: 'wood', shed: 'wood', house: 'wood', home: 'tile', lens: 'metal', dark: 'tile', radio: 'tile', town: 'stone', beach: 'sand', point: 'grass', hiway: 'stone', plaza: 'stone', court: 'stone', church: 'tile', cafe: 'tile', gym: 'stone', chapel: 'wood', hill: 'grass', perya: 'sand', lagim: 'wood' };
   function step(place, wet) { if (!ctx || !on.sound) return; foot ^= 1; const g = GROUND[place] || 'stone', j = .85 + Math.random() * .3, k = foot ? 1 : .86; if (g === 'wood') { burst({ f: 128 * j * k, f2: 74, d: .07, v: .20 }); burst({ ff: 640 * j, q: 1.4, d: .035, v: .20 }); } else if (g === 'sand') burst({ ff: 1500 * j, q: .5, a: .012, d: .11, v: .10 }); else if (g === 'grass') burst({ ff: 2100 * j, q: .6, a: .008, d: .08, v: .08 }); else if (g === 'metal') { burst({ f: 310 * j * k, d: .06, v: .05, type: 'triangle' }); burst({ ff: 1100, q: 2, d: .03, v: .14 }); } else { burst({ ff: 900 * j * k, q: 1.1, d: .04, v: .22 }); burst({ f: 110 * j, f2: 70, d: .04, v: .08 }); } if (wet) burst({ ff: 2600 * j, q: .7, a: .006, d: .12, v: .09 }); }
   // a small voice for each person
-  const VOICE = { me: [208, 'triangle'], dad: [138, 'triangle'], tala: [322, 'square'], lola: [286, 'sine'], isko: [150, 'sawtooth'], mon: [168, 'square'], vee: [262, 'triangle'], crew: [196, 'triangle'], dado: [142, 'sawtooth'], jepoy: [226, 'triangle'], bok: [158, 'triangle'], anton: [184, 'triangle'], ruth: [300, 'sine'], tantan: [240, 'triangle'], tape: [146, 'square'], kenji: [250, 'square'], bibo: [176, 'triangle'], zeny: [304, 'square'], imak: [186, 'sine'] };
+  const VOICE = { me: [208, 'triangle'], dad: [138, 'triangle'], tala: [322, 'square'], lola: [286, 'sine'], isko: [150, 'sawtooth'], mon: [168, 'square'], vee: [262, 'triangle'], crew: [196, 'triangle'], dado: [142, 'sawtooth'], jepoy: [226, 'triangle'], bok: [158, 'triangle'], anton: [184, 'triangle'], ruth: [300, 'sine'], tantan: [240, 'triangle'], tape: [146, 'square'], kenji: [250, 'square'], bibo: [176, 'triangle'], zeny: [304, 'square'], imak: [186, 'sine'], marlou: [152, 'triangle'], pa: [138, 'triangle'] };
   function blip(w, m) { if (!ctx || !on.sound) return; const [f, t] = VOICE[w] || VOICE.crew, up = m === 'shock' || m === 'angry' || m === 'laugh' ? 1.12 : m === 'idea' ? 1.07 : m === 'sad' || m === 'tired' ? .9 : m === 'bare' ? .95 : 1; const q = f * up * (.94 + Math.random() * .14); burst({ f: q, f2: q * (.94 + Math.random() * .14), d: .045, v: t === 'sine' ? .075 : t === 'triangle' ? .068 : .034, type: t }); }
-  return { start, ambience, music, step, blip, motor, note, WZ, oom: (...a) => { if (on.music) oom(...a); }, organ: (m, len, v, at) => { if (ctx && on.sound) organ(m, len, v, at, fx); }, sfx: (n, ...a) => { if (ctx && on.sound && SFX[n]) SFX[n](...a); }, set(k, v) { on[k] = v; if (!ctx) return; if (k === 'music') mus.gain.setTargetAtTime(v ? .92 : 0, ctx.currentTime, .1); else { amb.gain.setTargetAtTime(v ? .42 : 0, ctx.currentTime, .1); fx.gain.setTargetAtTime(v ? .9 : 0, ctx.currentTime, .1); } }, get on() { return on; },
+  return { start, ambience, music, step, blip, motor, note, WZ, oom: (...a) => { if (on.music) oom(...a); }, GB, groove: (...a) => { if (on.music) groove(...a); }, organ: (m, len, v, at) => { if (ctx && on.sound) organ(m, len, v, at, fx); }, sfx: (n, ...a) => { if (ctx && on.sound && SFX[n]) SFX[n](...a); }, set(k, v) { on[k] = v; if (!ctx) return; if (k === 'music') mus.gain.setTargetAtTime(v ? .92 : 0, ctx.currentTime, .1); else { amb.gain.setTargetAtTime(v ? .42 : 0, ctx.currentTime, .1); fx.gain.setTargetAtTime(v ? .9 : 0, ctx.currentTime, .1); } }, get on() { return on; },
     // held tones for the mini games
     tone(type, f, v) { if (!ctx) return { set() { }, stop() { } }; const g = G(0, fx); let s, b; if (type === 'noise') { b = F('bandpass', f, .6, g); s = N(b); } else s = O(type, f, g); g.gain.setTargetAtTime(v, ctx.currentTime, .05); return { set(v2, f2) { g.gain.setTargetAtTime(v2, ctx.currentTime, .05); if (f2 && s.frequency) s.frequency.setTargetAtTime(f2, ctx.currentTime, .05); }, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, .06); setTimeout(() => { try { s.stop(); } catch (e) { } }, 400); } }; } };
 })();
 
 /* ---------- names, clues, chats, places, things to look at ---------- */
-const WHO = { me: ['', '#ffe9c4'], dad: ['Pa', '#d9cfb8'], tala: ['Girl in the helmet', '#7fe0cf'], lola: ['Old woman', '#ffcf94'], isko: ['Old fisherman', '#a9dcf2'], mon: ['Man in gold glasses', '#f3cd62'], vee: ['Voice on the radio', '#ff9f88'], crew: ['Deckhand', '#d5d7d0'], dado: ['Old man with a whistle', '#ff9d8a'], jepoy: ['Tall boy', '#ffc09a'], bok: ['Man at the grill', '#a6dd8f'], anton: ['Priest', '#f3ead2'], ruth: ['Woman at the piano', '#b9c8ff'], tantan: ['Man behind the counter', '#f0c27a'], tape: ['The tape', '#c0cdb8'], kenji: ['My cousin', '#8ab6ff'], bibo: ['Man in a yellow hat', '#c9e265'], zeny: ['Woman with a megaphone', '#e2a4f0'], imak: ['Man in the white car', '#a4ecf2'] };
+const WHO = { me: ['', '#ffe9c4'], dad: ['Pa', '#d9cfb8'], tala: ['Girl in the helmet', '#7fe0cf'], lola: ['Old woman', '#ffcf94'], isko: ['Old fisherman', '#a9dcf2'], mon: ['Man in gold glasses', '#f3cd62'], vee: ['Voice on the radio', '#ff9f88'], crew: ['Deckhand', '#d5d7d0'], dado: ['Old man with a whistle', '#ff9d8a'], jepoy: ['Tall boy', '#ffc09a'], bok: ['Man at the grill', '#a6dd8f'], anton: ['Priest', '#f3ead2'], ruth: ['Woman at the piano', '#b9c8ff'], tantan: ['Man behind the counter', '#f0c27a'], tape: ['The tape', '#c0cdb8'], kenji: ['My cousin', '#8ab6ff'], bibo: ['Man in a yellow hat', '#c9e265'], zeny: ['Woman with a megaphone', '#e2a4f0'], imak: ['Man in the white car', '#a4ecf2'], marlou: ['Somebody with a towel', '#cfd6e2'], pa: ['Pa', '#d9cfb8'] };
 const CLUES = {
   poster: ['The poster', 'NAWAWALA: Elias Corvera, 21, last seen May 23, 1999. He has my face.', 'elias'],
   knock: ['Two short, one long', 'I knocked the way Pa knocks. Inside the house, a cup broke.', 'dad'],
@@ -5711,7 +6257,7 @@ const CLUES = {
   onlylight: ['The other light', 'When the lighthouse went dark, Zeny’s father switched on every bulb on his wheel. The small boats came home by it until three in the morning.', 'tower'],
   confession: ['What she carried', 'Mon lied to her. She put out the light, and burned her hands trying to bring it back.', 'lola']
 };
-const PHOTOS = { poster: ['poster', 'The wall by the market'], selfie: ['ph_selfie', 'For Tita. Daniel says I should look alive more often.'], plate: ['ph_plate', 'What was under the rain'], seabook: ['print1', 'His seaman’s book. My phone can’t tell us apart.'], santelmo: ['ph_santelmo', 'The lamp on the Teeth'], lens: ['ph_lens', 'The lens, twenty-seven years without moving'], log: ['log', 'The keeper’s log, May 23, 1999'], stone: ['ph_stone', 'Nine names, and a tenth'], print1: ['print1', 'Foto Estrella, that morning. He did not smile.'], print2: ['print2', '11:20 or so. The light is on. So are the headlights.'], print3: ['print3', 'Arturo and Corazon Luna, 11:30. They’re laughing.'], letter: ['letter', 'One of twenty-seven'], beam: ['ph_beam', 'Two short, one long'], court: [() => val('board') > 1 ? 'ph_court2' : 'ph_court', 'Twenty-seven years, and then twelve seconds'], bell: ['ph_bell', () => val('told_stop') ? 'He stopped when somebody told him to' : 'Twenty-seven, and then he lost count'], roll: ['ph_roll', 'Four hundred and twelve names'], two: ['ph_two', 'For Ate. Nobody’s pale, nobody’s lying, and one of us is counting.'], envelope: ['envelope', 'Forty-one plates'], trio: ['ph_trio', 'The Tsubibo Club, all members present'], receipts: ['ph_receipts', 'The most expensive ride they ever ran'], wheel: ['ph_wheel', 'Three people in a seat for two'], lamps: ['ph_lamps', 'The sun touched the water, and nobody did anything'] };
+const PHOTOS = { gym: ['ph_gym', () => S.day > 3 ? 'Friday. He says that it’s Sunday.' : 'Thursday. He says that it’s Sunday.'], poster: ['poster', 'The wall by the market'], selfie: ['ph_selfie', 'For Tita. Daniel says I should look alive more often.'], plate: ['ph_plate', 'What was under the rain'], seabook: ['print1', 'His seaman’s book. My phone can’t tell us apart.'], santelmo: ['ph_santelmo', 'The lamp on the Teeth'], lens: ['ph_lens', 'The lens, twenty-seven years without moving'], log: ['log', 'The keeper’s log, May 23, 1999'], stone: ['ph_stone', 'Nine names, and a tenth'], print1: ['print1', 'Foto Estrella, that morning. He did not smile.'], print2: ['print2', '11:20 or so. The light is on. So are the headlights.'], print3: ['print3', 'Arturo and Corazon Luna, 11:30. They’re laughing.'], letter: ['letter', 'One of twenty-seven'], beam: ['ph_beam', 'Two short, one long'], court: [() => val('board') > 1 ? 'ph_court2' : 'ph_court', 'Twenty-seven years, and then twelve seconds'], bell: ['ph_bell', () => val('told_stop') ? 'He stopped when somebody told him to' : 'Twenty-seven, and then he lost count'], roll: ['ph_roll', 'Four hundred and twelve names'], two: [() => S.two_m ? 'ph_twom' : 'ph_two', 'For Ate. Nobody’s pale, nobody’s lying, and one of us is counting.'], envelope: ['envelope', 'Forty-one plates'], trio: ['ph_trio', 'The Tsubibo Club, all members present'], receipts: ['ph_receipts', 'The most expensive ride they ever ran'], wheel: ['ph_wheel', 'Three people in a seat for two'], lamps: ['ph_lamps', 'The sun touched the water, and nobody did anything'] };
 const pic_ = k => { const c = PHOTOS[k][0]; return typeof c === 'function' ? c() : c; }, cap_ = k => { const c = PHOTOS[k][1]; return typeof c === 'function' ? c() : c; }; // what's written under a photo
 const DAYS = ['', 'Tuesday, May 19', 'Wednesday, May 20', 'Thursday, May 21', 'Friday, May 22', 'Saturday, May 23'], SLOTS = ['Morning', 'Afternoon', 'Night'];
 const SHOP = { plug: ['Spark plug', 350, 'Fits an engine from 1974, the boy at the counter swears.'], batteries: ['Batteries', 80, 'Four, size C. For the cassette player in my room.'], has_coffee: ['Barako coffee, to go', 40, 'Strong enough to stand up by itself. Somebody works nights.'], has_bibingka: ['Bibingka from Nena’s', 60, 'Still warm, in banana leaf. Somebody at home would smell it from the gate.'] };
@@ -5719,6 +6265,8 @@ const SHOP = { plug: ['Spark plug', 350, 'Fits an engine from 1974, the boy at t
 const PRIZES = { has_duck: ['Rubber duck', 8, 'It has the face of somebody who listens.'], has_hat: ['Tiny hard hat', 10, 'BOSS, it says. It would fit half a coconut.'], has_star: ['Glowing star', 14, 'For somebody who works in the dark.'], has_calf: ['Cloth carabao', 18, 'Good stitching. Slightly crossed eyes.'], has_box: ['Music box', 24, 'It plays the tsubibo waltz. One of the notes is flat.'] };
 // phone threads: strings are theirs, '>' lines are mine, arrays are replies to pick
 const CHATS = {
+  gym: { who: 'marlou', s: ['Gym', [['It’s Thursday', ['Yes']], ['Who is this', ['Marlou']], ['I’m busy', ['It’s one hour']]], '>I’m on an ISLAND', 'Me too', '>...since WHEN', 'Monday', '~Seen'] },
+  gym4: { who: 'marlou', s: ['Gym', [['It’s Friday', ['Yes']], ['Who is this', ['Marlou']], ['I’m busy', ['It’s one hour']]], '>I’m on an ISLAND', 'Me too', '>...since WHEN', 'Monday', '~Seen'] },
   day1: { who: 'dad', s: ['Did you arrive', 'Did you eat', [['There’s a poster here with my face on it', ['...', '...', 'Posters are old', 'Eat something']], ['I’m fine. The house is fine', ['Good', 'Is she well', '>Who?', 'The owner']], ['Who is Elias Corvera?', ['...', '...']]], 'Is the light on', '>There’s no light here Pa', '~Seen 10:52 PM'] },
   steps: { who: 'dad', s: ['>I’m in the lantern room', '~Seen', '...', 'Did you count the steps', '>211', '212', 'The first one is under the sand. Everybody misses it', [['Pa.', ['I know']], ['You could have told me', ['Yes', 'I practiced. It never came out in the right order']], ['What did you do here?', ['My job', 'Then one night I didn’t']]], 'Is it dusty', 'Use the soft cloth. Left drawer. Small circles', '>...ok', '~Seen'] }
 };
@@ -5748,6 +6296,7 @@ const BGS = {
   dark0: { p: 'dark', t: 'dark', me: [2.6, 1], npc: [5.2, -1] }, radio0: { p: 'radio', t: 'night', me: [1.78, 1, 'sit', 0, -.62], npc: [6.35, -1, 'back', 0, -.6] },
   tower0: { p: 'point', t: 'dusk', me: [30.4, 1], npc: [29, 1] }, tower1: { p: 'point', t: 'night', me: [30.4, 1], npc: [28.6, 1], cam: [30.6, 14, 6.6] }, tower2: { p: 'point', t: 'night', me: [-9, 1], cam: [31.2, 41.5, 8.0, 9.6], far: 1 },
   lens0: { p: 'lens', t: 'dusk', me: [-1.5, 1], npc: [-2.4, 1] }, lens1: { p: 'lens', t: 'stormn', me: [2.0, 1], npc: [1.2, 1], lampx: 1.6 }, lens2: { p: 'lens', t: 'stormn', me: [-.9, -1], npc: [-1.9, 1] },
+  gym0: { p: 'gym', t: () => ['day', 'gold', 'night'][S.slot], me: [2.6, 1] }, gymx: { p: 'gym', t: () => ['day', 'gold', 'night'][S.slot], me: [8.7, 1] }, gymc: { p: 'gym', t: 'gold', me: [2.4, 1] }, court6: { p: 'court', t: () => ['day', 'gold', 'night'][S.slot], me: [43.2, 1] }, // the gym, and the way there
   court0: { p: 'court', t: () => ['day', 'gold', 'night'][S.slot], me: [17.0, 1], npc: [19.4, -1, 'idle', 0, -.5] }, court1: { p: 'court', t: 'night', me: [11, 1], npc: [17.6, -1, 'idle', 0, -.4] },
   pier3: { p: 'pier', t: 'dusk', me: [17, -1], npc: [13, 1] }, bok2: { p: 'hiway', t: 'night', me: [21.4, 1, 'idle', 0, -.4], npc: [23.4, -1, 'idle', 0, -.9], cam: [22.6, 9.2, 1.7] }, bok3: { p: 'hiway', t: () => ['day', 'gold', 'night'][S.slot], me: [17.3, 1, 'idle', 0, -2.0], npc: [20.2, -1, 'idle', 0, -3.0], cam: [19.2, 5.0, 1.75, 1.4] }, stone2: { p: 'point', t: 'stormn', me: [6.0, 1], npc: [3.0, 1] }, // Kuya Imak: the pier, the outlet, the counter, and the end of the road
   bok0: { p: 'hiway', t: () => ['day', 'gold', 'night'][S.slot], me: [17.3, 1, 'idle', 0, -2.0], npc: [18.6, -1, 'idle', 0, -4.15], cam: [18.5, 4.3, 1.75, 1.35] }, bok1: { p: 'hiway', t: 'night', me: [17.2, 1, 'idle', 0, -1.6], npc: [18.6, -1, 'idle', 0, -4.15] },
@@ -5760,7 +6309,7 @@ const PLACES = {
   pier: { n: 'The pier', t: ['dawn', 'day', 'night'], in: 34, amb: ['sea', 'sea', 'nightsea'], r: 'hiway' }, hiway: { n: 'National road', t: ['day', 'gold', 'night'], in: 2.4, amb: ['road', 'road', 'night'], l: 'pier', r: 'plaza' },
   plaza: { n: 'The plaza', t: ['day', 'gold', 'night'], in: 3, amb: ['market', 'market', 'night'], l: 'hiway', r: 'town' }, town: { n: 'Town', t: ['day', 'gold', 'night'], in: 2, amb: ['market', 'market', 'night'], l: 'plaza', r: 'court' },
   court: { n: 'Santelmo covered court', t: ['day', 'gold', 'night'], in: 3, amb: ['court', 'court', 'court'], mu: 'court', l: 'town', r: 'point' }, point: { n: 'Parola Point', t: ['day', 'dusk', 'night'], in: .6, amb: ['wind', 'wind', 'wind'], l: 'court' },
-  hill: { n: 'The church on the hill', t: ['day', 'dusk', 'night'], in: 1.4, amb: ['birds', 'birds', 'wind'], l: 'hiway 57.4' }, cafe: { n: 'Tantantan’s', t: ['day', 'day', 'night'], in: 1.8, amb: ['cafe', 'cafe', 'cafe'], mu: 'cafe', out: 'hiway 51.2' },
+  hill: { n: 'The church on the hill', t: ['day', 'dusk', 'night'], in: 1.4, amb: ['birds', 'birds', 'wind'], l: 'hiway 57.4' }, cafe: { n: 'Tantantan’s', t: ['day', 'day', 'night'], in: 1.8, amb: ['cafe', 'cafe', 'cafe'], mu: 'cafe', out: 'hiway 51.2' }, gym: { n: 'Buhat Gym', t: ['day', 'gold', 'night'], in: 1.9, amb: ['gym', 'gym', 'gym'], mu: 'gym', out: 'court 46.6' },
   church: { n: 'San Telmo Church', t: ['day', 'day', 'night'], in: 2.4, amb: ['church', 'church', 'church'], mu: 'nave', out: 'plaza 23.8' }, chapel: { n: 'Seventh-day Adventist Church', t: ['day', 'dusk', 'night'], in: 1.6, amb: ['birds', 'birds', 'night'], mu: 'hymn', out: 'hill 19.8' },
   house: { n: 'Corvera house', t: ['day', 'gold', 'night'], in: -1.4, amb: ['birds', 'birds', 'night'], l: 'town 24.8' }, shed: { n: 'Tala’s shed', t: ['day', 'gold', 'night'], in: -2.8, amb: ['shop', 'shop', 'nightsea'] }, beach: { n: 'Isko’s beach', t: ['day', 'dusk', 'night'], in: 1.4, amb: ['sea', 'sea', 'nightsea'], l: 'perya' },
   perya: { n: 'Zeny’s peryahan', t: ['day', 'gold', 'night'], in: 2.0, get amb() { return fairOpen() ? ['fair', 'fair', 'fair'] : ['sea', 'sea', 'nightsea']; }, get mu() { return fairOpen() ? 'perya' : ''; }, l: 'town 64.2', r: 'beach' }
@@ -5771,13 +6320,13 @@ const PINS = [
   { k: 'bok', n: 'Bok’s Burger', s: 'National road', p: 'hiway', x: 17.4, at: [-22, 4.4], side: 'up', dy: 0, keys: ['bok', 'imak'] }, { k: 'cafe', n: 'Tantantan’s', s: 'Coffee, drinks, food', p: 'hiway', x: 50.6, at: [-11.6, 3.0], side: 'dn', dy: 0, keys: ['tantan', 'kenji'] },
   { k: 'hill', n: 'Adventist church', s: 'On the hill', p: 'hill', x: 17, at: [-17.2, -6.3], side: 'l', dy: 0, keys: ['ruth', 'vespers'] }, { k: 'plaza', n: 'San Telmo Church', s: 'The plaza', p: 'plaza', x: 21.8, at: [-3.4, 1.9], side: 'up', dy: 0, keys: ['anton'] },
   { k: 'town', n: 'Town', p: 'town', at: [7, 2.6], side: 'dn', dy: 0, keys: ['wall', 'foto', 'radio'] }, { k: 'house', n: 'Corvera house', p: 'house', at: [4.4, -2.5], side: 'r', dy: -.5, keys: ['house', 'step', 'bed', 'kenjin'] },
-  { k: 'court', n: 'Covered court', s: 'Basketball', p: 'court', x: 14.6, at: [15.6, 1.9], side: 'r', dy: .55, keys: ['dado', 'jepoy'] }, { k: 'perya', n: 'Peryahan', s: 'Rides, games, food', p: 'perya', x: 3, at: [7.4, 10.9], side: 'dn', dy: .1, keys: ['bibo', 'zeny', 'trio', 'prize'] }, { k: 'beach', n: 'Isko’s beach', p: 'beach', at: [18.8, 10.6], side: 'r', dy: 0, keys: ['beach'] }, { k: 'point', n: 'Parola Point', s: 'The lighthouse', p: 'point', at: [32.4, -8.6], side: 'dn', dy: 0, keys: ['tower', 'stone'] }
+  { k: 'court', n: 'Covered court', s: 'Basketball', p: 'court', x: 14.6, at: [15.6, 1.9], side: 'r', dy: .55, keys: ['dado', 'jepoy'] }, { k: 'gym', n: 'Buhat Gym', s: 'Behind the court', p: 'court', x: 45.6, at: [20.4, -4.2], side: 'up', dy: 0, keys: ['marlou'] }, { k: 'perya', n: 'Peryahan', s: 'Rides, games, food', p: 'perya', x: 3, at: [7.4, 10.9], side: 'dn', dy: .1, keys: ['bibo', 'zeny', 'trio', 'prize'] }, { k: 'beach', n: 'Isko’s beach', p: 'beach', at: [18.8, 10.6], side: 'r', dy: 0, keys: ['beach'] }, { k: 'point', n: 'Parola Point', s: 'The lighthouse', p: 'point', at: [32.4, -8.6], side: 'dn', dy: 0, keys: ['tower', 'stone'] }
 ];
 const FIRST = { // the first time you walk in somewhere
   hiway: ['The national road has two lanes and one carabao.', 'It goes from the pier to everything else.'], plaza: ['Every town has a middle. This one has a church, a saint, a man selling ice cream, and a clock that says four.', 'It isn’t four.'],
   court: ['The sound gets here before I do. A ball, on concrete. Every town in this country keeps time that way.'], hill: ['The road gives up halfway, and turns into a path. The path turns into a garden.', 'And past the garden there’s the whole sea.'],
   get perya() { return fairOpen() ? ['Six hundred and forty bulbs, one organ, and somebody shouting “LAST CHANCE” for the ninth time.', 'It smells of burnt sugar and diesel. I’m four years old again, and I don’t mind.'] : ['A truck, a tent, and about a hundred pieces of a wheel, lying in the grass in the order they’ll be needed.', 'A sign says it opens tonight. Somebody has already queued up. He’s about five.']; },
-  cafe: ['It smells of coffee and new wood. Three bulbs hang over the window. Two round, and one long.'], church: ['Inside it’s cool. Candles, floor wax, and about a hundred years of Sundays.'], chapel: ['White boards, sea light, and a floor so clean that I check my shoes.']
+  cafe: ['It smells of coffee and new wood. Three bulbs hang over the window. Two round, and one long.'], church: ['Inside it’s cool. Candles, floor wax, and about a hundred years of Sundays.'], chapel: ['White boards, sea light, and a floor so clean that I check my shoes.'], gym: ['Iron, rubber, and cement in old paint cans. It smells like somebody’s just left.']
 };
 // [x, label, what happens]: a key of acts(), a function, or lines of text
 const SPOTS = {
@@ -5797,6 +6346,8 @@ Object.assign(SPOTS, {
   hill: [[5.0, 'Garden', ['Okra, tomatoes, marigolds, in rows so straight that they look like music.', 'TAKE WHAT YOU NEED, says the sign. It doesn’t say anything else.']], [12.0, 'Notice board', ['_Sabbath School, Saturday, 9:00. Worship, 10:30. Vespers, Friday at sunset._', 'Under that, in pencil: _and pancakes_.']], [19.8, 'Church door', '>chapel'], [28.6, 'Swing', ['I push it once. It squeaks the first two notes of something.']], [30.8, 'Mango tree', ['There’s a ladder tied to it, and a sign: ONE EACH. WE TRUST YOU.', 'I take one. It’s terrible, being trusted.']], [38.4, 'Benches', 'vespers'], [44.2, 'The sea', ['You can see the Teeth from here, and the lighthouse, and how much dark there is in between.']]],
   chapel: [[1.0, 'Door', '>hill 19.8'], [4.4, 'Pews', ['There’s a knitted cushion on every seat. No two are the same. Somebody was thinking of each person.']], [9.6, 'Sister Ruth', 'ruth'], [13.3, 'Painting', ['The sea, very blue, and the light coming up. Along the bottom, on the sand, there’s a row of small yellow dots.', 'I count them. Eleven.']]]
 });
+SPOTS.court.push([43.9, 'Painted carabao', ['He’s got red shorts, and a jeepney’s wheels over his head, and he’s smiling.', 'He looks like he’s been holding it since 1987, and like nobody’s told him that he can stop.']], [46.8, 'Buhat Gym', '>gym'], [49.4, 'Open 24 hours', ['24 ORAS. WALANG PINTO. _Open 24 hours. There’s no door._', 'I look. There isn’t.']]);
+SPOTS.gym = [[1.1, 'The way out', '>court 46.8'], [2.5, 'The can', () => val('met_marlou') ? ['Twenty pesos each. There isn’t anybody to give it to. It’s always exactly right.'] : ['Twenty pesos, it says. PUT IT IN THE CAN. There isn’t anybody here to see if I do.', 'There’s a coin in it already. It’s still warm.']], [4.7, 'The bench', ['BAWAL BUHATIN ANG SARILING BANGKO, it says on the wall. _No lifting your own bench._', 'That’s what we say about people who brag. This one’s screwed to the floor, just in case.']], [6.5, 'The fan', ['It doesn’t turn anymore. It only blows on the wall.', 'Somebody’s written on the wall, in pencil: _Thank you._']], [8.8, 'The mirror', () => val('met_marlou') ? ['There’s half of me on each side of the crack. I asked him once which one was mine.', '“The one that’s lifting,” said Marlou.'] : ['There’s a crack in it, from the top to the bottom. If I stand in the right place, there’s half of me on each side.', 'They don’t quite match.']], [10.0, 'The bar', 'marlou'], [11.5, 'The board', () => val('met_marlou') ? ['Everybody’s name, and a line for every day they came. TALA has the most. She’s never told anybody.', `There’s a new one at the bottom, in very neat letters. _${S.name || 'Jiro'}_. ${['', 'One line.', 'Two lines.', 'Three lines.', 'Four lines.'][Math.min(4, S.gymdays || 1)]}`] : ['Everybody’s name, and a line for every day they came. TALA has the most. She’s never told anybody.']], [12.8, 'An old board', ['_TWO CANS. 212 STEPS. NO REST. E.C., 1998._', 'There’s room under it for the next name. Nobody’s ever needed it.']], [13.9, 'Tires', ['You’re supposed to pick up the big one and turn it over. Somebody’s given it a name, in chalk.', 'It’s called _Baby_.']]];
 // the peryahan: every stall has something to say, and most of them have something to play
 SPOTS.perya = [[1.4, 'The sign', () => fairOpen() ? ['Six feet of red paint, and one bulb that blinks when it feels like it.', 'Somebody has written under it, in marker: _and Sons_. Somebody else has crossed out “Sons.”'] : ['ZENY’S PERYAHAN. The bulbs are off. A man on a ladder is unscrewing one, looking at it, and screwing it back in.']], [8.9, 'Ticket booth', 'zeny'], [11.5, 'Tusok-tusok', 'fishball'], [15.4, 'Cotton candy', 'floss'], [20.3, 'Barilan', 'cork'], [25.5, 'Tumba lata', 'lata'], [30.1, 'Prizes', 'prize'], [36.6, 'Tsubibo', 'tsubibo'], [43.9, 'Picture board', 'trio'], [46.6, 'Under the wheel', 'bibo'], [49.4, 'The wheel', 'ruweda'], [61, 'The ship', 'viking'], [69.1, 'Bahay ng Lagim', 'lagim'], [75.6, 'Palo-sebo', 'sebo']];
 SPOTS.town.push([64.5, 'Down to the peryahan', '>perya']);
@@ -5833,8 +6384,8 @@ const FOLK = { // who is about, by place, for the three parts of the day
 const CREW = { Deckhand: 'crew', 'Woman at the gate': 'woman', Fisherman: 'fisher', 'Small girl': 'kid' };
 const Face = (() => {
   let J = null; const IM = {}, Q = { l: null, r: null }, ALT = { think: 'worry', side: 'neutral', grin: 'smile', shut: 'neutral', angry: 'worry', shock: 'worry', laugh: 'grin', idea: 'smile', proud: 'smile', tired: 'sad', bare: 'neutral' }; const app = document.documentElement;
-  const load = n => IM[n] || (IM[n] = new Promise((r, j) => { const i = new Image(); i.onload = () => r(IM[n] = i); i.onerror = e => { delete IM[n]; j(e); }; i.src = `g-aebd3f16/p_${n}.webp`; }));
-  const ports = () => J ? Promise.resolve(J) : fetch('g-aebd3f16/ports.json').then(r => r.json()).then(j => J = j);
+  const load = n => IM[n] || (IM[n] = new Promise((r, j) => { const i = new Image(); i.onload = () => r(IM[n] = i); i.onerror = e => { delete IM[n]; j(e); }; i.src = `g-d04c5c52/p_${n}.webp`; }));
+  const ports = () => J ? Promise.resolve(J) : fetch('g-d04c5c52/ports.json').then(r => r.json()).then(j => J = j);
   // who can be seen while they speak: somebody behind a wall, a phone or a microphone is only a voice
   let onCall = ''; const call = w => { if (TEST) return; onCall = w; app.classList.toggle('call', !!w); let f = $('#cf'); if (!f) { f = el('div', '', '<b></b><i></i>'); f.id = 'cf'; $('#fr').after(f); } if (w) f.firstChild.textContent = S.names[w] || WHO[w][0]; }; // somebody on a video call is a face in a phone
   const sheet = w => { if (w === 'me') return 'hero'; if (w && w === onCall) return w; const id = w === 'crew' ? CREW[S.names.crew] || 'crew' : w, a = World.A[id] || (Car.on && Car.who.find(p => p.id === id)); if (!a || w === 'dad' || w === 'tape' || a.an === 'back') return null; return w === 'tala' && S.tala_seen ? 'talaf' : id; };
@@ -5940,7 +6491,7 @@ function toast(t, k = '') { if (TEST) return; const n = el('div', 't ' + k); n.t
 function hud() { if (!S) return; $('#day').textContent = DAYS[S.day].replace(/, May /, ' '); $('#slot').textContent = SLOTS[S.slot] || ''; $('#sun').dataset.s = S.slot; $('#cash').textContent = '₱' + S.money + (S.loc === 'perya' && S.tix !== undefined ? `, ${S.tix} ${S.tix === 1 ? 'ticket' : 'tickets'}` : ''); $('#bPhone').classList.toggle('new', Object.values(S.un).some(Boolean)); $('#bNote').classList.toggle('new', !!S.newClue); }
 
 /* ---------- staging: what the @ lines do ---------- */
-const HOME = { home: null, dark: ['town', 21.2], radio: ['town', 33.6], lens: ['point', 31], boat: ['beach', 6.4], shed: ['shed'], pier: ['pier'], town: ['town'], house: ['house'], beach: ['beach'], point: ['point'], hiway: ['hiway'], cafe: ['cafe'], court: ['court'], plaza: ['plaza'], church: ['church'], hill: ['hill'], chapel: ['chapel'], perya: ['perya'], lagim: ['perya', 69.1] };
+const HOME = { home: null, dark: ['town', 21.2], radio: ['town', 33.6], lens: ['point', 31], boat: ['beach', 6.4], shed: ['shed'], pier: ['pier'], town: ['town'], house: ['house'], beach: ['beach'], point: ['point'], hiway: ['hiway'], cafe: ['cafe'], gym: ['gym'], court: ['court'], plaza: ['plaza'], church: ['church'], hill: ['hill'], chapel: ['chapel'], perya: ['perya'], lagim: ['perya', 69.1] };
 const ALIAS = { woman: 'f3', fisher: 'f1', feel: 'palms' }, sheetName = n => ALIAS[n] || n;
 function crowd(kind) { // everybody comes up the hill
   let r = 7; const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647, L = kind === 'pier' ? [10.6, 12.2, 13.3, 15.4, 16.9, 18.6, 20.8, 22.7] : [3.4, 4.5, 5.6, 6.7, 7.7, 12.9, 13.9, 14.9, 15.9, 16.9, 18, 3.0, 4.2, 5.4, 6.6, 13.4, 14.7, 16.1, 17.4, 8.2, 12.4]; if (kind === 'off') { for (const k in A) if (/^crowd/.test(k)) delete A[k]; return; }
@@ -5948,7 +6499,7 @@ function crowd(kind) { // everybody comes up the hill
 }
 function placeNpc(id) { const B = BGS[vis.bg]; if (!B || A[id] || id === 'dad' || id === 'tape') return; const n = B.npc || [12, -1]; World.put(id, { sheet: sheetName(id), x: n[0], dir: n[1], an: n[2] || 'idle', y: n[3] || 0, z: n[4] ?? -.2, al: WS.fadeTo ? 1 : 0, alTo: 1 }); }
 async function reveal() { if (vis.black && vis.set) { vis.black = 0; await World.fade(0, null, vis.white ? .9 : 1.7); vis.white = 0; } }
-const BLOCK = new Set(['go', 'walk', 'back', 'wait', 'game', 'explore', 'tut', 'eyes', 'stroll', 'phone', 'unfade', 'ride', 'hug']);
+const BLOCK = new Set(['go', 'walk', 'back', 'wait', 'game', 'explore', 'tut', 'eyes', 'stroll', 'phone', 'unfade', 'ride', 'hug', 'lift']);
 const CMD = {
   async bg(a) {
     const [n, how] = a.split(' '), B = BGS[n], t = typeof B.t === 'function' ? B.t() : B.t; hideBox(); artOff(); root.classList.remove('roam'); const same = WS.place === B.p && WS.set === t && !WS.fadeTo && !vis.black && A.hero, near = same && Math.abs(A.hero.x - B.me[0]) < 4.6; vis.bg = n; WS.talkers = []; WS.lock = 0; WS.lampTo = 1; WS.sea = 0; World.T.auto = true; WS.oldTo = 0;
@@ -5968,7 +6519,7 @@ const CMD = {
   heart() { Stage.st.pulse = 1; WS.shake = .6; Snd.sfx('thump'); if (navigator.vibrate && !CALM) try { navigator.vibrate([30, 120, 40]); } catch (e) { } }, async eyes() { hideBox(); const e = $('#eyes'); e.className = 'on'; if (!TEST) await sleep(2500); e.className = ''; if (!TEST) await sleep(350); },
   clue(a) { if (!CLUES[a]) console.warn('clue?', a); if (S.cl.includes(a)) return; S.cl.push(a); S.newClue = 1; Snd.sfx('clue'); toast('Noted: ' + CLUES[a][0], 'clue'); hud(); }, photo(a) { if (!S.ph.includes(a)) { S.ph.push(a); if (!/^(poster|seabook|print|letter|log|envelope)/.test(a) && !TEST) { Stage.st.white = .7; Snd.sfx('shutter'); toast('Photo saved', ''); } } },
   item(a) { S['it_' + a] = 1; Snd.sfx('good'); toast({ key: 'A brass key', tape: 'A cassette tape' }[a] || a, 'clue'); }, set(a) { effect(a); }, setmask(a) { S.him = +a; sepia(); }, today(a) { S[a] = S.day; }, call(a) { vis.call = a === 'off' ? '' : a; Face.call(vis.call); if (!vis.call) Face.off(); }, colorback() { root.style.setProperty('--old', 0); if (A.hero) { A.hero.oldTo = 0; } Stage.st.white = .8; Snd.sfx('chime'); }, name(a) { const [w, ...n] = a.split(' '); S.names[w] = n.join(' '); }, as(a) { S.names.crew = a; },
-  car(a) { return Car.cmd(a); },
+  car(a) { return Car.cmd(a); }, lift(a) { return Gym.lift(a); },
   sea(a) { WS.sea = a === 'off' ? 0 : 1; }, async both(a) { hideBox(); const [l, r] = a.split(' '); await Face.pair(l, r); }, beam(a) { Stage.st.beamTo = a === 'on' ? 1 : 0; vis.beam = Stage.st.beamTo; }, async tut(a) { hideBox(); if (a === 'map') S.x.map = 1; await tutorial(a); }, async game(a) { hideBox(); const [n, ...r] = a.split(' '), o = {}; r.forEach(q => { const [k, v] = q.split('='); o[k] = v; }); vis.g = 1; root.classList.add('ingame'); await Games[n](o); root.classList.remove('ingame'); vis.g = 0; if (A.hero && A.hero.an !== A.hero.base) World.anim('hero', A.hero.base); }, pay(a) { const n = k => S[k] || 0, v = { catch: Math.min(300, 80 + n('catch_score') * 10), hoops: 10 + Math.min(60, n('hoops_score') * 2), duel: 30, burger: Math.min(180, 30 + n('burger_score') * 15), ecar: [0, 40, 90, 140][n('ecar_score')] || 40, barista: Math.min(180, 20 + Math.round(n('cafe_score') / 20) * 10) }[a] || 180; effect('money+' + v); },
   async explore(a) { hideBox(); await explore(a); }, async phone(a) { hideBox(); const [w, id] = a.split(' '); if (A.hero && !/^(sit|gsit|crouch)$/.test(A.hero.an)) World.anim('hero', 'phone', true); await phoneChat(id); if (A.hero) World.anim('hero', A.hero.base); }, text(a) { const [w, ...t] = a.split(' '); message(w, t.join(' ')); }, ret() { return 'ret'; }, hub() { return 'hub'; }, slot() { return 'slot'; }, sleep() { return 'sleep'; }, end(a) { R.end = a; return 'end'; }
 };
@@ -6001,12 +6552,12 @@ function nextDay() { S.day++; S.slot = 0; if (S.day > 5) S.day = 5; const d = S.
 
 /* ---------- saves ---------- */
 const keepA = () => { const o = {}; for (const k in A) { const a = A[k]; o[k] = { sheet: a.sheet, x: +(a.goal ? a.goal.x : a.x).toFixed(2), y: a.y, z: +(a.tz ?? a.z).toFixed(2), dir: a.dir, an: a.base || 'idle', mood: a.mood, hold: a.hold, pat: a.pat }; } return o; };
-function snap() { return JSON.parse(JSON.stringify({ v: 6, S, lab: R.lab, off: R.i - (P.lab[R.lab] || 0), hub: !!R.hub, vis: Object.assign({}, vis, { A: keepA(), pl: WS.place, set: WS.set, glass: WS.glass, cam: World.T.auto ? null : [World.T.x, World.T.z, World.T.y, World.T.ty], lampTo: WS.lampTo, rain: WS.rain, car: Car.keep() }), when: Date.now() })); }
+function snap() { return JSON.parse(JSON.stringify({ v: 7, S, lab: R.lab, off: R.i - (P.lab[R.lab] || 0), hub: !!R.hub, vis: Object.assign({}, vis, { A: keepA(), pl: WS.place, set: WS.set, glass: WS.glass, cam: World.T.auto ? null : [World.T.x, World.T.z, World.T.y, World.T.ty], lampTo: WS.lampTo, rain: WS.rain, car: Car.keep() }), when: Date.now() })); }
 let cur = null; const chk = store.get('days', {});
 function checkpoint() { if (!S || R.stack.length) return; cur = snap(); store.set('auto', cur); if (/^day[2-5]$/.test(R.lab)) { const d = R.lab.slice(3); chk[d] = cur; store.set('days', chk); } store.set('seen', [...seen]); }
 async function restore(q) {
   q = JSON.parse(JSON.stringify(q)); R.run++; const me = R.run; R.stack = []; R.hub = false; closeAll(); hideBox(); optOff(); artOff(); mapOff(); tap = null; setSkip(false); root.classList.remove('roam', 'title'); root.classList.add('play'); await World.fade(1, [0, 0, 0], 4); if (me !== R.run) return; S = Object.assign(fresh(), q.S, { name: HERO }); for (const w in S.names) if (NAMES[w]) S.names[w] = NAMES[w]; vis = Object.assign({}, q.vis); vis.black = 1; vis.set = 0; hud(); if (vis.amb) Snd.ambience(vis.amb); if (vis.music) Snd.music(vis.music); Stage.st.beamTo = vis.beam || 0;
-  if (q.hub) { World.clear(); return hub(q.S.rx); } const b = P.lab[q.lab]; if (b == null) return hub(); let i = b + q.off; const o = P.ops[i]; if (!o || (o.t !== 'pick' && o.t !== 'say' && o.t !== 'cmd')) i = b + 1; if (/^day[2-5]$/.test(q.lab) && q.off < 2) i = b; if ((q.v || 2) < 4 && /^(room1|day3|day4|vee_again|board|day5|day5_mid|finale|end_|light_up|leave)/.test(q.lab)) i = b; if (((q.v || 2) < 5 && /^(kencall|mon2|day3|day4|board|day5_mid|tala3|finale|end_|light_up|leave)/.test(q.lab)) || ((q.v || 2) < 6 && /^(mon2|tala3|finale|end_|light_up|leave|day5_mid|bok)/.test(q.lab)) || /^(bib3|ride_again|trio|imk1)$/.test(q.lab)) i = b; R.lab = q.lab; Face.call(vis.call || ''); // these scenes have grown since version 3: begin them again
+  if (q.hub) { World.clear(); return hub(q.S.rx); } const b = P.lab[q.lab]; if (b == null) return hub(); let i = b + q.off; const o = P.ops[i]; if (!o || (o.t !== 'pick' && o.t !== 'say' && o.t !== 'cmd')) i = b + 1; if (/^day[2-5]$/.test(q.lab) && q.off < 2) i = b; if ((q.v || 2) < 4 && /^(room1|day3|day4|vee_again|board|day5|day5_mid|finale|end_|light_up|leave)/.test(q.lab)) i = b; if (((q.v || 2) < 5 && /^(kencall|mon2|day3|day4|board|day5_mid|tala3|finale|end_|light_up|leave)/.test(q.lab)) || ((q.v || 2) < 6 && /^(mon2|tala3|finale|end_|light_up|leave|day5_mid|bok)/.test(q.lab)) || ((q.v || 2) < 7 && /^(bib|ken_net|tala3|finale|end_|light_up|leave)/.test(q.lab)) || /^(bib3|ride_again|trio|imk1)$/.test(q.lab)) i = b; if (/^sun/.test(q.lab)) i = P.lab.sunday; R.lab = q.lab; Face.call(vis.call || ''); // these scenes have grown since version 3: begin them again
   if (q.vis.pl && !/^day[2-5]$/.test(q.lab)) { await World.enter(q.vis.pl, q.vis.set); World.clear(); for (const k in q.vis.A) World.put(k, q.vis.A[k]); WS.mode = 'scene'; WS.glass = q.vis.glass ?? -1; WS.lampTo = q.vis.lampTo ?? 1; WS.rain = q.vis.rain || 0; if (q.vis.car) { Car.put(q.vis.car); if (q.vis.car.who.some(p => p.id === 'hero') && A.hero) { A.hero.al = 0; A.hero.alTo = undefined; } } if (q.vis.cam) cam(...q.vis.cam); World.T.snap = 1; WS.talkers = vis.npc && A[vis.npc] ? ['hero', vis.npc] : []; vis.set = 1; sepia(); if (vis.art) CMD.art(vis.art); }
   if (me !== R.run) return; if (vis.say && P.ops[i].t === 'pick') { const [w, x, m] = vis.say; await reveal(); setLine(w, x); UI.box.classList.add('rdy'); if (w) Face.show(w, m || 'neutral'); } run(i);
 }
@@ -6086,7 +6637,7 @@ const FD = {"tick":[1,1,84,134],"shore":[86,1,640,120],"bell0":[727,1,190,118],"
 const FA = {"fc":[1,1,640,150],"cc":[1,152,640,150],"pan":[642,152,300,150],"wok":[1,303,280,136],"j_sweet":[282,303,56,66],"j_hot":[339,303,56,66],"j_suka":[396,303,56,66],"cone":[453,303,20,64],"head0":[474,303,56,40],"head1":[531,303,56,40],"fish0":[588,303,20,20],"fish1":[609,303,20,20],"fish2":[630,303,20,20],"fish3":[651,303,20,20],"squid0":[672,303,20,20],"squid1":[693,303,20,20],"squid2":[714,303,20,20],"squid3":[735,303,20,20],"kik0":[756,303,34,16],"kik1":[791,303,34,16],"kik2":[826,303,34,16],"kik3":[861,303,34,16]};
 
 /* ---------- the games in the new places ---------- */
-const Food = { im: null, load() { return Food.im ? Promise.resolve(Food.im) : new Promise((r, j) => { const i = new Image(); i.onload = () => r(Food.im = i); i.onerror = j; i.src = 'g-aebd3f16/g_food.webp'; }); } };
+const Food = { im: null, load() { return Food.im ? Promise.resolve(Food.im) : new Promise((r, j) => { const i = new Image(); i.onload = () => r(Food.im = i); i.onerror = j; i.src = 'g-d04c5c52/g_food.webp'; }); } };
 const inset = k => { const v = parseFloat(getComputedStyle(root).getPropertyValue(k)); return v > 0 ? v : 0; };
 function drawn(g, hh = 226) { // a canvas for drawn games: one drawn pixel always covers whole screen pixels
   const d = devicePixelRatio || 1, c = el('canvas', 'art'), B = { c, x: c.getContext('2d') }; const fit = () => { B.k = Math.max(1, Math.round(View.h * d / hh)) / d; B.W = Math.ceil(View.w / B.k); B.H = Math.ceil(View.h / B.k); c.width = B.W; c.height = B.H; c.style.width = B.W * B.k + 'px'; c.style.height = B.H * B.k + 'px'; B.x.imageSmoothingEnabled = false; B.l = inset('--sl') / B.k; B.r = inset('--sr') / B.k; B.fit && B.fit(); }; fit(); addEventListener('resize', fit); B.off = () => removeEventListener('resize', fit); g.prepend(c);
@@ -6643,7 +7194,7 @@ Games.lagim = () => new Promise(async res => {
 });
 
 /* ---------- the food at the peryahan: tusok-tusok and cotton candy ---------- */
-const Stall = { im: null, load() { return Stall.im ? Promise.resolve(Stall.im) : new Promise((r, j) => { const i = new Image(); i.onload = () => r(Stall.im = i); i.onerror = j; i.src = 'g-aebd3f16/g_fair.webp'; }); } };
+const Stall = { im: null, load() { return Stall.im ? Promise.resolve(Stall.im) : new Promise((r, j) => { const i = new Image(); i.onload = () => r(Stall.im = i); i.onerror = j; i.src = 'g-d04c5c52/g_fair.webp'; }); } };
 const putter = B => (n, x, y, s = 1, al = 1) => { const q = FA[n]; if (!q || !Stall.im) return; if (al < 1) B.x.globalAlpha = Math.max(0, al); B.x.drawImage(Stall.im, q[0], q[1], q[2], q[3], Math.round(x), Math.round(y), Math.round(q[2] * s), Math.round(q[3] * s)); if (al < 1) B.x.globalAlpha = 1; };
 /* ----- fishballs: spear the golden ones, pick the right jar ----- */
 const HUNGRY = [['Daniel', 'kenji'], ['Bibo', 'bibo'], ['A girl with a balloon', ''], ['Zeny', 'zeny'], ['Somebody’s lolo', ''], ['Bibo, again', 'bibo'], ['A policeman', ''], ['The ghost from room 13', ''], ['Two boys, one stick', ''], ['Bibo, “to make sure”', 'bibo'], ['Father Anton', '']], SAUCE = ['j_sweet', 'j_hot', 'j_suka'], SNAME = ['sweet', 'hot', 'suka'];
@@ -6816,11 +7367,156 @@ Games.ecar = (o = {}) => new Promise(async res => {
   W.T.snap = 1; gshow(); setTimeout(() => { if (T < 6 && !hold) note(first ? '<em>Daniel:</em> Hold to go. Slide to steer. And somebody has to be the engine.' : '<em>Kuya Imak:</em> You’re the engine.', 4200); }, 900);
 });
 
+/* ---------- the gym: a bag that swings, a bar on its rack, and two games with Marlou ---------- */
+const Gym = (() => {
+  const W = World, RX = 8.8, RY = 1.485, RZ = -2.17, M2 = -7.2, st = { off: 0 }; let sw = 0, sv = 0; // off: somebody's using the bar
+  function bar(x, y, z, a, k, bend = 0, lv = 3) { // two halves, so that it can bend, and Bibo's spirit level in the middle
+    W.sprite('gbar', 'w' + k, x, y, z, 1, 0, { shad: 0, rot: a - bend }); W.sprite('gbar', 'w' + k, x, y, z, -1, 0, { shad: 0, rot: a + bend }); W.sprite('glevel', 'p' + lv, x, y, z + .006, 1, 0, { shad: 0, rot: a });
+  }
+  function two(dt) { // two people with one bar: a paint can each, and somebody in the middle
+    const q = st.two, J = W.CH, D = J && J.pag; if (!D || !A.pa || !A.hero || !A.marlou) return; q.v += ((q.to - q.k) * 9 - 4.6 * q.v) * dt; q.k = clamp(q.k + q.v * dt, 0, 1.02); const f = clamp(q.k) * 5, i = Math.min(4, Math.floor(f)), n = clamp(Math.round(f), 0, 5), h = k => D.hd[D.an['grip' + k][2][0]][1] / 100, y = lerp(h(i), h(i + 1), f - i) + .195 + (q.to ? .004 * Math.sin(WS.t * 9) : 0);
+    for (const [id, a] of [['pa', 'grip'], ['hero', 'grip'], ['marlou', 'low']]) if (A[id].an !== a + n) { A[id].an = A[id].base = a + n; A[id].t0 = WS.t; } bar(RX, y, -.62, 0, 0, .012, 3); W.sprite('gbar', 'w0', RX, y, M2 + .62, 1, 0, { shad: 0 }); W.sprite('gbar', 'w0', RX, y, M2 + .62, -1, 0, { shad: 0 });
+  }
+  function draw(dt) {
+    if (st.two && !A.pa) st.two = null; if (st.two) two(dt); else if (!st.off) { bar(RX, RY, RZ, 0, 0, .012); W.sprite('gbar', 'w0', RX, RY, M2 - RZ, 1, 0, { shad: 0 }); W.sprite('gbar', 'w0', RX, RY, M2 - RZ, -1, 0, { shad: 0 }); }
+    const h = A.hero; if (h && Math.abs(h.x - 13.02) < .5 && Math.abs(h.v || 0) > .5) sv += (h.v || 0) * .10 * dt; sv += (-5.2 * sw - .30 * sv) * dt; sw += sv * dt; W.sprite('gbag', 'idle', 13.02, 3.26, -1.66, 1, 0, { rot: sw, shad: .8, bw: .30, bd: .12, gy: .012 });
+  }
+  async function lift(a) { // the last lift of the story
+    if (a === 'up') { if (st.two) st.two.to = 1; Snd.sfx('clink'); for (const [id, m] of [['pa', 'smile'], ['hero', 'grin'], ['marlou', 'smile']]) if (A[id]) A[id].mood = A[id].hold = m; const q = st.two; if (!TEST) setTimeout(() => { if (st.two === q) for (const id of ['bibo', 'kenji', 'imak']) if (A[id]) { A[id].mood = A[id].hold = 'grin'; W.anim(id, 'cheer'); } }, 950); return; } if (a === 'off') { st.two = null; return; } hideBox(); await World.fade(1, [0, 0, 0], 3.2); await have('pag', 'herog', 'marloug'); if (!TEST) await sleep(300); st.two = { k: 0, to: 0, v: 0 };
+    W.put('pa', { sheet: 'pag', x: 7.36, y: 0, z: -.60, dir: 1, an: 'grip0', goal: null, tz: undefined }); W.put('hero', { sheet: 'herog', x: 10.24, y: 0, z: -.60, dir: -1, an: 'grip0', goal: null, tz: undefined }); W.put('marlou', { sheet: 'marloug', x: 9.10, y: 0, z: -.98, dir: -1, an: 'low0', goal: null, tz: undefined }); if (A.bibo) W.put('bibo', { x: 6.05, y: 0, z: -1.45, dir: 1, an: 'idle', goal: null, tz: undefined }); if (A.imak) W.put('imak', { x: 5.15, y: 0, z: -1.10, dir: 1, an: 'idle', goal: null, tz: undefined }); if (A.kenji) W.put('kenji', { x: 11.62, y: 0, z: -1.25, dir: -1, an: 'idle', goal: null, tz: undefined });
+    for (const id in A) A[id].hold = null; Object.assign(W.T, { auto: false, x: 8.7, z: 6.1, y: 1.42, ty: 1.30, dx: 0, sp: .6, snap: 1 }); await World.fade(0, null, 2.6);
+  }
+  const have = async (...n) => { if (TEST) return; const b = setTimeout(() => $('#busy').className = 'on', 500); await Promise.race([Promise.all(n.map(k => Promise.resolve(Gfx.sheet('c_' + k)))), sleep(9000)]); clearTimeout(b); $('#busy').className = ''; }; // on a slow connection, wait for the figures
+  return { draw, bar, st, M2, lift, have, push(v) { sv += v; } };
+})();
+const TAU_ = Math.PI * 2, ISA = ['', 'Isa.', 'Dalawa.', 'Tatlo.', 'Apat.', 'Lima.', 'Anim.', 'Pito.', 'Walo.', 'Siyam.', 'Sampu.'];
+const trained = () => { if (S.gymday !== S.day) { S.gymday = S.day; S.gymdays = (S.gymdays || 0) + 1; } };
+
+/* ---- the bar: one thumb for each arm, and somebody with two fingers under it ---- */
+Games.bar = (o = {}) => new Promise(async res => {
+  if (TEST) { const ok = window.__good !== 0; S.bar_score = window.__good === 2 ? 2 : ok ? 3 : 1; S.bar_kg = ok ? 450 : 170; S.bar_best = Math.max(S.bar_best || 0, S.bar_kg); trained(); return res(); }
+  const G = Gfx, W = World, X = 8.8, Z = -1.42, Y0 = .055, first = !S.pl_bar; if (!WS.fadeTo) await gfade(); if (WS.place !== 'gym') await W.enter('gym', ['day', 'gold', 'night'][S.slot] || 'day');
+  for (const k in A) if (k !== 'hero' && k !== 'marlou') W.drop(k); W.put('hero', { sheet: 'herog', x: X, y: Y0, z: Z, dir: 1, an: 'front', goal: null, tz: undefined, mood: 'neutral', hold: null, al: 1, alTo: 1, talk: 0, v: 0 }); W.put('marlou', { sheet: 'marloug', x: X + 1.72, y: 0, z: -1.30, dir: -1, an: 'arms', goal: null, tz: undefined, mood: 'neutral', al: 1, alTo: 1, talk: 0 }); WS.talkers = []; Gym.st.off = 1;
+  W.T.auto = false; Object.assign(W.T, { x: X + .24, z: 3.40, y: 1.30, ty: 1.31, dx: 0, sp: 2.6, snap: 1 }); Snd.music('gym');
+  const g = gameLayer('gymbar', `<div class="pad" role="button" aria-label="Push the bar up"></div><div class="slate"><b>20</b><small>KILOS</small><canvas width="132" height="30"></canvas></div><div class="top"><p class="tip"></p></div><div class="say"></div><div class="th l"><i></i><b>PUSH</b></div><div class="th r"><i></i><b>PUSH</b></div>`), tip = g.querySelector('.tip'), say = g.querySelector('.say'), th = [...g.querySelectorAll('.th')], tb = th.map(q => q.querySelector('b')), kg = g.querySelector('.slate b'), cv = stat(g.querySelector('.slate canvas'));
+  const KG = [20, 30, 40, 50], GOAL = [4, 4, 3, 2], MORE = [1, 1, 2, 1], K = [{ g: .36, st: .20, c: .085, n: .10 }, { g: .43, st: .27, c: .12, n: .17 }, { g: .48, st: .31, c: .145, n: .22 }, { g: .52, st: .33, c: .155, n: .24 }], PUSH = 1.36;
+  const H = [0, 0], V = [0, 0], E = [1, 1], hold = [0, 0], key = [0, 0], pts = new Map(); let w = 0, n = 0, need = GOAL[0], more = MORE[0], up = 1, st = 'rack', sT = 1.5, T = 0, top = 0, stall = 0, tilt = 0, help = 0, helps = 0, clangs = 0, kilos = 0, auto = 0, shown = '', sayT = 0, clap = 0, bend = 0, bv = 0, by0 = 0, puff = [], total = 0, seen = {}, mx = X + 1.72, low = 0, done = 0, best = 0, rc = 0; const TB = []; // TB: how high each hand is in every picture
+  const tipT = t => { if (tip.textContent !== t) tip.textContent = t; }, talk = (t, ms = 1300) => { say.innerHTML = t; say.className = 'say on'; A.marlou.talk = 1; sayT = ms / 1000; }, emax = () => 1 - Math.min(.30, .035 * n);
+  const slate = () => { const c = cv; c.clearRect(0, 0, 132, 30); kg.textContent = KG[w]; for (let i = 0; i < n; i++) { const x = 5 + Math.floor(i / 5) * 40 + (i % 5) * 7; c.strokeStyle = '#fff3d8'; c.lineWidth = 3; c.beginPath(); if (i % 5 === 4) { c.moveTo(x - 32, 24); c.lineTo(x - 2, 6); } else { c.moveTo(x, 5 + i % 2); c.lineTo(x + 1, 25 - i % 2); } c.stroke(); } };
+  const side = x => { const q = x / View.w; return q < .40 ? [1, 0] : q > .60 ? [0, 1] : [1, 1]; }, sync = () => { hold[0] = key[0] || [...pts.values()].some(q => q[0]) ? 1 : 0; hold[1] = key[1] || [...pts.values()].some(q => q[1]) ? 1 : 0; };
+  const pad = g.querySelector('.pad'), dn = e => { e.preventDefault(); Snd.start(); pts.set(e.pointerId, side(pt(e).x)); sync(); }, mv = e => { if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, side(pt(e).x)); sync(); }, up_ = e => { if (pts.delete(e.pointerId)) sync(); }, kd = e => { if (e.target.closest && e.target.closest('button')) return; const k = e.key; if (/^(ArrowLeft|a|A)$/.test(k)) key[0] = 1; else if (/^(ArrowRight|d|D)$/.test(k)) key[1] = 1; else if (/^( |ArrowUp|w|W|Enter)$/.test(k)) { e.preventDefault(); key[0] = key[1] = 1; } else return; sync(); }, ku = e => { const k = e.key; if (/^(ArrowLeft|a|A)$/.test(k)) key[0] = 0; else if (/^(ArrowRight|d|D)$/.test(k)) key[1] = 0; else if (/^( |ArrowUp|w|W|Enter)$/.test(k)) key[0] = key[1] = 0; sync(); };
+  pad.addEventListener('pointerdown', dn); addEventListener('pointermove', mv); addEventListener('pointerup', up_); addEventListener('pointercancel', up_); addEventListener('keydown', kd); addEventListener('keyup', ku); const free = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up_); removeEventListener('pointercancel', up_); removeEventListener('keydown', kd); removeEventListener('keyup', ku); };
+  assist(g, () => auto = 1, 24000); if (window.__dbg) window.__GL = { H, E, V, hold, get up() { return up; }, get st() { return st; }, get w() { return w; }, get n() { return n; }, get helps() { return helps; }, get clangs() { return clangs; }, get kilos() { return kilos; }, get tilt() { return tilt; }, emax, set auto(v) { auto = v; }, get auto() { return auto; }, set(q) { if ('w' in q) { w = q.w; n = q.n || 0; need = GOAL[w]; more = MORE[w]; slate(); } if ('n' in q) n = q.n; if ('total' in q) total = q.total; if ('E' in q) E[0] = E[1] = q.E; } };
+  const noise = (i, t) => Math.sin(t * 1.7 + i * 2.6) * .55 + Math.sin(t * 3.9 + i * 5.1) * .30 + Math.sin(t * .63 + i * 1.3) * .45;
+  const dust = (x, y, k) => { for (let i = 0; i < k; i++) puff.push({ x: x + (Math.random() - .5) * .10, y: y + (Math.random() - .5) * .06, z: Z + .24, vx: (Math.random() - .5) * .7, vy: Math.random() * .5, t: 0, r: .006 + Math.random() * .014 }); };
+  const rack = () => { st = 'rack'; sT = 0; up = 1; H[0] = H[1] = 0; V[0] = V[1] = 0; help = 0; Snd.sfx('clank', .7); };
+  const clang = () => { clangs++; K[w].n *= .5; WS.shake = .9; Snd.sfx('clank', 1.2); if (navigator.vibrate) try { navigator.vibrate(70); } catch (e) { } const hi = H[0] > H[1] ? 0 : 1; H[0] = Math.max(0, H[0] - .10); H[1] = Math.max(0, H[1] - .10); up = 0; E[0] = Math.max(.5 * emax(), E[0]); E[1] = Math.max(.5 * emax(), E[1]); tilt = 0; rc++; talk(clangs % 2 ? 'Level.' : 'Elbows in.', 1500); tipT(`The ${hi ? 'right' : 'left'} side got away. Let go of it for a moment, and the other one catches up.`); A.hero.mood = 'shock'; low = .9; };
+  const rep = () => { n++; total++; kilos += KG[w]; up = 0; top = 0; rc = 0; bv += 1.6; Snd.sfx('chalk'); Snd.sfx(n > GOAL[w] ? 'good' : 'chime'); slate(); dust(X - .3, by0, 7); dust(X + .3, by0, 7); A.hero.mood = 'grin'; low = .5; help = 0; if (n >= need) { if (more > 0) { more--; need++; talk('<b>Isa pa.</b>', 1500); if (!seen.isa) { seen.isa = 1; tipT('“Isa pa” means one more. It always means one more.'); } } else talk(ISA[Math.min(10, n)], 900); } else talk(ISA[Math.min(10, n)], 900); if (n === 1 && w === 0) tipT('Let go, and let it come down.'); };
+  slate(); tipT(first ? 'One thumb for each arm. Hold both to push, and keep it level.' : 'Both sides at once. Keep it level.'); await Gym.have('herog', 'marloug'); await gshow();
+  WS.play = {
+    step(dt) {
+      T += dt; low = Math.max(0, low - dt); if (sayT > 0 && (sayT -= dt) <= 0) { say.className = 'say'; A.marlou.talk = 0; } else if (sayT > 0 && sayT < .5) A.marlou.talk = 0; const k = K[w];
+      if (st === 'rack') { const p = sT; sT += dt; if (w > 0 || total) { if (p < .75 && sT >= .75) { Snd.sfx('clink'); bv += .5; } if (p < 1.05 && sT >= 1.05) { Snd.sfx('clank', .6); bv += 1; slate(); } } if (p < 2.0 && sT >= 2.0) { Snd.sfx('puff'); dust(X - .12, 1.12, 9); dust(X + .12, 1.12, 9); } if (sT >= 2.9) { st = 'go'; Snd.sfx('clink'); if (w === 1 && !seen.r) { seen.r = 1; tipT('Rest at the bottom until your arms fill up again. Then push.'); } } }
+      if (st === 'go') {
+        if (auto) { const full = Math.min(E[0], E[1]) > .82 * emax(), a = (H[0] + H[1]) / 2; hold[0] = hold[1] = 0; if (up && (a > .04 || full)) { hold[0] = H[0] < H[1] + .035 ? 1 : 0; hold[1] = H[1] < H[0] + .035 ? 1 : 0; } }
+        for (const i of [0, 1]) {
+          const h = H[i], q = H[1 - i], lag = clamp((q - h) * 2.4), stick = Math.exp(-(((h - .52) / .17) ** 2)) * k.st, f = PUSH * (1 - stick) * (.52 + .48 * E[i]) * (1 + noise(i, T) * k.n) * (1 - .24 * lag); let v = hold[i] ? f - k.g : up && hold[1 - i] && h > .02 ? -.10 : -1.25; if (hold[i] && !up) v = -.45; if (help > 0) v = Math.max(v, .34) + clamp((q - h) * 3, -.3, .3); V[i] = lerp(V[i], v, 1 - Math.exp(-dt * 10)); const nh = clamp(h + V[i] * dt); if (nh === 0 && h > 0 && V[i] < -.6) { Snd.sfx('clink', .8); bv -= 1.1; } H[i] = nh; if (nh <= 0 || nh >= 1) V[i] = 0;
+          const c = hold[i] && up && !(help > 0) ? -k.c * (h > .3 && h < .8 ? 1.3 : 1) : h < .05 ? .34 : .10; E[i] = clamp(E[i] + c * dt, 0, emax());
+        }
+        const a = (H[0] + H[1]) / 2, d = H[0] - H[1]; if (Math.abs(d) > .345 && !(help > 0)) { if ((tilt += dt) > .22) clang(); } else tilt = Math.max(0, tilt - dt);
+        if (up && H[0] > .985 && H[1] > .985) { top += dt; if (top > .16) rep(); } else top = 0;
+        if (!up && H[0] < .03 && H[1] < .03) { up = 1; if (n >= need) { if (w < (S.bar_score === 3 && !first ? 3 : 2)) { w++; n = 0; need = GOAL[w]; more = MORE[w]; E[0] = E[1] = 1; rack(); talk(w === 3 ? 'Found another one.' : `${KG[w]}.`, 1500); } else { st = 'end'; sT = 0; } } else if (n === 1 && w === 0 && first) tipT('If one side gets ahead, let go of it for a moment.'); else if (n === 3 && w === 0) tipT(''); }
+        if (!up || a < .10) best = stall = 0; else if (Math.min(H[0], H[1]) > best + .012) { best = Math.min(H[0], H[1]); stall = 0; } else if (hold[0] || hold[1]) stall += dt; if ((stall > 1.25 && a > .12 || rc > 1 && up && a > .24) && !(help > 0)) { help = 1; helps++; stall = 0; talk(['It’s all you.', 'All you.', 'I’m not even touching it.', 'All you.'][(helps - 1) % 4], 1900); if (!seen.h) { seen.h = 1; tipT('He’s got two fingers under it. Next time, rest a little longer first.'); } }
+        if (help > 0 && !up) help = 0; if (!hold[0] && !hold[1] && help > 0 && a < .5) help = 0;
+      }
+      if (st === 'end') { sT += dt; if (sT > .6 && !done) { done = 1; end(); } }
+      const drop = bend; bv += (-150 * bend - 7 * bv) * dt; bend += bv * dt; if (Math.abs(drop) > 1) bend = 0;
+      puff = puff.filter(q => { q.t += dt; q.x += q.vx * dt; q.y += q.vy * dt; q.vx *= Math.exp(-dt * 3); q.vy = q.vy * Math.exp(-dt * 3) - .05 * dt; return q.t < 1.1; });
+      // what his face is doing
+      const h = A.hero, a = (H[0] + H[1]) / 2, act = up && (hold[0] || hold[1]); if (low <= 0) h.mood = st !== 'go' ? (st === 'end' ? 'grin' : 'neutral') : Math.abs(H[0] - H[1]) > .2 ? 'worry' : act && a > .22 && a < .95 ? (E[0] + E[1] < .7 ? 'worry' : 'angry') : E[0] + E[1] < .8 ? 'sad' : 'neutral';
+      // the thumbs
+      const dd = H[0] - H[1]; th.forEach((q, i) => { const me = i ? -dd : dd, wait = st === 'go' && up && me > .13, t = st !== 'go' ? '' : !up ? 'LET GO' : wait ? 'WAIT' : a < (hold[i] ? .13 : .04) && Math.min(E[0], E[1]) < (hold[i] ? .16 : .62 * emax()) ? 'REST' : 'PUSH'; if (tb[i].textContent !== t) tb[i].textContent = t; const c = 'th ' + (i ? 'r' : 'l') + (hold[i] ? ' dn' : '') + (wait ? ' wait' : '') + (t === 'REST' ? ' rest' : '') + (E[i] < .3 ? ' low' : '') + (st === 'go' ? ' on' : ''); if (q.className !== c) q.className = c; q.style.setProperty('--e', (E[i] * 100).toFixed(0) + '%'); });
+    },
+    draw(dt) {
+      const J = W.CH && W.CH.herog, h = A.hero, m = A.marlou; if (!J || !J.hd) return; if (!TB.length) for (let k = 0; k < 10; k++) TB.push(J.hd[J.an['p' + k + k][2][0]]);
+      const lv = (i, k) => { const q = clamp(k) * 9, a = Math.min(8, Math.floor(q)), f = q - a; return [lerp(TB[a][i * 2], TB[a + 1][i * 2], f) / 100, lerp(TB[a][i * 2 + 1], TB[a + 1][i * 2 + 1], f) / 100]; };
+      const on = st === 'go' ? 1 : st === 'rack' ? ease(clamp((sT - 2.35) / .5)) : 1 - ease(clamp((sT - .1) / .5)), first_ = st === 'rack' && (w > 0 || total) ? 1 - ease(clamp(sT / .5)) : 0, k = Math.max(on, first_);
+      let a = Math.round(H[0] * 9), b = Math.round(H[1] * 9); if (a - b > 3) a = b + 3; if (b - a > 3) b = a + 3; const n_ = k > .92 ? 'p' + a + b : st === 'end' ? (S.bar_score > 1 ? 'yes' : 'pant') : st === 'rack' && (w > 0 || total) && sT > .45 && sT < 1.9 ? 'pant' : 'front'; if (h.an !== n_) { h.an = h.base = n_; h.t0 = WS.t; }
+      const [lx, ly] = lv(0, H[0]), [rx, ry] = lv(1, H[1]), sag = .010 + .010 * w, x0 = X + (lx + rx) / 2, y0 = Y0 + (ly + ry) / 2, ang = Math.atan2(ry - ly, rx - lx), bx = lerp(8.8, x0, k), y = lerp(1.485, y0, k) + bend * .02, z = lerp(-2.17, Z + .15, k), l_ = clamp(Math.round(3 - (H[0] - H[1]) * 11), 0, 6); by0 = y0;
+      const kw = st === 'rack' && sT < 1.05 && w > 0 ? w - 1 : w; Gym.bar(bx, y, z, ang * k, kw, sag + bend * .05, l_); W.sprite('gbar', 'w' + kw, bx, y, Gym.M2 - z, 1, 0, { shad: 0, rot: ang * k - sag }); W.sprite('gbar', 'w' + kw, bx, y, Gym.M2 - z, -1, 0, { shad: 0, rot: ang * k + sag });
+      if (k > .92) { const sh = G.sheet('c_herog'), f = J.fr[J.an[h.an] ? J.an[h.an][2][0] : 0], q = J.hd[J.an[h.an][2][0]]; if (sh.a && q) for (const i of [0, 1]) { const px = f[0] + f[4] + q[i * 2], py = f[1] + f[3] - f[5] - q[i * 2 + 1], [ex, ey] = lv(i, H[i]); G.actors.push({ sh, ppm: 100, x: X + ex, y: Y0 + ey + bend * .02, z: z + .02, r: [Math.round(px - 9), Math.round(py - 8), 18, 16], ox: .5, oy: 8, dir: 1, shad: 0 }); } }
+      // Marlou: arms folded, until he isn't
+      const go = help > 0 ? X + .74 : X + 1.72, dx = go - mx; mx = Math.abs(dx) < .01 ? go : mx + Math.sign(dx) * Math.min(Math.abs(dx), dt * 2.6); m.x = mx; const an = help > 0 && mx < X + .95 ? 'two' + clamp(Math.round((H[0] + H[1]) / 2 * 7), 0, 7) : Math.abs(dx) > .04 ? 'walk' : m.talk ? 'idle' : 'arms'; if (m.an !== an) { m.an = m.base = an; m.t0 = WS.t; } m.z = help > 0 ? -1.28 : -1.30; m.dir = help > 0 || dx < .04 ? -1 : 1; if (m.talk && S.bar_score) m.mood = 'neutral';
+      for (const q of puff) G.dot(q.x, q.y, q.z, q.r * (1 + q.t * 2), [1, .97, .9], .55 * (1 - q.t / 1.1), 2); if (st === 'go' && Math.min(E[0], E[1]) < .45 && up) for (let i = 0; i < 3; i++) { const t = (T * .9 + i * .37) % 1; G.dot(X + (i - 1) * .15 + .02 * Math.sin(i * 9), Y0 + 1.72 - t * t * .5, Z + .22, .010, [.75, .9, 1], .7 * (1 - t), 2); }
+      const nr = mx < X + 1.3, [sx, sy] = nr ? W.toScreen(mx + .34, 1.62, -1.3) : W.toScreen(mx - .12, 1.98, -1.3); say.style.transform = `translate(${sx.toFixed(0)}px,${sy.toFixed(0)}px) translate(${nr ? '0,-50%' : '-50%,-100%'})`;
+    }
+  };
+  async function end() {
+    const bad = helps + clangs, sc = auto ? 2 : bad < 2 ? 3 : bad < 7 ? 2 : 1; S.bar_score = sc; S.bar_kg = kilos; const rec = kilos > (S.bar_best || 0) && S.bar_best; S.bar_best = Math.max(S.bar_best || 0, kilos); S.pl_bar = (S.pl_bar || 0) + 1; trained(); free(); hold[0] = hold[1] = 0; A.hero.mood = sc > 1 ? 'grin' : 'sad'; A.marlou.mood = sc > 2 ? 'smile' : 'neutral'; talk(sc > 2 ? '<b>Good.</b>' : sc > 1 ? 'Okay.' : 'Isa pa. Next time.', 2400); tipT(rec ? `${kilos} kilos. That’s more than last time.` : `${kilos} kilos, all together.`); Snd.sfx(sc > 1 ? 'cheer' : 'good'); await sleep(2900);
+    await gfade(); WS.play = null; Gym.st.off = 0; W.T.auto = true; W.T.snap = 1; W.put('hero', { sheet: 'hero', x: 8.8, y: 0, z: 0, dir: 1, an: 'idle', mood: 'neutral' }); W.put('marlou', { sheet: 'marloug', x: 10.05, y: 0, z: -.75, dir: -1, an: 'idle', mood: 'neutral', talk: 0 }); gameOff(); res();
+  }
+});
+
+/* ---- the mitts: left, right, duck, on the beat, and his whole face to read it from ---- */
+Games.mitt = (o = {}) => new Promise(async res => {
+  if (TEST) { const ok = window.__good !== 0; S.mitt_score = window.__good === 2 ? 2 : ok ? 3 : 1; S.mitt_run = ok ? 60 : 9; S.mitt_best = Math.max(S.mitt_best || 0, S.mitt_run); trained(); return res(); }
+  const W = World, first = !S.pl_mitt; if (!WS.fadeTo) await gfade(); if (WS.place !== 'gym') await W.enter('gym', ['day', 'gold', 'night'][S.slot] || 'day');
+  for (const k in A) if (k !== 'hero') W.drop(k); W.put('hero', { sheet: 'hero', x: 8.8, y: 0, z: 0, al: 0, alTo: 0, an: 'idle', goal: null, tz: undefined }); WS.talkers = []; W.T.auto = false; Object.assign(W.T, { x: 9.0, z: 3.3, y: 1.52, ty: 1.50, dx: 0, sp: 2.6, snap: 1 }); WS.focZ = 2.7; Snd.music('off');
+  let im, fim; $('#busy').className = 'on'; try { [im, fim] = await Promise.all([new Promise((r, j) => { const i = new Image(); i.onload = () => r(i); i.onerror = j; i.src = 'g-d04c5c52/mitts.webp'; }), Face.load('marlou'), Face.ports()]); } finally { $('#busy').className = ''; } const FJ = Face.J.marlou, RB = [1, 1, 287, 307], RP = [290, 1, 132, 246], RG = [424, 1, 137, 251];
+  const g = gameLayer('mitt', `<div class="pad" role="button" aria-label="Left and right"></div><div class="slate"><b>0</b><small>IN A ROW</small></div><div class="top"><p class="tip"></p></div><div class="say"></div><div class="duck"><b>DUCK!</b><i></i></div><div class="hint l">LEFT</div><div class="hint r">RIGHT</div>`), B = drawn(g, 300), x = B.x, tip = g.querySelector('.tip'), say = g.querySelector('.say'), num = g.querySelector('.slate b'), dk = g.querySelector('.duck'), dki = dk.querySelector('i'), hint = [...g.querySelectorAll('.hint')];
+  // three rounds, eight bars each, eight half beats to the bar
+  const BT = Snd.GB.b, BAR = BT * 4, E8 = BT / 2, ROUNDS = [['L...R...', 'L...R...', 'L.R.....', 'R.L.....', 'L.R.L...', 'R.L.R...', 'L.R.L.R.', 'L.R.....'], ['L.R...D.', 'L.R...D.', 'R.L.R...', 'D...L.R.', 'L.L.R...', 'R.R.L...', 'L.R.D...', 'L.R.L.R.'], ['LR..LR..', 'L.R.LR..', 'D.LR....', 'RL..D...', 'L.R.LRL.', 'R.L.D.R.', 'LRLR..D.', 'LR.LR.LR']], N = [], LV = []; let nb = 0; const T0 = 2.4;
+  ROUNDS.forEach((r, ri) => { r.forEach(p => { LV[nb] = 1 + (ri > 1 ? 1 : 0); [...p].forEach((c, i) => { if (c !== '.') N.push({ t: T0 + nb * BAR + i * E8, k: c, r: ri, h: 0 }); }); nb++; }); if (ri < 2) { LV[nb] = 0; nb++; } }); N.push({ t: T0 + nb * BAR, k: 'B', r: 2, h: 0 }); const END = T0 + nb * BAR + 1.0, BRK = [ROUNDS[0].length, ROUNDS[0].length + 1 + ROUNDS[1].length];
+  let T = 0, bar = 0, run = 0, best = 0, ok = 0, bad = 0, dip = 0, dipT = -9, auto = 0, shake = 0, white = 0, mood = 'neutral', moodT = 0, look = '', bl = 2, sayT = 0, said = 0, done = 0, lost = 0, seen = 0; const PT = { L: { r: 0, vr: 0, up: 0 }, R: { r: 0, vr: 0, up: 0 } }, GL = { L: -9, R: -9 }, pts = new Map(), FXs = [], WIN = () => .165 + Math.min(.05, lost * .012);
+  const tipT = t => { if (tip.textContent !== t) tip.textContent = t; }, talk = (t, ms = 900) => { say.innerHTML = t; say.className = 'say on'; sayT = ms / 1000; }, face = (m, s = .6) => { mood = m; moodT = s; };
+  const good = (n, d) => { const p = Math.abs(d) < .08; n.h = 1; ok++; run++; best = Math.max(best, run); lost = Math.max(0, lost - 1); num.textContent = run; num.className = ''; void num.offsetWidth; num.className = 'up'; const S_ = n.k === 'B' ? ['L', 'R'] : [n.k]; for (const s of S_) { PT[s].vr += p ? 15 : 10; FXs.push({ s, t: 0, p }); } shake = Math.max(shake, p ? .55 : .3); Snd.sfx('mitt', p ? 1.15 : .85); if (run % 10 === 0) { Snd.sfx('good'); talk(['Good.', 'Good.', 'Hm.', 'Okay.', 'Who are you?', 'Good.'][Math.min(5, run / 10 - 1)], 1100); face(run > 19 ? 'grin' : 'smile', 1.3); } else if (p && run > 5) face('smile', .35); if (navigator.vibrate) try { navigator.vibrate(p ? 18 : 10); } catch (e) { } };
+  const miss = (n, w) => { n.h = -1; bad++; lost++; run = 0; num.textContent = 0; if (n.k === 'D') { white = .9; shake = 1.3; Snd.sfx('thud'); talk('Sorry.', 1000); face('shock', .9); } else face('worry', .45); };
+  const duck = () => { if (T - dipT < .28) return; dipT = T; Snd.sfx('whoosh'); const n = N.find(q => !q.h && q.k === 'D' && Math.abs(q.t - T) < .34); if (n) { n.h = 1; ok++; run++; best = Math.max(best, run); num.textContent = run; face('smile', .5); } };
+  const punch = s => { const near = N.filter(q => !q.h && Math.abs(q.t - T) < WIN()).sort((a, b) => Math.abs(a.t - T) - Math.abs(b.t - T)), D = N.find(q => !q.h && q.k === 'D' && Math.abs(q.t - T) < .30); if (D && !(near[0] && near[0].k !== 'D')) return 0; const n = near.find(q => q.k === s || q.k === 'B'); GL[s] = T; if (n) { if (n.k === 'B') GL.L = GL.R = T; good(n, n.t - T); return 1; } Snd.sfx('whoosh'); if (near.length && near[0].k !== 'D') miss(near[0], 1); return 0; };
+  const pad = g.querySelector('.pad'), dn = e => { e.preventDefault(); Snd.start(); const p = pt(e), s = p.x < View.w / 2 ? 'L' : 'R'; const two = [...pts.values()].some(q => q.s !== s && performance.now() - q.t < 170); pts.set(e.pointerId, { s, y: p.y, t: performance.now(), d: 0 }); if (two && N.some(q => !q.h && q.k === 'D' && Math.abs(q.t - T) < .34)) return duck(); punch(s); }, mv = e => { const q = pts.get(e.pointerId); if (!q || q.d) return; if (pt(e).y - q.y > View.h * .055) { q.d = 1; duck(); } }, up = e => pts.delete(e.pointerId), kd = e => { if (e.repeat || (e.target.closest && e.target.closest('button'))) return; const k = e.key; if (/^(ArrowLeft|a|A)$/.test(k)) punch('L'); else if (/^(ArrowRight|d|D)$/.test(k)) punch('R'); else if (/^(ArrowDown|s|S| )$/.test(k)) { e.preventDefault(); duck(); } };
+  pad.addEventListener('pointerdown', dn); addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up); addEventListener('keydown', kd); const free = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); removeEventListener('keydown', kd); B.off(); };
+  assist(g, () => auto = 1, 18000); if (window.__dbg) window.__GL = { N, get T() { return T; }, get run() { return run; }, get ok() { return ok; }, get bad() { return bad; }, get best() { return best; }, WIN, punch, duck, set auto(v) { auto = v; }, set T(v) { T = v; bar = Math.max(0, Math.ceil((v - T0) / BAR)); N.forEach(n => { if (n.t < v - .3 && !n.h) n.h = 1; }); } };
+  tipT(first ? 'Tap the side he’s holding up, when the ring closes on it.' : 'Left, right, duck.'); await gshow();
+  const step = dt => {
+    T += dt; if (sayT > 0 && (sayT -= dt) <= 0) say.className = 'say'; if (moodT > 0) moodT -= dt; bl -= dt; if (bl < -.12) bl = 1.8 + Math.random() * 3; shake *= Math.exp(-dt * 7); white *= Math.exp(-dt * 5); for (const s of ['L', 'R']) { const p = PT[s]; p.vr += (-190 * p.r - 17 * p.vr) * dt; p.r += p.vr * dt; } for (const f of FXs) f.t += dt; while (FXs.length && FXs[0].t > .5) FXs.shift();
+    while (bar <= nb && T > T0 + bar * BAR - .22) { Snd.groove(bar, .10, Math.max(0, T0 + bar * BAR - T), LV[bar] === undefined ? 1 : LV[bar]); bar++; }
+    if (auto) for (const n of N) if (!n.h && T >= n.t - .01) n.k === 'D' ? duck() : punch(n.k === 'B' ? 'L' : n.k); for (const n of N) if (!n.h && T > n.t + (n.k === 'D' ? .18 : WIN())) { if (n.k === 'D' && T - dipT < .42) { n.h = 1; ok++; run++; } else miss(n); }
+    const nx = N.find(n => !n.h), dn_ = nx ? nx.t - T : 9; look = nx && dn_ < BT * 1.5 ? nx.k : ''; if (nx && nx.r === 0 && dn_ < BT * 1.1 && nx.sa === undefined && N.indexOf(nx) < 6) { nx.sa = 1; talk(nx.k === 'L' ? 'Left.' : 'Right.', 620); }
+    if (N.indexOf(nx) === 6 && !seen) { seen = 1; tipT('Watch his eyes. They go there first.'); } if (seen === 1 && T > T0 + 6 * BAR) { seen = 2; tipT(''); } BRK.forEach((b, i) => { if (T > T0 + b * BAR && !(said & 1 << i)) { said |= 1 << i; talk(i ? 'Isa pa.' : 'Breathe.', 1500); tipT(i ? '' : 'Next: DUCK. Swipe down, or tap with both thumbs.'); } }); if (T > T0 + (BRK[0] + 4) * BAR && T < T0 + (BRK[0] + 4) * BAR + .2) tipT('');
+    const D = N.find(q => q.k === 'D' && q.t - T < BT * 2 && q.t - T > -.15 && q.h !== -1); dk.className = 'duck' + (D && !(D.h && T > D.t) ? ' on' : ''); if (D) dki.style.width = clamp((D.t - T) / (BT * 2)) * 100 + '%'; hint.forEach((h, i) => h.className = 'hint ' + (i ? 'r' : 'l') + (T < T0 + 3 * BAR ? ' on' : '') + (nx && (nx.k === (i ? 'R' : 'L') || nx.k === 'B') && Math.abs(dn_) < .16 ? ' now' : ''));
+    if (T > END && !done) { done = 1; end(); }
+  };
+  const draw = () => {
+    const cx = Math.round(B.W / 2), H = B.H, beat = (T - T0) / BT, bob = Math.round(Math.abs(Math.sin(beat * Math.PI)) * -3) + 3, q = (T - dipT) / .46, dp = q > 0 && q < 1 ? Math.sin(q * Math.PI) : 0, jx = CALM ? 0 : (Math.random() - .5) * shake * 7, jy = CALM ? 0 : (Math.random() - .5) * shake * 7 - dp * 78; x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, B.W, H); x.globalAlpha = .34; x.fillStyle = '#0d1020'; x.fillRect(0, 0, B.W, H); x.globalAlpha = 1; x.translate(Math.round(jx), Math.round(jy));
+    // Marlou
+    const by = Math.max(8, H - 285) + bob, bx = cx - 146, hy = Math.round((PT.L.r + PT.R.r) * -.8); x.drawImage(im, ...RB, bx, by + hy, RB[2], RB[3]); if (H + 80 > by + hy + 307) { x.fillStyle = '#161215'; x.fillRect(bx + 8, by + hy + 306, 272, 90); }
+    const m = moodT > 0 ? mood : look === 'L' ? 'side' : look === 'R' ? 'think' : look === 'D' ? 'angry' : 'neutral', mt = sayT > .15 && Math.floor(T * 9) % 2 ? 1 : 0, [fx, fy, fw, fh] = FJ.box, cell = (k, a, b) => { const i = FJ.m[k]; if (i === undefined) return; x.drawImage(fim, FJ.ox + i % FJ.cols * fw, (i / FJ.cols | 0) * fh + a, fw, b - a, bx + 44 + fx, by + hy + fy + a, fw, b - a); }; cell(m + mt, 0, fh); if (bl < 0 && moodT <= 0) cell('shut0', 4, 48);
+    // his two pads, and a ring that closes on whichever one is next
+    const off = Math.min(152, cx - 60), PY = Math.round(H * .50); for (const s of ['L', 'R']) {
+      const e = s === 'L' ? -1 : 1, p = PT[s], n = N.find(k => !k.h && (k.k === s || k.k === 'B')), d = n ? n.t - T : 9, pr = n ? clamp(1 - (d - .06) / (BT * .9)) : 0; p.up = lerp(p.up, pr, .28); const X = cx + e * (off - 12 * p.up + p.r * 9), Y = PY + 26 - 30 * p.up + bob * .6 - Math.abs(p.r) * 5 + Math.sin(T * 2.1 + e) * 2, sc = 1 + .14 * p.up - Math.min(.10, Math.abs(p.r) * .06); p.X = X; p.Y = Y;
+      x.save(); x.translate(Math.round(X), Math.round(Y)); x.rotate(e * (.10 - .10 * p.up + p.r * .06)); x.scale(e * sc * -1, sc); x.drawImage(im, ...RP, -66, -70, RP[2], RP[3]); x.restore();
+      for (const k of N) { if (k.h || (k.k !== s && k.k !== 'B')) continue; const dd = k.t - T; if (dd > BT * 2 || dd < -.16) continue; const u = clamp(dd / (BT * 2)), r = 52 * sc + 74 * u, hot = Math.abs(dd) < .085; x.globalAlpha = .25 + .75 * (1 - u); x.lineWidth = hot ? 6 : 4; x.strokeStyle = '#14101a'; x.beginPath(); x.arc(X, Y + 1, r + 1, 0, 7); x.stroke(); x.lineWidth = hot ? 4 : 2; x.strokeStyle = hot ? '#8ff0b4' : '#ffe9c4'; x.beginPath(); x.arc(X, Y, r, 0, 7); x.stroke(); x.globalAlpha = 1; }
+    }
+    // the one that comes from the side
+    for (const n of N) { if (n.k !== 'D') continue; const d = n.t - T; if (d > .5 || d < -.42) continue; const e = N.indexOf(n) % 2 ? -1 : 1, u = (.42 - d) / .84, hitb = n.h === -1, X = cx + e * (hitb ? lerp(10, B.W * .7, clamp((-d - .10) / .34)) : lerp(B.W * .68, -B.W * .68, u)), Y = H * .40 + (hitb ? 0 : Math.cos((u - .5) * 3) * -14) + dp * 40, sc = 1.55; x.save(); x.translate(Math.round(X), Math.round(Y)); x.rotate(-e * 1.38); x.scale(sc, sc); x.drawImage(im, RP[0], RP[1] + 226, RP[2], 10, -66, 156, RP[2], 330); x.drawImage(im, ...RP, -66, -70, RP[2], RP[3]); x.restore(); }
+    // stars where it landed
+    for (const f of FXs) { const p = PT[f.s], k = f.t / .34; if (k > 1) continue; const r = (f.p ? 30 : 20) + 58 * ease(k); x.globalAlpha = 1 - k; x.fillStyle = f.p ? '#ffe07a' : '#fff3d8'; for (let i = 0; i < 9; i++) { const a = i * TAU_ / 9 + (f.p ? .2 : 0), w = .10 * (1 - k); x.beginPath(); x.moveTo(p.X + Math.cos(a - w) * r * .62, p.Y + Math.sin(a - w) * r * .62); x.lineTo(p.X + Math.cos(a) * r * 1.12, p.Y + Math.sin(a) * r * 1.12); x.lineTo(p.X + Math.cos(a + w) * r * .62, p.Y + Math.sin(a + w) * r * .62); x.fill(); } x.globalAlpha = 1; }
+    // my gloves. They're both for the left hand
+    for (const s of ['L', 'R']) { const e = s === 'L' ? -1 : 1, t = T - GL[s], k = t < .07 ? ease(clamp(t / .07)) : t < .11 ? 1 : 1 - ease(clamp((t - .11) / .22)), p = PT[s], RX_ = cx + e * Math.min(126, cx - 62), RY_ = H + 20 + dp * 40 + Math.sin(T * 2.6 + e) * 3 + bob * .5, X = lerp(RX_, (p.X || RX_) - e * 6, k), Y = lerp(RY_, (p.Y || RY_) + 16, k), sc = lerp(1.16, .86, k); x.save(); x.translate(Math.round(X), Math.round(Y)); x.rotate(e * lerp(.14, -.10, k)); x.scale(sc, sc); x.drawImage(im, ...RG, -66, -68, RG[2], RG[3]); x.restore(); }
+    x.setTransform(1, 0, 0, 1, 0, 0); if (dp > .02) { x.globalAlpha = dp * .5; x.fillStyle = '#0a0b14'; x.fillRect(0, 0, B.W, H * .22 * dp); x.globalAlpha = 1; } if (white > .03) { x.globalAlpha = Math.min(.85, white); x.fillStyle = '#fff'; x.fillRect(0, 0, B.W, H); x.globalAlpha = 1; } const sp = [(cx + 74) * B.k, (by + 30) * B.k]; say.style.transform = `translate(${sp[0].toFixed(0)}px,${sp[1].toFixed(0)}px)`;
+  };
+  loop(g, 'mitt', dt => { step(dt); draw(); });
+  async function end() {
+    const a = ok / Math.max(1, ok + bad), sc = auto ? 2 : a > .9 ? 3 : a > .65 ? 2 : 1, rec = S.mitt_best && best > S.mitt_best; S.mitt_score = sc; S.mitt_run = best; S.mitt_best = Math.max(S.mitt_best || 0, best); S.pl_mitt = (S.pl_mitt || 0) + 1; trained(); free(); moodT = 9; mood = sc > 2 ? 'grin' : sc > 1 ? 'smile' : 'neutral'; talk(sc > 2 ? '<b>Good.</b>' : sc > 1 ? 'Okay.' : 'Isa pa. Next time.', 2300); tipT(rec ? `${best} in a row. That’s more than last time.` : `${best} in a row.`); Snd.sfx(sc > 1 ? 'cheer' : 'good'); await sleep(2700);
+    await gfade(); WS.focZ = 0; W.T.auto = true; W.T.snap = 1; W.put('hero', { sheet: 'hero', x: 8.8, y: 0, z: 0, dir: 1, an: 'idle', mood: 'neutral', al: 1, alTo: 1 }); W.put('marlou', { sheet: 'marloug', x: 10.05, y: 0, z: -.75, dir: -1, an: 'idle', mood: 'neutral', talk: 0, al: 1, alTo: 1 }); gameOff(); Snd.music('gym'); res();
+  }
+});
+
 /* ---------- walking about, looking at things, the map ---------- */
-const KEYS = { house: ['house', 'step', 'bed', 'kenjin'], town: ['wall', 'foto', 'radio'], pier: ['pier', 'ferry'], shed: ['shed'], beach: ['beach'], point: ['tower', 'stone'], hiway: ['bok', 'imak', 'ecar'], cafe: ['tantan', 'kenji'], court: ['dado', 'jepoy'], church: ['anton'], chapel: ['ruth'], hill: ['vespers'], perya: ['bibo', 'zeny', 'trio', 'prize', 'ruweda', 'tsubibo', 'cork', 'lata', 'fishball', 'floss', 'viking', 'lagim', 'sebo'] };
-const PERSON = { dado: 'dado', jepoy: 'jepoy', bok: 'bok', anton: 'anton', tantan: 'tantan', ruth: 'ruth', kenji: 'kenji', kenjin: 'kenji', bibo: 'bibo', zeny: 'zeny', imak: 'imak' }; // whoever has something to say (the cousin is at the coffee shop by day, and on the porch at night)
+const KEYS = { house: ['house', 'step', 'bed', 'kenjin'], town: ['wall', 'foto', 'radio'], pier: ['pier', 'ferry'], shed: ['shed'], beach: ['beach'], point: ['tower', 'stone'], hiway: ['bok', 'imak', 'ecar'], cafe: ['tantan', 'kenji'], court: ['dado', 'jepoy'], gym: ['marlou'], church: ['anton'], chapel: ['ruth'], hill: ['vespers'], perya: ['bibo', 'zeny', 'trio', 'prize', 'ruweda', 'tsubibo', 'cork', 'lata', 'fishball', 'floss', 'viking', 'lagim', 'sebo'] };
+const PERSON = { dado: 'dado', jepoy: 'jepoy', bok: 'bok', anton: 'anton', tantan: 'tantan', ruth: 'ruth', kenji: 'kenji', kenjin: 'kenji', bibo: 'bibo', zeny: 'zeny', imak: 'imak', marlou: 'marlou' }; // whoever has something to say (the cousin is at the coffee shop by day, and on the porch at night)
 const Walk = { list: [], h: null, near: null, el: [], tip: 0 };
-const VERB = { map: 'Leave', ferry: 'Ferry', pier: 'Shop', wall: 'Read', foto: 'Go in', radio: 'Go up', house: 'Talk', bed: 'Sleep', shed: 'Talk', beach: 'Talk', stone: 'Read', tower: 'Go in', step: 'Look', dado: 'Talk', jepoy: 'Talk', bok: 'Talk', anton: 'Talk', tantan: 'Talk', ruth: 'Talk', vespers: 'Sit', kenji: 'Talk', kenjin: 'Talk', bibo: 'Talk', zeny: 'Talk', imak: 'Talk', ecar: 'Look', trio: 'Look', prize: 'Trade', ruweda: 'Look', tsubibo: 'Ride', cork: 'Play', lata: 'Play', fishball: 'Eat', floss: 'Spin', viking: 'Ride', lagim: 'Go in', sebo: 'Climb' };
+const VERB = { map: 'Leave', ferry: 'Ferry', pier: 'Shop', wall: 'Read', foto: 'Go in', radio: 'Go up', house: 'Talk', bed: 'Sleep', shed: 'Talk', beach: 'Talk', stone: 'Read', tower: 'Go in', step: 'Look', dado: 'Talk', jepoy: 'Talk', bok: 'Talk', anton: 'Talk', tantan: 'Talk', ruth: 'Talk', vespers: 'Sit', kenji: 'Talk', kenjin: 'Talk', bibo: 'Talk', zeny: 'Talk', imak: 'Talk', marlou: 'Train', ecar: 'Look', trio: 'Look', prize: 'Trade', ruweda: 'Look', tsubibo: 'Ride', cork: 'Play', lata: 'Play', fishball: 'Eat', floss: 'Spin', viking: 'Ride', lagim: 'Go in', sebo: 'Climb' };
 function walkOn(list, h, lane, on) { // give the player the controls; on: keep walking if the arrow is still held
   if (lane) WS.lane = lane.slice(); Object.assign(World.held, on ? { to: null } : { l: 0, r: 0, to: null, hold: 0, t0: 0 }); Walk.push = 0; Walk.list = list; Walk.h = h; Walk.near = null; WS.mode = 'roam'; WS.lock = 0; WS.talkers = []; if (A.hero) { A.hero.v = 0; A.hero.base = 'idle'; if (!/^(idle)$/.test(A.hero.an)) World.anim('hero', 'idle'); }
   $('#act').classList.remove('on', 'hot'); const w = $('#spots'); w.innerHTML = ''; Walk.el = list.map(s => { const b = el('button', 'spot ' + (s.kind || '') + (s.hot ? ' hot' : '') + (s.got ? ' got' : ''), `<i></i><span>${esc(s.n)}</span>`); b.onclick = () => { Snd.start(); interact(s); }; w.append(b); s.b = b; s.on = ''; return b; }); root.classList.add('roam'); root.classList.remove('scene', 'busy');
@@ -6841,7 +7537,7 @@ async function go_(to, dir) { // through a door, or on along the road: '>place x
   const [p, x] = to.replace('>', '').split(' '), P0 = PLACES[p]; if (!P0) return; WS.lock = 1; root.classList.add('busy'); let at = x !== undefined ? +x : undefined; if (dir && at === undefined) { await World.chars(); at = dir > 0 ? -.2 : (LANE[p] || 40) - .8; } if (!dir) Snd.sfx('door'); await roam(p, at, dir || 0);
 }
 const fairOpen = () => S.day > 2 || S.slot > 1, wheelOk = () => !!val('wheel_ok'); // the peryahan opens on Wednesday night; the wheel takes people once somebody has signed for it
-const LANE = { pier: 48, hiway: 61, plaza: 57, town: 66, court: 42, point: 43, hill: 47, beach: 37, house: 20, perya: 79 }; // where each road ends
+const LANE = { pier: 48, hiway: 61, plaza: 57, town: 66, court: 53, point: 43, hill: 47, beach: 37, house: 20, perya: 79 }; // where each road ends
 async function tell(lines, id) { const me = R.run; for (const l of [].concat(lines)) { await say('', l, 'sp' + id); if (me !== R.run) return; } hideBox(); }
 
 /* ---- a short walk inside a scene ---- */
@@ -6891,6 +7587,9 @@ function acts(k) { // what can happen in a place right now: [text, note, scene, 
     idle = S.day < 4 ? '“Thank you,” says Kuya Imak, to the tap.' : ['“Forty-six,” says Kuya Imak. I don’t think he means percent.', 'He’s holding a plate up to the light, and nodding at it.', '“Enjoy your evening,” he says to everybody, and they go home and do it.'][s];
     if (n('mon2_done') && !n('imk3')) { idle = 'He’s drying a plate. He looks at my face, and he stops.'; next('Ask him what a lighthouse costs', 'imk3'); } if (S.day === 4 && s > 0) again('Deliver the burgers with him', 'Earn money, two kilometers', 'play_ecar'); }
   if (k === 'ecar') idle = S.day < 4 ? ['TAHIMIK, it says on the back, in small silver letters. It means “quiet.” It’s the name of the car. I think it’s also an apology.', '{car} percent.'] : [['{car} percent. Somebody’s put a flower on the hood, in case it’s a shrine.'], ['{car} percent. There are three kids in it. He’s told them that they can stay until they find the button for the roof.'], ['{car} percent. The seats are still in “nap.”']][s];
+  if (k === 'marlou') { // he's at the gym by day; at night he's holding the other end of something for Bibo
+    if (!n('met_marlou')) idle = ['The bar’s still moving a little. There’s nobody here.', 'There’s a towel on the bench. It’s still wet.']; else if (!day || S.day > 4) idle = ['The bar’s cold. He’s down at the fair, holding the other end of something for Bibo.'];
+    else { idle = S.day === 3 ? '“Isa pa?” says Marlou. It means “one more.” It’s most of what he says.' : ['He nods at me. That’s good morning.', 'He looks at the clock. It’s four. It’s always four in here.'][s]; if (S.day === 4 && !n('mar2')) { idle = 'He looks at my hands. They’re fists. I hadn’t noticed.'; next('Tell him that you’re fine', 'mar2'); } again('The bar', S.bar_best ? `Best: ${S.bar_best} kilos` : 'Both sides at once', 'play_bar'); if (n('mar2')) again('The mitts', S.mitt_best ? `Best: ${S.mitt_best} in a row` : 'Left, right, duck', 'play_mitt'); } }
   if (k === 'anton') {
     if (!n('anton1')) { idle = 'A priest is standing on a pew, talking to a light bulb.'; next('Say hello', 'anton1'); } else { idle = n('anton3') ? 'He looks at his watch, looks up toward the tower, and smiles as if they’re both in on it.' : 'He’s putting out the hymnbooks, straightening each one twice.';
       if (!n('anton2') && S.day > 2) { idle = 'He’s mopping. He mops the way other people pray.'; next('Lift my feet', 'anton2'); } else if (n('anton2') && !n('anton3') && S.day > 3) { idle = 'There’s a small brass wheel on the floor, and Father Anton is looking at it with real fear.'; next('Look at the clock', 'anton3'); } sign('anton', 'sign_anton'); again('Ring the bell', 'Six o’clock, or near enough', 'play_bell'); } }
@@ -6969,6 +7668,7 @@ function kenHint() { // [his face, what he says]: the most useful thing I could 
   if (n('plug') && !n('generator')) return H('laugh', 'You’ve been walking around with a spark plug in your pocket! Take it to Tala!', 'tala2');
   if (!n('generator')) return H('think', 'Tala’s generator needs a spark plug. It’s three-fifty, at the pier.' + (n('imk2') && S.money >= 350 ? ' And you’ve got three-fifty, in an envelope, with ketchup on it. What are you waiting for?' : S.money < 350 ? ' And you’re broke. Flip some burgers. They don’t take up the day.' : ' You’ve got that much. I can see your money, it’s up in the corner.'), 'plug');
   if (s === 0 && !n('log')) return H('think', 'Keep this afternoon free, for the lighthouse. You could do something nice for your lola until then.', 'lola_day');
+  if (n('met_marlou') && !n('mar2') && d === 4 && S.him > 2) return H('worry', 'You’ve been making fists since breakfast. Go and see Marlou. He’s at the gym, behind the covered court. He won’t ask you anything. That’s the best part of him.', 'mar2');
   if (n('lola') < 6) return H('smile', 'You know everything about that house, except how your lola’s doing today. Go and help her with something.', 'lola_day');
   if (n('met_bibo') && !n('bib2')) return H('smile', 'Bibo’s all by himself under that wheel. Go down to the fair and help him with it. He’ll say that he doesn’t need any help. That’s how you know.', 'bib2');
   if (n('met_bibo') && !n('zen1')) return H('think', 'Ask the lady with the megaphone what happened in 1999. It’s the only thing she says quietly.', 'zen1');
@@ -6984,12 +7684,12 @@ function people(p, same) { // who is where, at this hour
   if (p === 'house') put('lola', 7.55, -1.12, 1, 'sit'); if (p === 'beach') { if (s === 0) put('isko', 12.1, -.9, -1, 'mend'); else if (s === 2 && n('met_isko') && !n('alibi')) put('isko', 7.1, -.5, 1, 'lantern'); } if (p === 'shed' && (day || (n('tala') > 3 && !n('roof')))) put('tala', 5.2, -1.05, 1, 'work');
   if (p === 'court') { if (day) { put('dado', 19.4, -.5, 1, n('court1') ? 'clip' : 'whist'); put('jepoy', 26.4, -1.5, n('court2') ? 1 : -1, 'drib'); } else if (S.day === 4 && n('court2') && !n('court3')) { put('dado', 18.0, -.5, 1, 'idle'); put('jepoy', 26.4, -1.5, -1, 'ready'); put('jo', 22.6, -1.9, -1, 'idle'); put('jb', 24.0, -2.3, -1, 'sit'); put('jr', 28.4, -2.4, 1, 'ready'); } }
   if (n('met_kenji') && p === 'cafe' && day) put('kenji', 3.0, -1.9, 1, 'type'); if (n('met_kenji') && p === 'house' && !day && S.day < 5) put('kenji', 2.75, -1.0, -1, 'type');
-  if (p === 'perya' && fairOpen() && n('met_bibo')) { put('zeny', 9.6, -1.5, -1, s > 1 ? 'mega' : 'idle'); put('bibo', 46.7, -1.2, 1, n('tower_ok') ? 'sit' : 'clip', undefined); } else if (p === 'perya' && fairOpen()) put('zeny', 9.6, -1.5, -1, 'mega'); if (p === 'hiway') put('bok', 18.6, -4.15, -1, 'cook'); const rich = p === 'hiway' && n('met_imak') && S.day < 5; if (rich) put('imak', 21.2, -1.9, s > 1 ? 1 : -1, s > 1 ? 'serve' : 'wash', 'imaka'); if (p === 'cafe') put('tantan', 9.35, -2.75, -1, n('tan1') ? 'pour' : 'wipe'); if (p === 'church') put('anton', 11.4, -.7, 1, n('anton1') ? s === 2 ? 'lantern' : 'think' : 'up'); if (p === 'chapel') put('ruth', 9.1, -1.8, 1, 'play');
+  if (p === 'perya' && fairOpen() && n('met_bibo')) { put('zeny', 9.6, -1.5, -1, s > 1 ? 'mega' : 'idle'); put('bibo', 46.7, -1.2, 1, n('tower_ok') ? 'sit' : 'clip', undefined); } else if (p === 'perya' && fairOpen()) put('zeny', 9.6, -1.5, -1, 'mega'); if (p === 'hiway') put('bok', 18.6, -4.15, -1, 'cook'); const rich = p === 'hiway' && n('met_imak') && S.day < 5; if (rich) put('imak', 21.2, -1.9, s > 1 ? 1 : -1, s > 1 ? 'serve' : 'wash', 'imaka'); if (n('met_marlou') && S.day < 5) { if (p === 'gym' && day) put('marlou', 10.05, -.75, -1, 'idle', 'marloug'); if (p === 'perya' && !day && fairOpen()) put('marlou', 48.55, -1.7, -1, 'spot'); } if (p === 'cafe') put('tantan', 9.35, -2.75, -1, n('tan1') ? 'pour' : 'wipe'); if (p === 'church') put('anton', 11.4, -.7, 1, n('anton1') ? s === 2 ? 'lantern' : 'think' : 'up'); if (p === 'chapel') put('ruth', 9.1, -1.8, 1, 'play');
   if (p === 'hill' && S.day === 4 && s === 1 && n('ruth2') && !n('ruth3')) { put('ruth', 37.4, -1.2, 1, 'idle'); put('choir', 39.6, -2.0, 1, 'sing'); put('choirm', 41, -1.6, 1, 'sing'); put('kid', 36.4, -2.0, 1, 'idle'); }
   if (S.day < 5) ((FOLK[p] || [])[s] || []).forEach((f, i) => { const id = 'folk' + i; if (rich && f[2] > 22.6 && f[2] < 28.2) f = [f[0], f[1], 28.7 + i % 2 * .9, -1, f[4] + .5]; if (on.has('kenji') && p === 'cafe' && f[2] < 4) return; on.add(id); if (same && A[id] && A[id].sheet === f[0]) return; if (on.has(f[0]) && A[f[0]]) return; World.put(id, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4], pat: f[5] ? [f[5], f[6]] : null, pan: f[1], slow: f[1] === 'run' ? 2.5 : 1.1 + i * .13, wait: 1 + i * 2 }); }); return on;
 }
 function spotList(p) {
-  const L = SPOTS[p].filter(q => !(q[2] === 'imak' && !A.imak) && !(q[2] === 'ecar' && !Car.parked())).map(([x, n, f], i) => { const s = { x, n, f, i, p }; if (typeof f === 'string') { s.verb = VERB[f] || 'Look'; s.hot = acts(f).A.some(a => a[4]); if (f === 'house') Object.assign(s, { who: 'lola', y: 1.75, z: -1, sx: 8.75, n: S.names.lola || 'Old woman' }); if (f === 'beach') { const o = A.isko; if (o) Object.assign(s, { x: o.x, who: 'isko', y: 2.0, z: -.7, sx: o.x + (o.dir < 0 ? -1.3 : 1.3), n: S.names.isko || 'Old fisherman' }); else Object.assign(s, { n: 'Nets', verb: 'Look' }); } if (f === 'shed') { if (A.tala) Object.assign(s, { who: 'tala', y: 2.05, z: -.9, sx: 3.9, n: 'Tala' }); } if (f === 'tower') { s.y = 2.2; } if (f === 'radio') s.y = 1.8; if (f[0] === '>') { const q = f.slice(1).split(' ')[0]; Object.assign(s, { kind: 'exit door', verb: PLACES[p].out ? 'Go out' : q === 'hill' || q === 'house' ? 'Go up' : 'Go in', y: PLACES[p].out ? 2.0 : 2.3, z: -.6, r: 1.0, hot: !PLACES[p].out && (KEYS[q] || []).concat(q === 'hill' ? KEYS.chapel : []).some(z => acts(z).A.some(a => a[4])) }); } if (PERSON[f]) { const o = A[PERSON[f]]; if (o) Object.assign(s, { x: o.goal ? o.goal.x : o.x, who: PERSON[f], y: f === 'bok' ? 2.25 : f === 'ruth' ? 1.75 : /^kenji/.test(f) ? 1.72 : 2.05, z: o.z, n: S.names[PERSON[f]] || n, sx: { dado: 17.9, jepoy: 24.6, bok: 17.3, anton: 9.9, tantan: 8.0, ruth: 7.6, kenji: 4.4, kenjin: 1.2, bibo: 45.4, zeny: 8.3, imak: 20.1 }[f] }); else s.verb = 'Look'; if (f === 'dado' && !o) Object.assign(s, { n: 'The court', y: 1.6 }); } if (f === 'vespers' && A.ruth) Object.assign(s, { x: 35.4, n: 'Everybody' }); } return s; });
+  const L = SPOTS[p].filter(q => !(q[2] === 'imak' && !A.imak) && !(q[2] === 'ecar' && !Car.parked())).map(([x, n, f], i) => { const s = { x, n, f, i, p }; if (typeof f === 'string') { s.verb = VERB[f] || 'Look'; s.hot = acts(f).A.some(a => a[4]); if (f === 'house') Object.assign(s, { who: 'lola', y: 1.75, z: -1, sx: 8.75, n: S.names.lola || 'Old woman' }); if (f === 'beach') { const o = A.isko; if (o) Object.assign(s, { x: o.x, who: 'isko', y: 2.0, z: -.7, sx: o.x + (o.dir < 0 ? -1.3 : 1.3), n: S.names.isko || 'Old fisherman' }); else Object.assign(s, { n: 'Nets', verb: 'Look' }); } if (f === 'shed') { if (A.tala) Object.assign(s, { who: 'tala', y: 2.05, z: -.9, sx: 3.9, n: 'Tala' }); } if (f === 'tower') { s.y = 2.2; } if (f === 'radio') s.y = 1.8; if (f[0] === '>') { const q = f.slice(1).split(' ')[0]; Object.assign(s, { kind: 'exit door', verb: PLACES[p].out ? 'Go out' : q === 'hill' || q === 'house' ? 'Go up' : 'Go in', y: PLACES[p].out ? 2.0 : 2.3, z: -.6, r: 1.0, hot: !PLACES[p].out && (KEYS[q] || []).concat(q === 'hill' ? KEYS.chapel : []).some(z => acts(z).A.some(a => a[4])) }); } if (PERSON[f]) { const o = A[PERSON[f]]; if (o) Object.assign(s, { x: o.goal ? o.goal.x : o.x, who: PERSON[f], y: f === 'bok' ? 2.25 : f === 'ruth' ? 1.75 : /^kenji/.test(f) ? 1.72 : 2.05, z: o.z, n: S.names[PERSON[f]] || n, sx: { dado: 17.9, jepoy: 24.6, bok: 17.3, anton: 9.9, tantan: 8.0, ruth: 7.6, kenji: 4.4, kenjin: 1.2, bibo: 45.4, zeny: 8.3, imak: 20.1, marlou: 8.7 }[f] }); else s.verb = 'Look'; if (f === 'dado' && !o) Object.assign(s, { n: 'The court', y: 1.6 }); } if (f === 'vespers' && A.ruth) Object.assign(s, { x: 35.4, n: 'Everybody' }); } return s; });
   const P0 = PLACES[p], nm_ = q => PLACES[q.split(' ')[0]].n; if (P0.l) L.push({ x: WS.lane[0] + .35, n: p === 'hill' ? 'Back down to the road' : p === 'house' ? 'Down into town' : nm_(P0.l), f: '>' + P0.l, kind: 'edge l', verb: 'Go', y: 1.35, z: 0, r: 1.0, dir: -1 }); if (P0.r) L.push({ x: WS.lane[1] - .35, n: nm_(P0.r), f: '>' + P0.r, kind: 'edge r', verb: 'Go', y: 1.35, z: 0, r: 1.0, dir: 1 }); if (!P0.l && !P0.out) L.push({ x: P0.in, n: 'Map', f: 'map', kind: 'exit', verb: 'Map', y: 2.12, z: 0, r: .9 }); return L;
 }
 async function onSpot(s) {
@@ -6998,7 +7698,7 @@ async function onSpot(s) {
 }
 async function doAct(x) { const l = x[2], me = R.run; if (l === 'shop') return shop(); if (l === 'prizes') return prizeShop(); if (l === 'ken_hint') { const [m, t] = kenHint(); for (const q of [[m, t], ['neutral', kenLeft()]]) { await say('kenji', q[1], 'kh' + q[1].length + q[1].charCodeAt(9), q[0]); if (me !== R.run) return; } return hideBox(); } if (/^x_/.test(l)) { root.classList.remove('roam'); WS.mode = 'scene'; await call(l); WS.mode = 'roam'; return; } R.hub = false; walkOff(); if (l === 'bed') { return bedtime(); } goto(l); }
 async function hub(x) {
-  R.run++; const me = R.run; R.hub = true; R.stack = []; tap = null; hideBox(); optOff(); vis.npc = null; if (S.day === 2 && !S.names.mon) { R.hub = false; return goto('mon1'); } if (S.day > 1 && S.day < 5 && S.slot < 2 && !S.met_kenji && (S.day > 2 || S.slot)) { R.hub = false; return goto('ken1'); } if (S.day > 1 && S.day < 5 && S.met_kenji && !S.met_bibo && fairOpen()) { R.hub = false; return goto('bib1'); } if (((S.day === 3 && S.slot === 2) || (S.day === 4 && S.slot < 2)) && S.met_bibo && !S.met_imak) { R.hub = false; return goto('imk1'); } if (S.day === 4 && S.met_imak && !S.imk2) { R.hub = false; return goto('imk2'); } if (S.day === 4 && S.slot === 2 && !S.mon2_done) { R.hub = false; return goto('mon2'); } R.lab = 'hub'; hud(); if (window.__trace) window.__trace('hub', S);
+  R.run++; const me = R.run; R.hub = true; R.stack = []; tap = null; hideBox(); optOff(); vis.npc = null; if (S.day === 2 && !S.names.mon) { R.hub = false; return goto('mon1'); } if (S.day > 1 && S.day < 5 && S.slot < 2 && !S.met_kenji && (S.day > 2 || S.slot)) { R.hub = false; return goto('ken1'); } if (S.day > 1 && S.day < 5 && S.met_kenji && !S.met_bibo && fairOpen()) { R.hub = false; return goto('bib1'); } if (((S.day === 3 && S.slot === 2) || (S.day === 4 && S.slot < 2)) && S.met_bibo && !S.met_imak) { R.hub = false; return goto('imk1'); } if (S.day === 4 && S.met_imak && !S.imk2) { R.hub = false; return goto('imk2'); } if (S.day > 2 && S.day < 5 && S.slot < 2 && S.met_bibo && !S.met_marlou) { R.hub = false; return goto('mar1'); } if (S.day === 4 && S.slot === 2 && !S.mon2_done) { R.hub = false; return goto('mon2'); } R.lab = 'hub'; hud(); if (window.__trace) window.__trace('hub', S);
   if (TEST) { cur = snap(); setTimeout(() => { const all = [], M = []; for (const p in KEYS) for (const k of KEYS[p]) for (const a of acts(k).A) if (k !== 'step') { all.push([k, a[2] === 'leave' ? 'leave_ask' : a[2]]); M.push(a); } const c = window.__hub(all, S), a = M[all.findIndex(q => q[1] === c)]; if (c === 'shop') { for (const k of ['plug', 'batteries', 'has_coffee', 'has_bibingka']) if (!owned(k) && S.money >= SHOP[k][1] && (!window.__buy || window.__buy(k, S))) effect(`money-${SHOP[k][1]} ${k}`); S.shopped = 1; return hub(); } if (/^x_/.test(a[2])) return call(a[2]).then(() => hub()); if (a[2] === 'ken_hint') { kenHint(); return hub(); } if (c === 'prizes') { for (const k in PRIZES) if (!owned(k) && (S.tix || 0) >= PRIZES[k][1]) effect(`tix-${PRIZES[k][1]} ${k}`); return hub(); } R.hub = false; if (a[2] === 'bed') return bedtime(); goto(a[2]); }, 0); return; }
   await roam(S.loc || 'house', x ?? S.lx ?? (WS.place === S.loc && A.hero ? A.hero.x : null)); if (me === R.run && !S.x.map) { S.x.map = 1; if (S.day > 1) await tutorial('map'); }
 }
@@ -7008,9 +7708,9 @@ async function roam(p, x, dir) {
   const night = S.slot > 1, m = S.day > 4 ? 'tense' : PL.mu ? PL.mu : night ? 'warm' : 'theme', am = S.day > 4 ? 'storm' : PL.amb[S.slot]; if (vis.music !== m) CMD.music(m); if (vis.amb !== am) CMD.amb(am); fetchAhead(); WS.lane = [World.C.D ? World.C.D.J.lane[0] : 0, World.C.D ? World.C.D.J.lane[1] : 10]; walkOn(spotList(p), onSpot, WS.lane, dir); keep(); if (!same) { const c = $('#place'); c.innerHTML = `<b>${PL.n}</b><span>${DAYS[S.day].split(',')[0]}, ${SLOTS[S.slot].toLowerCase()}</span>`; c.className = 'on'; clearTimeout(roam.t); roam.t = setTimeout(() => c.className = '', 2600); vis.black = 0; vis.set = 0; if (dir && !World.held.l && !World.held.r) { World.held.to = clamp(hx + dir * 1.7, ...WS.lane); } await World.fade(0, null, dir ? 3.4 : 2); if (me === R.run && FIRST[p] && !S.x['at_' + p]) { S.x['at_' + p] = 1; await sleep(dir ? 500 : 250); if (me !== R.run || WS.lock) return; WS.lock = 1; World.held.to = null; root.classList.add('busy'); World.anim('hero', 'idle'); await tell(FIRST[p], 'first_' + p); if (me !== R.run) return; WS.lock = 0; root.classList.remove('busy'); keep(); } nextDoor(p); }
 }
 let nd = 0; async function nextDoor(p) { // fetch the places next to this one, so that walking on is quick
-  const me = ++nd, q = [PLACES[p].r, PLACES[p].l, ...SPOTS[p].map(a => a[2]).filter(f => typeof f === 'string' && f[0] === '>')].filter(Boolean).map(a => a.replace('>', '').split(' ')[0]); await sleep(1500); for (const k of q) for (const e of ['.json', '_a.webp', '_m.webp', '_l.webp']) { if (me !== nd || TEST) return; await fetch(`g-aebd3f16/${k}${e}`).then(r => r.blob()).catch(() => 0); }
+  const me = ++nd, q = [PLACES[p].r, PLACES[p].l, ...SPOTS[p].map(a => a[2]).filter(f => typeof f === 'string' && f[0] === '>')].filter(Boolean).map(a => a.replace('>', '').split(' ')[0]); await sleep(1500); for (const k of q) for (const e of ['.json', '_a.webp', '_m.webp', '_l.webp']) { if (me !== nd || TEST) return; await fetch(`g-d04c5c52/${k}${e}`).then(r => r.blob()).catch(() => 0); }
 }
-let ahead = 0; async function fetchAhead() { if (ahead || TEST) return; ahead = 1; for (const k of ['isle', 'pier', 'hiway', 'plaza', 'court', 'hill', 'cafe', 'church', 'chapel', 'beach', 'shed', 'point', 'radio', 'dark', 'lens', 'boat', 'perya', 'tsu', 'lagim', 'daan1', 'daan2', 'daan3', 'daan0']) for (const q of ['.json', '_a.webp', '_m.webp', '_l.webp']) { await sleep(700); await fetch(`g-aebd3f16/${k}${q}`).then(r => r.blob()).catch(() => 0); } }
+let ahead = 0; async function fetchAhead() { if (ahead || TEST) return; ahead = 1; for (const k of ['isle', 'pier', 'hiway', 'plaza', 'court', 'gym', 'hill', 'cafe', 'church', 'chapel', 'beach', 'shed', 'point', 'radio', 'dark', 'lens', 'boat', 'perya', 'tsu', 'lagim', 'daan1', 'daan2', 'daan3', 'daan0']) for (const q of ['.json', '_a.webp', '_m.webp', '_l.webp']) { await sleep(700); await fetch(`g-d04c5c52/${k}${q}`).then(r => r.blob()).catch(() => 0); } for (const k of ['p_marlou', 'c_marlou', 'c_marlou_n', 'c_marloug', 'c_marloug_n', 'c_herog', 'c_herog_n', 'mitts', 'ph_gym']) { await sleep(500); await fetch(`g-d04c5c52/${k}.webp`).then(r => r.blob()).catch(() => 0); } }
 const keep = () => { if (!S || !R.hub) return; S.rx = A.hero ? +A.hero.x.toFixed(1) : null; cur = snap(); store.set('auto', cur); };
 /* ---- the island seen from above ---- */
 const Pins = {
@@ -7051,7 +7751,7 @@ for (const [b, k] of [['bPhone', 'phone'], ['bNote', 'note'], ['bMenu', 'menu'],
 function open(cls, html) { UI.layer.innerHTML = ''; UI.layer.className = 'on ' + cls; const p = el('div', 'panel', html); UI.layer.append(p); return p; }
 function closeAll() { UI.layer.className = ''; UI.layer.innerHTML = ''; if (S && WS.mode === 'roam' && A.hero && A.hero.an === 'phone') World.anim('hero', 'idle'); }
 const btn = (t, f, c = '') => { const b = el('button', 'b ' + c); b.innerHTML = t; b.onclick = e => { Snd.start(); Snd.sfx('click'); f(e); }; return b; };
-const pict = n => `g-aebd3f16/${n}.webp`;
+const pict = n => `g-d04c5c52/${n}.webp`;
 async function card(t, s, small) { const c = $('#card'); c.innerHTML = `<b>${fmt(t)}</b><span>${fmt(s || '')}</span>`; c.className = 'on' + (small ? ' sm' : ''); if (!TEST) await sleep(small ? 1100 : 2500); c.className = small ? 'sm' : ''; if (!TEST) await sleep(small ? 300 : 600); }
 function tutorial(k) {
   return new Promise(res => {
@@ -7103,6 +7803,7 @@ function leads() {
 }
 function leads2() { // the five stories away from the main road
   const L = [], n = k => val(k), d = S.day, g = ['dado', 'bok', 'anton', 'ruth'].filter(q => n('sig_' + q)).length; if (d > 4) return L; if (!n('met_kenji')) { if (n('ken0')) L.push('Daniel’s on the afternoon ferry. He says his defense is “online.”'); } else L.push(...kenNews().slice(0, 3).map(q => q[2])); L.push(...fairLeads()); if (d === 3 && !n('met_imak') && n('met_bibo')) L.push('Daniel’s waiting for a parcel. It’s on the last ferry, tonight. He says that it’s an emergency.'); if (d === 4 && n('met_imak') && !n('imk3')) L.push(n('mon2_done') ? 'Mon’s offering five hundred thousand pesos for the point. Kuya Imak’s at the burger stand, and he knows what everything costs.' : 'Kuya Imak’s at the burger stand until Saturday. He’s at ' + Car.pct() + ' percent.');
+  if (d > 2 && n('met_marlou') && !n('mar2')) L.push(d > 3 ? 'Marlou’s at the gym, behind the covered court. He hasn’t asked me anything. He’s looked at my hands, though.' : 'Marlou’s at the gym, behind the covered court. It’s always four o’clock in there.');
   L.push(!n('court1') ? 'There’s a ball bouncing under a big roof, past the end of town. An old man with a whistle, and a scoreboard that’s stuck.' : !n('court2') ? d > 2 ? 'Something’s wrong with Jepoy, at the covered court. He’s shooting with the wrong hand.' : 'Coach Dado’s final has been paused at twelve seconds since 1999. I’ll look in again tomorrow.' : !n('court3') && 'Friday night, at the covered court. Coach Dado wants to finish something.');
   L.push(!n('bok1') ? 'Bok’s Burger, on the national road. Buy one, take one. So who takes the other one?' : !n('bok2') ? d > 2 ? 'Kuya Bok keeps his mother’s order book under the counter.' : 'Every night Kuya Bok puts a second burger out. Every morning it’s gone.' : !n('bok3') && 'Friday is the twenty-second. Kuya Bok wants to stay up, and see who comes.');
   L.push(!n('anton1') ? 'The clock on San Telmo Church says four. It always says four.' : !n('anton2') ? d > 2 ? 'Father Anton is mopping. He says he thinks better with a mop.' : 'Father Anton rang the bell until four, once. There’s more to it than that.' : !n('anton3') && (d > 3 ? 'Father Anton has taken the tower clock apart. By accident.' : 'That tower clock needs somebody who grew up with clocks. Maybe on Friday.'));
@@ -7114,7 +7815,7 @@ function notebook(tab = 'leads') {
   if (tab === 'leads') { const l2 = leads2(); b.innerHTML = '<ul class="leads">' + leads().map(t => `<li>${t}</li>`).join('') + '</ul>' + (val('met_kenji') && S.day < 5 && WS.mode === 'roam' && !WS.lock ? '<p class="kenq"></p>' : '') + (l2.length ? '<p class="lead">Around the island. These don’t use up the day.</p><ul class="leads side">' + l2.map(t => `<li>${t}</li>`).join('') + '</ul>' : ''); }
   if (b.querySelector('.kenq')) b.querySelector('.kenq').append(btn('Ask Daniel what to do next', () => { phoneOpen('kenji'); const q = document.querySelector('#layer .rep'); q && q.click(); }));
   if (tab === 'clues') b.innerHTML = S.cl.length ? '<div class="cols">' + S.cl.slice().reverse().map(k => `<div class="clue"><b>${CLUES[k][0]}</b><p>${CLUES[k][1]}</p></div>`).join('') + '</div>' : '<p>Nothing yet. I should look around.</p>';
-  if (tab === 'people') { const bar = (v, m = 6) => `<span class="bar"><i style="width:${clamp(v / m) * 100}%"></i></span>`; const R_ = [['lola', S.lola, 'Says she was asleep.', 'asleep'], ['tala', S.tala, 'Says she doesn’t care about the lighthouse.', 'gen'], ['isko', S.isko, 'Never told anyone he rowed Elias across.', 'crossed'], ['vee', S.vee, 'Says the tapes were lost.', 'tapes'], ['mon', null, 'Says he saved fourteen people.', 'fourteen']].filter(r => S.names[r[0]]), T_ = [['dado', 'Counted fifteen blankets. Nobody asked him for the number.', 'blankets', 'He’s waiting for twelve seconds to finish.'], ['bok', 'His mother asked “what boat?” for years, until it turned into a joke.', 'orders', 'He makes two of everything.'], ['anton', 'Saw one pair of dry shoes. He was ten.', 'dryshoes', 'Nobody told him he could stop.'], ['ruth', 'Told the inspector everything. He wrote down “choir.”', 'darkboat', 'She read my face once, and handed me a hymnbook.'], ['tantan', 'Tells the short story about the name. The long one is better.', 'threetans', 'His third customer was me.'], ['zeny', 'Keeps three receipts in a frame. Nobody ever asks a peryahan anything.', 'receipts', 'She shouts everything except the important parts.']].filter(r => S.names[r[0]]), row = ([k, n, x, t]) => `<div class="who"><canvas width="130" height="130" data-f="${k}"></canvas><div><b>${esc(n)}</b>${x}<p>${t}</p></div></div>`; b.innerHTML = `<p class="lead">Everyone in this town has told one lie about that night.</p><div class="ppl">` + [...R_.map(([k, v, t, c]) => [k, S.names[k], v == null ? '' : bar(v), val(c) ? t : 'I haven’t caught it yet.']), ['me', S.name, `<span class="bar mask"><i style="width:${clamp(S.him / 9) * 100}%"></i></span>`, S.him > 7 ? 'I answer to his name before I answer to mine.' : S.him > 3 ? 'It gets easier every time I say it in his voice.' : 'Still me.']].map(row).join('') + '</div>' + (T_.length ? '<p class="lead">Some of them told the truth. Nobody wrote it down.</p><div class="ppl">' + T_.map(([k, t, c, u]) => row([k, S.names[k], '', val(c) ? t : u])).join('') + '</div>' : '') + (S.names.kenji ? `<p class="lead">${S.met_bibo ? 'And two of them weren’t' : 'And one of them wasn’t'} even born yet.</p><div class="ppl">` + (S.met_bibo ? row(['bibo', S.names.bibo, '', val('bib3') ? 'His first signature was upside down, at the top of a wheel, on my back.' : 'He’s scared of heights. That’s why he checks.']) : '') + row(['kenji', S.names.kenji, '', val('ken_true') ? 'He said it was online. It was in Room 304. He came anyway.' : 'He looks to the left whenever he isn’t telling me something.']) + '</div>' : '') + (S.met_imak ? '<p class="lead">And one of them’s only here until it’s full.</p><div class="ppl">' + row(['imak', S.names.imak, '', val('imk3') ? 'Sixty million is a price, he says. Five hundred thousand’s a tip.' : val('imk2') ? 'He could’ve bought the whole light. He asked for the smallest thing it needs.' : 'He says thank you to windows.']) + '</div>' : ''); b.querySelectorAll('[data-f]').forEach(async c => { const k = c.dataset.f, n = k === 'me' ? 'hero' : k === 'tala' && S.tala_seen ? 'talaf' : k; await Face.ports(); const im = await Face.load(n); c.getContext('2d').drawImage(im, 34, 34, 130, 130, 0, 0, 130, 130); }); }
+  if (tab === 'people') { const bar = (v, m = 6) => `<span class="bar"><i style="width:${clamp(v / m) * 100}%"></i></span>`; const R_ = [['lola', S.lola, 'Says she was asleep.', 'asleep'], ['tala', S.tala, 'Says she doesn’t care about the lighthouse.', 'gen'], ['isko', S.isko, 'Never told anyone he rowed Elias across.', 'crossed'], ['vee', S.vee, 'Says the tapes were lost.', 'tapes'], ['mon', null, 'Says he saved fourteen people.', 'fourteen']].filter(r => S.names[r[0]]), T_ = [['dado', 'Counted fifteen blankets. Nobody asked him for the number.', 'blankets', 'He’s waiting for twelve seconds to finish.'], ['bok', 'His mother asked “what boat?” for years, until it turned into a joke.', 'orders', 'He makes two of everything.'], ['anton', 'Saw one pair of dry shoes. He was ten.', 'dryshoes', 'Nobody told him he could stop.'], ['ruth', 'Told the inspector everything. He wrote down “choir.”', 'darkboat', 'She read my face once, and handed me a hymnbook.'], ['tantan', 'Tells the short story about the name. The long one is better.', 'threetans', 'His third customer was me.'], ['zeny', 'Keeps three receipts in a frame. Nobody ever asks a peryahan anything.', 'receipts', 'She shouts everything except the important parts.']].filter(r => S.names[r[0]]), row = ([k, n, x, t]) => `<div class="who"><canvas width="130" height="130" data-f="${k}"></canvas><div><b>${esc(n)}</b>${x}<p>${t}</p></div></div>`; b.innerHTML = `<p class="lead">Everyone in this town has told one lie about that night.</p><div class="ppl">` + [...R_.map(([k, v, t, c]) => [k, S.names[k], v == null ? '' : bar(v), val(c) ? t : 'I haven’t caught it yet.']), ['me', S.name, `<span class="bar mask"><i style="width:${clamp(S.him / 9) * 100}%"></i></span>`, S.him > 7 ? 'I answer to his name before I answer to mine.' : S.him > 3 ? 'It gets easier every time I say it in his voice.' : 'Still me.']].map(row).join('') + '</div>' + (T_.length ? '<p class="lead">Some of them told the truth. Nobody wrote it down.</p><div class="ppl">' + T_.map(([k, t, c, u]) => row([k, S.names[k], '', val(c) ? t : u])).join('') + '</div>' : '') + (S.names.kenji ? `<p class="lead">${S.met_bibo ? 'And two of them weren’t' : 'And one of them wasn’t'} even born yet.</p><div class="ppl">` + (S.met_bibo ? row(['bibo', S.names.bibo, '', val('bib3') ? 'His first signature was upside down, at the top of a wheel, on my back.' : 'He’s scared of heights. That’s why he checks.']) : '') + row(['kenji', S.names.kenji, '', val('ken_true') ? 'He said it was online. It was in Room 304. He came anyway.' : 'He looks to the left whenever he isn’t telling me something.']) + '</div>' : '') + (S.met_imak ? '<p class="lead">And one of them’s only here until it’s full.</p><div class="ppl">' + row(['imak', S.names.imak, '', val('imk3') ? 'Sixty million is a price, he says. Five hundred thousand’s a tip.' : val('imk2') ? 'He could’ve bought the whole light. He asked for the smallest thing it needs.' : 'He says thank you to windows.']) + '</div>' : '') + (S.met_marlou ? '<p class="lead">And one of them’s been here since Monday.</p><div class="ppl">' + row(['marlou', S.names.marlou, '', val('mar2') ? '“Then it isn’t a one-man lift,” he said.' : 'He was holding the other end of the tape measure.']) + '</div>' : ''); b.querySelectorAll('[data-f]').forEach(async c => { const k = c.dataset.f, n = k === 'me' ? 'hero' : k === 'tala' && S.tala_seen ? 'talaf' : k; await Face.ports(); const im = await Face.load(n); c.getContext('2d').drawImage(im, 34, 34, 130, 130, 0, 0, 130, 130); }); }
   if (tab === 'photos') { b.innerHTML = S.ph.length ? '<div class="album">' + S.ph.map((k, i) => `<button data-p="${k}" style="--r:${[-2, 1.5, -1, 2.2][i % 4]}deg"><img src="${pict(pic_(k))}" alt="${cap_(k)}" loading="lazy"></button>`).join('') + '</div>' : '<p>No photos yet.</p>'; b.querySelectorAll('[data-p]').forEach(q => q.onclick = () => { const k = q.dataset.p; Snd.sfx('page'); b.innerHTML = `<figure><img src="${pict(pic_(k))}" alt=""><figcaption>${cap_(k)}</figcaption></figure>`; b.querySelector('figcaption').append(btn('Back to photos', () => notebook('photos'))); }); }
   p.querySelectorAll('[data-k]').forEach(q => q.onclick = () => { Snd.sfx('page'); notebook(q.dataset.k); }); closeX(p);
 }
@@ -7144,9 +7845,9 @@ function shop() {
 }
 /* ---- endings and title ---- */
 async function ending(id) {
-  R.run++; hideBox(); Face.call(''); const got = store.get('ends', {}); got[id] = 1; store.set('ends', got); if (window.__trace) window.__trace('END:' + id, S); if (TEST) { window.__done && window.__done(id, S); return; } await World.fade(1, [0, 0, 0], .8); vis.black = 1; vis.set = 0; await sleep(900); const n = Object.keys(got).length, E = ENDINGS[id]; const B = BGS[E[2]]; vis.bg = E[2]; await World.enter(B.p, id === 'light' ? 'dawn' : id === 'price' ? 'day' : typeof B.t === 'function' ? B.t() : B.t); World.clear(); Stage.st.beamTo = id === 'light' ? 1 : 0; WS.mode = 'scene'; WS.talkers = []; cam(E[3] ?? 10, 11, 2.2); World.T.snap = 1; await World.fade(0, null, 1); WS.fadeTo = .45;
-  const p = open('end', `<div><small>Ending ${n} of 5</small><h1>${E[0]}</h1><p>${E[1]}</p><dl><div><dt>Clues</dt><dd>${S.cl.length}/${Object.keys(CLUES).length}</dd></div><div><dt>Photos</dt><dd>${S.ph.length}/${Object.keys(PHOTOS).length}</dd></div><div><dt>Side stories</dt><dd>${['court3', 'bok3', 'anton3', 'tan3', 'ruth3', 'ken_true', 'bib3', 'imk3'].filter(k => val(k)).length}/8</dd></div><div><dt>Endings</dt><dd>${n}/5</dd></div></dl></div><div class="r"><p class="hint">${n < 5 ? HINTS[Object.keys(ENDINGS).find(k => !got[k])] : 'That’s all of them. Go and call your father.'}</p></div>`), r = p.querySelector('.r');
-  const back = [2, 3, 4, 5].filter(d => chk[d]); if (back.length) { r.append(el('h3', '', 'Go back to the morning of')); const g = el('div', 'rowb'); back.forEach(d => g.append(btn(DAYS[d].split(',')[0], () => restore(chk[d])))); r.append(g); } r.append(btn('Title screen', () => { closeAll(); title(); }, 'pri'));
+  R.run++; hideBox(); Face.call(''); const got = store.get('ends', {}); got[id] = 1; store.set('ends', got); if (window.__trace) window.__trace('END:' + id, S); if (TEST && window.__sunday && S.met_marlou && !S.sunday_done) { S['e_' + id] = 1; return goto('sunday'); } if (TEST) { window.__done && window.__done(id, S); return; } await World.fade(1, [0, 0, 0], .8); vis.black = 1; vis.set = 0; await sleep(900); const n = Object.keys(got).length, E = ENDINGS[id]; const B = BGS[E[2]]; vis.bg = E[2]; await World.enter(B.p, id === 'light' ? 'dawn' : id === 'price' ? 'day' : typeof B.t === 'function' ? B.t() : B.t); World.clear(); Stage.st.beamTo = id === 'light' ? 1 : 0; WS.mode = 'scene'; WS.talkers = []; cam(E[3] ?? 10, 11, 2.2); World.T.snap = 1; await World.fade(0, null, 1); WS.fadeTo = .45;
+  const p = open('end', `<div><small>Ending ${n} of 5</small><h1>${E[0]}</h1><p>${E[1]}</p><dl><div><dt>Clues</dt><dd>${S.cl.length}/${Object.keys(CLUES).length}</dd></div><div><dt>Photos</dt><dd>${S.ph.length}/${Object.keys(PHOTOS).length}</dd></div><div><dt>Side stories</dt><dd>${['court3', 'bok3', 'anton3', 'tan3', 'ruth3', 'ken_true', 'bib3', 'imk3', 'mar2'].filter(k => val(k)).length}/9</dd></div><div><dt>Endings</dt><dd>${n}/5</dd></div></dl></div><div class="r"><p class="hint">${n < 5 ? HINTS[Object.keys(ENDINGS).find(k => !got[k])] : 'That’s all of them. Go and call your father.'}</p></div>`), r = p.querySelector('.r'); if (val('met_marlou')) r.append(btn(S.sunday_done ? 'Sunday, four o’clock, again' : 'Sunday, four o’clock', () => { closeAll(); for (const k in ENDINGS) delete S['e_' + k]; S['e_' + id] = 1; goto('sunday'); }, S.sunday_done ? '' : 'pri')); // the gym, whatever happened
+  const back = [2, 3, 4, 5].filter(d => chk[d]); if (back.length) { r.append(el('h3', '', 'Go back to the morning of')); const g = el('div', 'rowb'); back.forEach(d => g.append(btn(DAYS[d].split(',')[0], () => restore(chk[d])))); r.append(g); } r.append(btn('Title screen', () => { closeAll(); title(); }, val('met_marlou') && !S.sunday_done ? '' : 'pri'));
 }
 async function title() {
   R.run++; const me = R.run; R.hub = false; tap = null; setSkip(false); setAuto(false); hideBox(); Face.call(''); optOff(); artOff(); mapOff(); gameOff(); vis.g = 0; $('#hint').className = ''; root.classList.remove('roam', 'play', 'scene', 'ingame', 'stroll'); if (!WS.fadeTo) await World.fade(1, [0, 0, 0], 3); Snd.ambience('sea'); Snd.music('theme'); Stage.st.beamTo = 0; await World.enter('pier', 'dusk'); if (me !== R.run) return; World.clear(); WS.mode = 'title'; WS.talkers = []; cam(9.2, 10.4, 2.0, 2.0); World.T.snap = 1; World.T.sp = .25; for (const [i, f] of [['f5', 'idle', 14.8, -1, -.9], ['f3', 'idle', 13.2, -1, -1.3]].entries()) World.put('folk' + i, { sheet: f[0], an: f[1], x: f[2], dir: f[3], z: f[4] });
@@ -7161,7 +7862,7 @@ async function boot(d) {
   if (TEST) { $('#load').className = 'off'; window.__begin = begin; window.__G = { get S() { return S; }, goto, hub, restore, snap, kenHint, acts }; window.__seen = () => seen; window.__ops = () => P.ops.map(o => [o.t, o.x || o.l || o.a || '', o.w || '']); return; } if (!Gfx.ok) { $('#load').innerHTML = '<p>This game draws its world with WebGL 2, and this browser doesn’t have it turned on. Try it in an up-to-date Chrome, Safari or Firefox.</p>'; return; }
   const bar = $('#load i'), want = [Gfx.place('pier'), Gfx.sky('dusk'), World.chars(), Gfx.sheet('c_hero'), Face.ports(), Face.load('hero'), document.fonts ? document.fonts.load('20px Px').catch(() => 0) : 0]; let n = 0; want.forEach(p => Promise.resolve(p).then(() => { bar.style.width = ++n / want.length * 100 + '%'; }, () => 0)); await Promise.race([Promise.all(want).catch(e => console.error('load', e)), sleep(20000)]);
   const ok = d && d.S && d.play; if (ok) { root.classList.add('play'); await restore(d); } else await title(); $('#load').className = 'off';
-  for (const k of ['home', 'town', 'house']) for (const s of ['_a.webp', '_m.webp', '_l.webp', '.json']) { await sleep(400); fetch(`g-aebd3f16/${k}${s}`).catch(() => 0); } for (const k of ['tala', 'crew', 'lola', 'mon', 'isko', 'vee']) { await sleep(300); Promise.resolve(Face.load(k)).catch(() => 0); }
+  for (const k of ['home', 'town', 'house']) for (const s of ['_a.webp', '_m.webp', '_l.webp', '.json']) { await sleep(400); fetch(`g-d04c5c52/${k}${s}`).catch(() => 0); } for (const k of ['tala', 'crew', 'lola', 'mon', 'isko', 'vee']) { await sleep(300); Promise.resolve(Face.load(k)).catch(() => 0); }
 }
 { let nap_ = 0; const l = $('#load'); $('#gl').addEventListener('webglcontextlost', e => { e.preventDefault(); if (R.hub) keep(); clearTimeout(nap_); nap_ = setTimeout(() => { l.className = ''; l.innerHTML = '<p>The picture went to sleep while you were away.</p>'; l.append(btn('Wake it up', () => location.reload(), 'pri')); }, 2500); }); $('#gl').addEventListener('webglcontextrestored', () => { clearTimeout(nap_); l.className = 'off'; }); } // normally it wakes up by itself
 const HOT = window.claude && window.claude.hot; if (HOT && HOT.snapshot) HOT.snapshot(() => cur && root.classList.contains('play') ? Object.assign({ play: 1 }, cur) : {}); addEventListener('pagehide', () => { if (R.hub) keep(); else if (cur) store.set('auto', cur); store.set('seen', [...seen]); }); document.addEventListener('visibilitychange', () => { if (document.hidden && S) { if (R.hub) keep(); store.set('seen', [...seen]); } });
