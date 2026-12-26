@@ -75,6 +75,18 @@
    "label": "Rides, games and food at the peryahan"
   },
   {
+   "src": "app/shot-6.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Run up the old lighthouse"
+  },
+  {
+   "src": "app/shot-7.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Steer a boat past the rocks at night"
+  },
+  {
    "src": "app/shot-1.jpg",
    "sizes": "1280x640",
    "type": "image/jpeg",
@@ -107,6 +119,20 @@
    "sizes": "1280x640",
    "type": "image/jpeg",
    "label": "Rides, games and food at the peryahan",
+   "form_factor": "wide"
+  },
+  {
+   "src": "app/shot-6.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Run up the old lighthouse",
+   "form_factor": "wide"
+  },
+  {
+   "src": "app/shot-7.jpg",
+   "sizes": "1280x640",
+   "type": "image/jpeg",
+   "label": "Steer a boat past the rocks at night",
    "form_factor": "wide"
   }
  ]
